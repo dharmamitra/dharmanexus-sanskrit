@@ -56,5 +56,21 @@ Replaces `mitra-v4` for the Abhidharma texts (`SA_T07_*`, 16 texts); their `mitr
   major 5, critical 10): 0.48, against 2.06 for `mitra-v4`. On segments that also have English made from the
   published Japanese: 0.32, against 1.26 for `mitra-v4` and 2.34 for the Japanese-based English.
 
+### Texts with Tibetan or Chinese parallels (2026-12-01)
+
+The same model folder also holds 554 texts translated with their Tibetan and Chinese versions in context. These
+are the texts where at least half the segments have an aligned Tibetan or Chinese segment in the post-corrected
+MITRA-parallel data. Their `mitra-v4` files are removed.
+
+- **Model:** Gemini 3.8 Flash, no thinking, temperature 0.2, through the Gemini Batch API.
+- **Context:** each Sanskrit segment is shown with its aligned Tibetan and/or Chinese segment. The model is asked to
+  use them for meaning, terminology and syntax, but to translate the Sanskrit as it stands. No retrieved examples.
+- **Requests:** three consecutive windows of 1–3 segments (about 7.4 segments) per request. Texts added after the
+  `mitra-v4` run were cut into windows with the same rules.
+- **Output format:** numbered plain text, one `[n]` block per segment. An answer counts only if it has every number
+  from 1 to n once and in order; others were requested again (up to three rounds).
+- **Units and fallback:** as above. Six requests never came back usable; their segments keep `mitra-v4` where a
+  `mitra-v4` translation exists.
+
 Loaded into the DharmaNexus database by `invoke load-machine-translations --lang=<lang>`
 (dharmanexus-postgresql).
