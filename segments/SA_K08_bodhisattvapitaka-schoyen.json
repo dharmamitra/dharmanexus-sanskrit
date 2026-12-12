@@ -95,7 +95,8 @@
         "lemma":"avidyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:1",
@@ -248,7 +249,8 @@
         "lemma":"dhana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:2",
@@ -391,7 +393,8 @@
         "lemma":"suśītala",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:3",
@@ -524,7 +527,8 @@
         "lemma":"dharma",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:4",
@@ -551,6 +555,17 @@
         "unsandhied":"bhavet",
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śāriputra",
+        "lemma":"śāriputra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -639,6 +654,17 @@
         "unsandhied":"sampad",
         "lemma":"sampad",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śāripu",
+        "lemma":"śāripu",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -783,6 +809,26 @@
         "lemma":"śrāvaka",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śārip",
+        "lemma":"śārip",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śāriputra",
+        "lemma":"śāriputra",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -916,7 +962,8 @@
         "lemma":"pratyutpad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:8",
@@ -1019,7 +1066,8 @@
         "lemma":"punar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:9",
@@ -1157,7 +1205,8 @@
         "lemma":"nirvāṇa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:10",
@@ -1305,7 +1354,8 @@
         "lemma":"asāra",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K08_bodhisattvapitaka-schoyen:11",
@@ -1448,6 +1498,17 @@
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"atyudgata-rājam",
+        "lemma":"atyudgata rāja",
+        "type":"DEITY",
+        "words":[
+          17,
+          19
+        ]
+      }
     ]
   },
   {
@@ -1515,6 +1576,17 @@
         "unsandhied":"keśaḥ",
         "lemma":"keśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"atyudgata-rājam",
+        "lemma":"atyudgata rāja",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
       }
     ]
   },
@@ -1669,6 +1741,17 @@
         "lemma":"dharma",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"tyudgata-rājñaḥ",
+        "lemma":"tyudgata rājan",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -1717,6 +1800,7 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
