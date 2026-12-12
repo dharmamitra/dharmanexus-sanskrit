@@ -10,7 +10,8 @@
         "lemma":"śrī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:1",
@@ -58,6 +59,26 @@
         "lemma":"grantha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānandatīrtha",
+        "lemma":"ānandatīrtha",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sarva-mūla-granthāḥ",
+        "lemma":"sarva mūla grantha",
+        "type":"TEXT",
+        "words":[
+          5,
+          8
+        ]
+      }
     ]
   },
   {
@@ -65,7 +86,8 @@
     "original":"viṣṇutattvavinirṇayaḥ",
     "analyzed":"      ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:3",
@@ -133,6 +155,71 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hanumat",
+        "lemma":"hanumant",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhīma",
+        "lemma":"bhīma",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"rāmakṛṣṇa",
+        "lemma":"rāmakṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vedavyāsa",
+        "lemma":"vedavyāsa",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"śrī",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"lakṣmī",
+        "lemma":"lakṣmī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"hayagrīvāya",
+        "lemma":"hayagrīva",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -151,7 +238,8 @@
         "lemma":"pariccheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:5",
@@ -194,7 +282,8 @@
         "lemma":"akṣara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:6",
@@ -237,6 +326,17 @@
         "lemma":"guṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇam",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -275,7 +375,8 @@
         "lemma":"ukti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:8",
@@ -318,7 +419,8 @@
         "lemma":"saṃvid",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:9",
@@ -366,6 +468,35 @@
         "lemma":"akhila",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ṛc",
+        "lemma":"ṛc",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bhāratam",
+        "lemma":"bhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pañcarātram",
+        "lemma":"pañcarātra",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -408,6 +539,17 @@
         "unsandhied":"ātmakam",
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mūlarāmāyaṇam",
+        "lemma":"mūlarāmāyaṇa",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -467,7 +609,8 @@
         "lemma":"āgama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:12",
@@ -515,6 +658,17 @@
         "lemma":"janārdana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"janārdanaḥ",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -553,7 +707,8 @@
         "lemma":"saniṣṭhita",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:14",
@@ -601,7 +756,8 @@
         "lemma":"kaścit",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:15",
@@ -658,6 +814,17 @@
         "unsandhied":"brahmāṇḍe",
         "lemma":"brahmāṇḍa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmāṇḍe",
+        "lemma":"brahmāṇḍa",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -722,7 +889,8 @@
         "lemma":"sāmparāya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:17",
@@ -744,6 +912,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"taittirīya-śrutiḥ",
+        "lemma":"taittirīya śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -808,7 +987,8 @@
         "lemma":"preṣṭha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:19",
@@ -835,6 +1015,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaṭha-śrutiḥ",
+        "lemma":"kaṭha śruti",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -904,7 +1095,8 @@
         "lemma":"veda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:21",
@@ -931,6 +1123,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pippalāda-śrutiḥ",
+        "lemma":"pippalāda śruti",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -985,7 +1188,8 @@
         "lemma":"veda",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:23",
@@ -1043,7 +1247,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:24",
@@ -1216,7 +1421,8 @@
         "lemma":"dharma",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:25",
@@ -1294,7 +1500,8 @@
         "lemma":"samayin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:26",
@@ -1437,7 +1644,8 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:27",
@@ -1585,6 +1793,17 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -1718,6 +1937,44 @@
         "lemma":"brahmāṇḍa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vedaiḥ",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"brahmāṇḍe",
+        "lemma":"brahmāṇḍa",
+        "type":"TEXT",
+        "words":[
+          24,
+          25
+        ]
+      }
     ]
   },
   {
@@ -1746,7 +2003,8 @@
         "lemma":"vid",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:30",
@@ -1804,7 +2062,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:31",
@@ -1952,7 +2211,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:32",
@@ -1985,7 +2245,8 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:33",
@@ -2137,6 +2398,17 @@
         "unsandhied":"tathātva-",
         "lemma":"tathātva",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"devadattaḥ",
+        "lemma":"devadatta",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
       }
     ]
   },
@@ -2296,7 +2568,8 @@
         "lemma":"darśana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:35",
@@ -2334,7 +2607,8 @@
         "lemma":"pratyabhijñāna",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:36",
@@ -2402,7 +2676,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:37",
@@ -2470,7 +2745,8 @@
         "lemma":"aṅgīkṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:38",
@@ -2613,7 +2889,8 @@
         "lemma":"paratas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:39",
@@ -2636,7 +2913,8 @@
         "lemma":"nitya",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:40",
@@ -2684,7 +2962,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:41",
@@ -2742,7 +3021,8 @@
         "lemma":"vāc",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:42",
@@ -2764,6 +3044,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"paiṅgi-śrutiḥ",
+        "lemma":"paiṅgi śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -2803,7 +3094,8 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:44",
@@ -2861,7 +3153,8 @@
         "lemma":"gam",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:45",
@@ -2883,6 +3176,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kātyāyana",
+        "lemma":"kātyāyana",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -2932,7 +3236,8 @@
         "lemma":"vāc",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:47",
@@ -2985,7 +3290,8 @@
         "lemma":"pad",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:48",
@@ -3003,7 +3309,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:49",
@@ -3051,6 +3358,17 @@
         "lemma":"ga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -3079,7 +3397,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:51",
@@ -3137,7 +3456,8 @@
         "lemma":"anyathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:52",
@@ -3185,7 +3505,8 @@
         "lemma":"khila",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:53",
@@ -3222,6 +3543,17 @@
         "unsandhied":"prāsādataḥ",
         "lemma":"prāsāda",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudeva",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3261,7 +3593,8 @@
         "lemma":"sarvaśas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:55",
@@ -3309,6 +3642,17 @@
         "lemma":"jana",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariṇā",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3352,7 +3696,8 @@
         "lemma":"purātana",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:57",
@@ -3390,7 +3735,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:58",
@@ -3428,7 +3774,8 @@
         "lemma":"laukika",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:59",
@@ -3476,7 +3823,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:60",
@@ -3529,7 +3877,8 @@
         "lemma":"vat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:61",
@@ -3567,7 +3916,8 @@
         "lemma":"apekṣā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:62",
@@ -3600,7 +3950,8 @@
         "lemma":"vyapekṣā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:63",
@@ -3663,6 +4014,17 @@
         "lemma":"brahmāṇḍa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmāṇḍe",
+        "lemma":"brahmāṇḍa",
+        "type":"TEXT",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -3721,7 +4083,8 @@
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:65",
@@ -3759,7 +4122,8 @@
         "lemma":"śruti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:66",
@@ -3807,7 +4171,8 @@
         "lemma":"sadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:67",
@@ -3824,6 +4189,17 @@
         "unsandhied":"mahāvārāhe",
         "lemma":"mahāvārāha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahāvārāhe",
+        "lemma":"mahāvārāha",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -3877,6 +4253,17 @@
         "unsandhied":"yujyate",
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vedānām",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -4041,7 +4428,8 @@
         "lemma":"vac",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:70",
@@ -4129,7 +4517,8 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:71",
@@ -4282,7 +4671,8 @@
         "lemma":"anvita",
         "tag":"Case=Locative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:72",
@@ -4430,7 +4820,8 @@
         "lemma":"prāmāṇya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:73",
@@ -4538,6 +4929,26 @@
         "lemma":"nāradīya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nirukta",
+        "lemma":"nirukta",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"nāradīye",
+        "lemma":"nāradīya",
+        "type":"TEXT",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -4570,6 +4981,17 @@
         "unsandhied":"anāmayam",
         "lemma":"anāmaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇam",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -4614,7 +5036,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:76",
@@ -4647,7 +5070,8 @@
         "lemma":"purāṇī",
         "tag":"Case=Genitive, Gender=Feminine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:77",
@@ -4700,7 +5124,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:78",
@@ -4863,7 +5288,8 @@
         "lemma":"vat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:79",
@@ -5011,7 +5437,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:80",
@@ -5159,7 +5586,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:81",
@@ -5312,7 +5740,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:82",
@@ -5380,7 +5809,8 @@
         "lemma":"prāpti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:83",
@@ -5458,7 +5888,8 @@
         "lemma":"dṛṣṭi",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:84",
@@ -5621,7 +6052,8 @@
         "lemma":"jan",
         "tag":"Gd"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:85",
@@ -5659,7 +6091,8 @@
         "lemma":"anumā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:86",
@@ -5707,7 +6140,8 @@
         "lemma":"smṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:87",
@@ -5760,7 +6194,8 @@
         "lemma":"anyathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:88",
@@ -5808,7 +6243,8 @@
         "lemma":"svabhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:89",
@@ -5851,7 +6287,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:90",
@@ -5894,7 +6331,8 @@
         "lemma":"śabda",
         "tag":"Case=Genitive, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:91",
@@ -5937,7 +6375,8 @@
         "lemma":"arūpaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:92",
@@ -5985,7 +6424,8 @@
         "lemma":"ādika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:93",
@@ -6033,7 +6473,8 @@
         "lemma":"tatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:94",
@@ -6071,7 +6512,8 @@
         "lemma":"smṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:95",
@@ -6114,7 +6556,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:96",
@@ -6142,7 +6585,8 @@
         "lemma":"kaścit",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:97",
@@ -6195,7 +6639,8 @@
         "lemma":"pramāṇatā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:98",
@@ -6248,7 +6693,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:99",
@@ -6291,7 +6737,8 @@
         "lemma":"rūpaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:100",
@@ -6334,7 +6781,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:101",
@@ -6387,7 +6835,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:102",
@@ -6430,7 +6879,8 @@
         "lemma":"i",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:103",
@@ -6473,7 +6923,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:104",
@@ -6521,7 +6972,8 @@
         "lemma":"tā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:105",
@@ -6559,7 +7011,8 @@
         "lemma":"kevalam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:106",
@@ -6587,7 +7040,8 @@
         "lemma":"āśraya",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:107",
@@ -6625,7 +7079,8 @@
         "lemma":"svarūpa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:108",
@@ -6663,7 +7118,8 @@
         "lemma":"tā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:109",
@@ -6711,7 +7167,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:110",
@@ -6754,7 +7211,8 @@
         "lemma":"nta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:111",
@@ -6802,7 +7260,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:112",
@@ -6845,7 +7304,8 @@
         "lemma":"prakāśana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:113",
@@ -6888,7 +7348,8 @@
         "lemma":"saṃyuta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:114",
@@ -6926,7 +7387,8 @@
         "lemma":"abhidhā",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:115",
@@ -6974,7 +7436,8 @@
         "lemma":"vastu",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:116",
@@ -7012,7 +7475,8 @@
         "lemma":"prakīrtay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:117",
@@ -7040,7 +7504,8 @@
         "lemma":"samudāhṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:118",
@@ -7078,7 +7543,8 @@
         "lemma":"anupalabdhi",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:119",
@@ -7126,7 +7592,8 @@
         "lemma":"ādika",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:120",
@@ -7169,7 +7636,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:121",
@@ -7212,7 +7680,8 @@
         "lemma":"avagam",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:122",
@@ -7260,7 +7729,8 @@
         "lemma":"man",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:123",
@@ -7318,7 +7788,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:124",
@@ -7366,7 +7837,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:125",
@@ -7409,7 +7881,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:126",
@@ -7457,7 +7930,8 @@
         "lemma":"man",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:127",
@@ -7505,7 +7979,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:128",
@@ -7553,6 +8028,26 @@
         "lemma":"tu",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śrīyaḥ",
+        "lemma":"śrīyas",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -7591,7 +8086,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:130",
@@ -7634,7 +8130,8 @@
         "lemma":"īray",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:131",
@@ -7682,7 +8179,8 @@
         "lemma":"kīrtay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:132",
@@ -7725,7 +8223,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:133",
@@ -7763,7 +8262,8 @@
         "lemma":"yatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:134",
@@ -7801,7 +8301,8 @@
         "lemma":"ādika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:135",
@@ -7839,7 +8340,8 @@
         "lemma":"tā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:136",
@@ -7901,6 +8403,17 @@
         "unsandhied":"brahmatarke",
         "lemma":"brahmatarka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmatarke",
+        "lemma":"brahmatarka",
+        "type":"TEXT",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -8050,7 +8563,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:138",
@@ -8198,7 +8712,8 @@
         "lemma":"tātparya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:139",
@@ -8366,7 +8881,8 @@
         "lemma":"ayukti",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:140",
@@ -8519,7 +9035,8 @@
         "lemma":"kṛtvas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:141",
@@ -8657,7 +9174,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:142",
@@ -8760,6 +9278,17 @@
         "lemma":"āgama",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -8788,7 +9317,8 @@
         "lemma":"bhagavant",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:144",
@@ -8841,7 +9371,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:145",
@@ -8879,7 +9410,8 @@
         "lemma":"vac",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:146",
@@ -8922,7 +9454,8 @@
         "lemma":"udāhṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:147",
@@ -8960,7 +9493,8 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:148",
@@ -9008,7 +9542,8 @@
         "lemma":"uttama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:149",
@@ -9040,6 +9575,17 @@
         "unsandhied":"puruṣottamaḥ",
         "lemma":"puruṣottama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"puruṣottamaḥ",
+        "lemma":"puruṣottama",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -9078,6 +9624,17 @@
         "unsandhied":"puruṣottamam",
         "lemma":"puruṣottama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"puruṣottamam",
+        "lemma":"puruṣottama",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -9127,6 +9684,17 @@
         "lemma":"bhārata",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -9170,7 +9738,8 @@
         "lemma":"anagha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:153",
@@ -9217,6 +9786,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārataḥ",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -9286,6 +9866,17 @@
         "lemma":"sam",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -9349,7 +9940,8 @@
         "lemma":"uta",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:156",
@@ -9371,6 +9963,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"paiṅgi-śrutiḥ",
+        "lemma":"paiṅgi śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -9414,6 +10017,17 @@
         "unsandhied":"param",
         "lemma":"para",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīpateḥ",
+        "lemma":"śrīpati",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -9467,6 +10081,17 @@
         "unsandhied":"mahāvarāde",
         "lemma":"mahāvarāda",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahāvarāde",
+        "lemma":"mahāvarāda",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -9526,6 +10151,17 @@
         "lemma":"āgama",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -9564,7 +10200,8 @@
         "lemma":"uttama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:161",
@@ -9622,7 +10259,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:162",
@@ -9679,6 +10317,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāssaveya-śrutiḥ",
+        "lemma":"bhāssaveya śruti",
+        "type":"TEXT",
+        "words":[
+          8,
+          10
+        ]
       }
     ]
   },
@@ -9738,7 +10387,8 @@
         "lemma":"sukha",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:164",
@@ -9791,6 +10441,17 @@
         "lemma":"bhārata",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārate",
+        "lemma":"bhārata",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -9834,6 +10495,17 @@
         "lemma":"labh",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -9872,7 +10544,8 @@
         "lemma":"apara",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:167",
@@ -9920,6 +10593,17 @@
         "lemma":"adas",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -9947,6 +10631,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇa-śrutiḥ",
+        "lemma":"nārāyaṇa śruti",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -10006,7 +10701,8 @@
         "lemma":"śruta",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:170",
@@ -10074,7 +10770,8 @@
         "lemma":"sva",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:171",
@@ -10096,6 +10793,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaṭha-śrutiḥ",
+        "lemma":"kaṭha śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -10135,7 +10843,8 @@
         "lemma":"sāgara",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:173",
@@ -10178,6 +10887,17 @@
         "lemma":"cetas",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -10201,7 +10921,8 @@
         "lemma":"vacana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:175",
@@ -10239,7 +10960,8 @@
         "lemma":"āvṛti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:176",
@@ -10287,6 +11009,17 @@
         "lemma":"ekarāj",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -10304,6 +11037,17 @@
         "unsandhied":"skānde",
         "lemma":"skānda",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"skānde",
+        "lemma":"skānda",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -10347,6 +11091,17 @@
         "unsandhied":"saḥ",
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -10406,6 +11161,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"janārdanaḥ",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -10449,7 +11215,8 @@
         "lemma":"mocaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:181",
@@ -10506,6 +11273,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -10660,7 +11438,8 @@
         "lemma":"abhipre",
         "tag":"SAPa"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:183",
@@ -10718,6 +11497,17 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -10771,7 +11561,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:185",
@@ -10793,6 +11584,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sauparṇa",
+        "lemma":"sauparṇa",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -10831,6 +11633,17 @@
         "unsandhied":"puruṣottamam",
         "lemma":"puruṣottama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"puruṣottamam",
+        "lemma":"puruṣottama",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -10879,6 +11692,17 @@
         "unsandhied":"bhārata",
         "lemma":"bhārata",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -10993,6 +11817,17 @@
         "lemma":"tātparya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -11041,7 +11876,8 @@
         "lemma":"māna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:190",
@@ -11189,7 +12025,8 @@
         "lemma":"tā",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:191",
@@ -11347,7 +12184,8 @@
         "lemma":"prāyas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:192",
@@ -11494,6 +12332,17 @@
         "unsandhied":"tva-",
         "lemma":"tva",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"devadattaḥ",
+        "lemma":"devadatta",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -11668,7 +12517,8 @@
         "lemma":"sarva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:194",
@@ -11756,7 +12606,8 @@
         "lemma":"taskaratva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:195",
@@ -11914,7 +12765,8 @@
         "lemma":"mātra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:196",
@@ -12062,7 +12914,8 @@
         "lemma":"sarva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:197",
@@ -12220,7 +13073,8 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:198",
@@ -12373,7 +13227,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:199",
@@ -12526,7 +13381,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:200",
@@ -12649,7 +13505,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:201",
@@ -12732,7 +13589,8 @@
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:202",
@@ -12890,6 +13748,17 @@
         "lemma":"tva",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -12932,6 +13801,17 @@
         "unsandhied":"āgamānām",
         "lemma":"āgama",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -13081,7 +13961,8 @@
         "lemma":"anubhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:205",
@@ -13149,7 +14030,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:206",
@@ -13212,7 +14094,8 @@
         "lemma":"upadeśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:207",
@@ -13294,6 +14177,17 @@
         "unsandhied":"pratiṣṭhāḥ",
         "lemma":"pratiṣṭhā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śakuniḥ",
+        "lemma":"śakuni",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -13438,7 +14332,8 @@
         "lemma":"evam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:209",
@@ -13566,7 +14461,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:210",
@@ -13729,7 +14625,8 @@
         "lemma":"mad",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:211",
@@ -13857,7 +14754,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:212",
@@ -13950,7 +14848,8 @@
         "lemma":"śuṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:213",
@@ -14118,7 +15017,8 @@
         "lemma":"ka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:214",
@@ -14281,7 +15181,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:215",
@@ -14364,7 +15265,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:216",
@@ -14427,7 +15329,8 @@
         "lemma":"visṛj",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:217",
@@ -14515,7 +15418,8 @@
         "lemma":"vijñā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:218",
@@ -14663,7 +15567,8 @@
         "lemma":"ātman",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:219",
@@ -14811,7 +15716,8 @@
         "lemma":"dṛṣṭānatā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:220",
@@ -14938,6 +15844,17 @@
         "unsandhied":"aikyam",
         "lemma":"aikya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gandhāra",
+        "lemma":"gandhāra",
+        "type":"PLACE",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -15107,7 +16024,8 @@
         "lemma":"vacana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:222",
@@ -15275,7 +16193,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:223",
@@ -15413,6 +16332,17 @@
         "lemma":"anubhava",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jana",
+        "lemma":"jana",
+        "type":"PLACE",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -15511,7 +16441,8 @@
         "lemma":"sūtra",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:225",
@@ -15564,7 +16495,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:226",
@@ -15602,6 +16534,17 @@
         "lemma":"avyaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -15624,6 +16567,17 @@
         "unsandhied":"upaniṣadi",
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"parama-upaniṣadi",
+        "lemma":"parama upaniṣad",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -15718,7 +16672,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:229",
@@ -15766,7 +16721,8 @@
         "lemma":"īśvara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:230",
@@ -15829,7 +16785,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:231",
@@ -16002,7 +16959,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:232",
@@ -16040,7 +16998,8 @@
         "lemma":"gṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:233",
@@ -16103,6 +17062,17 @@
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"parama-upaniṣadi",
+        "lemma":"parama upaniṣad",
+        "type":"TEXT",
+        "words":[
+          9,
+          11
+        ]
+      }
     ]
   },
   {
@@ -16160,6 +17130,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -16249,7 +17230,8 @@
         "lemma":"pratī",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:236",
@@ -16346,6 +17328,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -16485,7 +17478,8 @@
         "lemma":"bhagavant",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:238",
@@ -16522,6 +17516,17 @@
         "unsandhied":"prāṇadhāraṇāt",
         "lemma":"prāṇadhāraṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -16566,7 +17571,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:240",
@@ -16604,7 +17610,8 @@
         "lemma":"pūrvaka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:241",
@@ -16642,7 +17649,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:242",
@@ -16695,7 +17703,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:243",
@@ -16853,7 +17862,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:244",
@@ -16931,7 +17941,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:245",
@@ -16994,7 +18005,8 @@
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:246",
@@ -17032,7 +18044,8 @@
         "lemma":"śarīra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:247",
@@ -17089,6 +18102,17 @@
         "unsandhied":"bhārate",
         "lemma":"bhārata",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārate",
+        "lemma":"bhārata",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -17208,7 +18232,8 @@
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:249",
@@ -17266,7 +18291,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:250",
@@ -17389,7 +18415,8 @@
         "lemma":"abhidhā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:251",
@@ -17486,6 +18513,17 @@
         "unsandhied":"tvāt",
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śvetaketo",
+        "lemma":"śvetaketu",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -17600,7 +18638,8 @@
         "lemma":"nibhālay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:253",
@@ -17663,7 +18702,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:254",
@@ -17736,7 +18776,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:255",
@@ -17894,6 +18935,17 @@
         "lemma":"mukhya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vyāsena",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -17946,6 +18998,17 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -18005,7 +19068,8 @@
         "lemma":"guṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:258",
@@ -18027,6 +19091,17 @@
         "unsandhied":"upaniṣadi",
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"parama-upaniṣadi",
+        "lemma":"parama upaniṣad",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -18176,7 +19251,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:260",
@@ -18219,7 +19295,8 @@
         "lemma":"ukhila",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:261",
@@ -18272,7 +19349,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:262",
@@ -18425,7 +19503,8 @@
         "lemma":"parityaj",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:263",
@@ -18453,7 +19532,8 @@
         "lemma":"idam",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:264",
@@ -18501,7 +19581,8 @@
         "lemma":"jana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:265",
@@ -18544,7 +19625,8 @@
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:266",
@@ -18577,7 +19659,8 @@
         "lemma":"śāstrādasyu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:267",
@@ -18614,6 +19697,17 @@
         "unsandhied":"śivāḥ",
         "lemma":"śiva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivāḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -18653,7 +19747,8 @@
         "lemma":"niyuj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:269",
@@ -18691,7 +19786,8 @@
         "lemma":"parāyaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:270",
@@ -18734,7 +19830,8 @@
         "lemma":"ūrtha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:271",
@@ -18797,6 +19894,17 @@
         "lemma":"dharma",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mokṣa-dharme",
+        "lemma":"mokṣa dharma",
+        "type":"TEXT",
+        "words":[
+          9,
+          11
+        ]
+      }
     ]
   },
   {
@@ -18850,7 +19958,8 @@
         "lemma":"yathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:273",
@@ -18898,7 +20007,8 @@
         "lemma":"yathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:274",
@@ -18946,7 +20056,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:275",
@@ -18989,7 +20100,8 @@
         "lemma":"vilakṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:276",
@@ -19042,6 +20154,17 @@
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -19085,7 +20208,8 @@
         "lemma":"as",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:278",
@@ -19123,7 +20247,8 @@
         "lemma":"nyathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:279",
@@ -19150,6 +20275,17 @@
         "unsandhied":"upaniṣadi",
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"parama-upaniṣadi",
+        "lemma":"parama upaniṣad",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -19184,7 +20320,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:281",
@@ -19237,6 +20374,17 @@
         "lemma":"dhī",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -19285,7 +20433,8 @@
         "lemma":"tman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:283",
@@ -19328,7 +20477,8 @@
         "lemma":"sadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:284",
@@ -19366,7 +20516,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:285",
@@ -19414,7 +20565,8 @@
         "lemma":"e",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:286",
@@ -19582,7 +20734,8 @@
         "lemma":"as",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:287",
@@ -19630,7 +20783,8 @@
         "lemma":"pramuh",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:288",
@@ -19673,7 +20827,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:289",
@@ -19731,7 +20886,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:290",
@@ -19814,7 +20970,8 @@
         "lemma":"kathana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:291",
@@ -19902,7 +21059,8 @@
         "lemma":"mithyātva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:292",
@@ -20070,7 +21228,8 @@
         "lemma":"jña",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:293",
@@ -20203,7 +21362,8 @@
         "lemma":"putra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:294",
@@ -20351,7 +21511,8 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:295",
@@ -20479,7 +21640,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:296",
@@ -20562,7 +21724,8 @@
         "lemma":"kārṣṇāyasa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:297",
@@ -20705,7 +21868,8 @@
         "lemma":"śruti",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:298",
@@ -20863,7 +22027,8 @@
         "lemma":"mithyātva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:299",
@@ -20901,7 +22066,8 @@
         "lemma":"samā",
         "tag":"Case=Dative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:300",
@@ -20974,7 +22140,8 @@
         "lemma":"dā",
         "tag":"Tense=Future, Mood=Indicative, Formation=peri, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:301",
@@ -21031,6 +22198,17 @@
         "unsandhied":"vām",
         "lemma":"tvad",
         "tag":"Case=Genitive, Number=Dual"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maghavānā",
+        "lemma":"maghavan",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -21090,7 +22268,8 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Jus, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:303",
@@ -21148,7 +22327,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:304",
@@ -21226,7 +22406,8 @@
         "lemma":"bhū",
         "tag":"Mood=Con, Number=Singular, Person=3, Tense=Future"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:305",
@@ -21293,6 +22474,17 @@
         "unsandhied":"hi",
         "lemma":"hi",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -21362,7 +22554,8 @@
         "lemma":"mahātman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:307",
@@ -21400,7 +22593,8 @@
         "lemma":"anīśvara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:308",
@@ -21443,7 +22637,8 @@
         "lemma":"haituka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:309",
@@ -21481,7 +22676,8 @@
         "lemma":"ulpabuddhi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:310",
@@ -21519,14 +22715,16 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:311",
     "original":"`anityatvavikāritvapāratantryādirūpataḥ |",
     "analyzed":"            ",
     "folio":32,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:312",
@@ -21579,7 +22777,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:313",
@@ -21616,6 +22815,17 @@
         "unsandhied":"pratīyate",
         "lemma":"pratī",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -21675,7 +22885,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:315",
@@ -21697,6 +22908,17 @@
         "unsandhied":"upaniṣadi",
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"parama-upaniṣadi",
+        "lemma":"parama upaniṣad",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -21741,7 +22963,8 @@
         "lemma":"jagant",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:317",
@@ -21779,7 +23002,8 @@
         "lemma":"kathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:318",
@@ -21827,7 +23051,8 @@
         "lemma":"pravāha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:319",
@@ -21880,7 +23105,8 @@
         "lemma":"jagant",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:320",
@@ -21923,7 +23149,8 @@
         "lemma":"kathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:321",
@@ -21976,7 +23203,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:322",
@@ -22039,7 +23267,8 @@
         "lemma":"satya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:323",
@@ -22057,7 +23286,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:324",
@@ -22100,7 +23330,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:325",
@@ -22148,6 +23379,17 @@
         "lemma":"kathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ananta",
+        "lemma":"ananta",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -22186,7 +23428,8 @@
         "lemma":"yatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:327",
@@ -22238,6 +23481,17 @@
         "unsandhied":"saṃjñitā",
         "lemma":"saṃjñita",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -22292,7 +23546,8 @@
         "lemma":"abhidhā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:329",
@@ -22334,6 +23589,17 @@
         "unsandhied":"udīryate",
         "lemma":"udīray",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -22398,6 +23664,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -22440,6 +23717,17 @@
         "unsandhied":"hi",
         "lemma":"hi",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -22489,7 +23777,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:333",
@@ -22547,7 +23836,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:334",
@@ -22590,7 +23880,8 @@
         "lemma":"prayuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:335",
@@ -22648,7 +23939,8 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:336",
@@ -22696,6 +23988,17 @@
         "lemma":"saṃśaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -22723,6 +24026,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇa-śrutiḥ",
+        "lemma":"nārāyaṇa śruti",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -22782,7 +24096,8 @@
         "lemma":"soha",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:339",
@@ -22845,7 +24160,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:340",
@@ -22873,7 +24189,8 @@
         "lemma":"apekṣā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:341",
@@ -22936,7 +24253,8 @@
         "lemma":"eka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:342",
@@ -22999,7 +24317,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:343",
@@ -23036,6 +24355,17 @@
         "unsandhied":"prakīrtitaḥ",
         "lemma":"prakīrtay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -23095,7 +24425,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:345",
@@ -23132,6 +24463,17 @@
         "unsandhied":"vibhaktayaḥ",
         "lemma":"vibhakti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"harau",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -23186,7 +24528,8 @@
         "lemma":"vibhakti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:347",
@@ -23234,7 +24577,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:348",
@@ -23282,7 +24626,8 @@
         "lemma":"sadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:349",
@@ -23330,7 +24675,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:350",
@@ -23368,7 +24714,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:351",
@@ -23421,6 +24768,17 @@
         "lemma":"bahu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -23443,6 +24801,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇa-śrutiḥ",
+        "lemma":"nārāyaṇa śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -23487,7 +24856,8 @@
         "lemma":"īkṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:354",
@@ -23525,7 +24895,8 @@
         "lemma":"sāttvika",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:355",
@@ -23548,7 +24919,8 @@
         "lemma":"vacana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:356",
@@ -23576,7 +24948,8 @@
         "lemma":"bheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:357",
@@ -23628,6 +25001,17 @@
         "unsandhied":"maghonaḥ",
         "lemma":"maghavan",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maghonaḥ",
+        "lemma":"maghavan",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -23682,7 +25066,8 @@
         "lemma":"rājya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:359",
@@ -23740,7 +25125,8 @@
         "lemma":"bhidā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:360",
@@ -23763,7 +25149,8 @@
         "lemma":"maivāruvaṇya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:361",
@@ -23846,7 +25233,8 @@
         "lemma":"śruti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:362",
@@ -23884,7 +25272,8 @@
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:363",
@@ -23922,7 +25311,8 @@
         "lemma":"vyoman",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:364",
@@ -23965,7 +25355,8 @@
         "lemma":"vipaścit",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:365",
@@ -24043,7 +25434,8 @@
         "lemma":"ās",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:366",
@@ -24096,7 +25488,8 @@
         "lemma":"śakvarī",
         "tag":"Case=Locative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:367",
@@ -24154,7 +25547,8 @@
         "lemma":"utva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:368",
@@ -24192,7 +25586,8 @@
         "lemma":"abhiniṣpad",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:369",
@@ -24230,7 +25625,8 @@
         "lemma":"ram",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:370",
@@ -24283,7 +25679,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:371",
@@ -24446,7 +25843,8 @@
         "lemma":"vijñā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:372",
@@ -24494,7 +25892,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:373",
@@ -24547,7 +25946,8 @@
         "lemma":"upe",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:374",
@@ -24570,7 +25970,8 @@
         "lemma":"setu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:375",
@@ -24613,7 +26014,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:376",
@@ -24671,7 +26073,8 @@
         "lemma":"dṛś",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:377",
@@ -24709,7 +26112,8 @@
         "lemma":"sāgara",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:378",
@@ -24747,7 +26151,8 @@
         "lemma":"uttarottara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:379",
@@ -24780,7 +26185,8 @@
         "lemma":"śruti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:380",
@@ -24818,7 +26224,8 @@
         "lemma":"āgam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:381",
@@ -24881,7 +26288,8 @@
         "lemma":"vacana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:382",
@@ -24929,7 +26337,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:383",
@@ -25087,7 +26496,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:384",
@@ -25235,7 +26645,8 @@
         "lemma":"apekṣ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:385",
@@ -25288,7 +26699,8 @@
         "lemma":"kīrtay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:386",
@@ -25346,7 +26758,8 @@
         "lemma":"mokṣa",
         "tag":"Case=Genitive, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:387",
@@ -25374,7 +26787,8 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:388",
@@ -25432,7 +26846,8 @@
         "lemma":"mokṣadharma",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:389",
@@ -25605,7 +27020,8 @@
         "lemma":"viparilopa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:390",
@@ -25653,7 +27069,8 @@
         "lemma":"ekībhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:391",
@@ -25736,6 +27153,17 @@
         "lemma":"vā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṣīrābdhi",
+        "lemma":"kṣīrābdhi",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -25779,7 +27207,8 @@
         "lemma":"mṛtyu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:393",
@@ -25827,7 +27256,8 @@
         "lemma":"māman",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:394",
@@ -25870,7 +27300,8 @@
         "lemma":"bhū",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:395",
@@ -25918,7 +27349,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:396",
@@ -25981,7 +27413,8 @@
         "lemma":"nidhāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:397",
@@ -26024,7 +27457,8 @@
         "lemma":"śruti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:398",
@@ -26127,7 +27561,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:399",
@@ -26260,7 +27695,8 @@
         "lemma":"vyartha",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:400",
@@ -26313,7 +27749,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:401",
@@ -26406,7 +27843,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:402",
@@ -26454,7 +27892,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:403",
@@ -26502,7 +27941,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:404",
@@ -26545,7 +27985,8 @@
         "lemma":"virūpa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:405",
@@ -26577,6 +28018,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"parama",
+        "lemma":"parama",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -26616,7 +28068,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:407",
@@ -26689,7 +28142,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:408",
@@ -26737,7 +28191,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:409",
@@ -26785,7 +28240,8 @@
         "lemma":"ga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:410",
@@ -26823,7 +28279,8 @@
         "lemma":"acyuta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:411",
@@ -26871,7 +28328,8 @@
         "lemma":"kvacid",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:412",
@@ -26934,7 +28392,8 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:413",
@@ -26982,7 +28441,8 @@
         "lemma":"anvaś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:414",
@@ -27034,6 +28494,17 @@
         "unsandhied":"śakyate",
         "lemma":"śak",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-uśāna",
+        "lemma":"brahman uśāna",
+        "type":"PLACE",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -27098,6 +28569,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -27136,7 +28618,8 @@
         "lemma":"bhāskara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:417",
@@ -27179,7 +28662,8 @@
         "lemma":"sarvaśas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:418",
@@ -27222,7 +28706,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:419",
@@ -27265,7 +28750,8 @@
         "lemma":"adarśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:420",
@@ -27298,7 +28784,8 @@
         "lemma":"kvacid",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:421",
@@ -27320,6 +28807,17 @@
         "unsandhied":"śrutiḥ",
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇa-śrutiḥ",
+        "lemma":"nārāyaṇa śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -27369,7 +28867,8 @@
         "lemma":"aikya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:423",
@@ -27407,7 +28906,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:424",
@@ -27570,7 +29070,8 @@
         "lemma":"dāya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:425",
@@ -27733,7 +29234,8 @@
         "lemma":"pratipad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:426",
@@ -27796,7 +29298,8 @@
         "lemma":"prāpti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:427",
@@ -27969,7 +29472,8 @@
         "lemma":"niraya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:428",
@@ -28007,7 +29511,8 @@
         "lemma":"saṃśaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:429",
@@ -28045,7 +29550,8 @@
         "lemma":"paramārtha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:430",
@@ -28148,7 +29654,8 @@
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:431",
@@ -28291,7 +29798,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:432",
@@ -28444,7 +29952,8 @@
         "lemma":"vac",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:433",
@@ -28607,7 +30116,8 @@
         "lemma":"vyāpti",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:434",
@@ -28730,7 +30240,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:435",
@@ -28783,7 +30294,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:436",
@@ -28836,7 +30348,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:437",
@@ -28884,7 +30397,8 @@
         "lemma":"pañcaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:438",
@@ -28942,7 +30456,8 @@
         "lemma":"āp",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:439",
@@ -29000,7 +30515,8 @@
         "lemma":"kalpay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:440",
@@ -29048,7 +30564,8 @@
         "lemma":"vinivṛt",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:441",
@@ -29096,7 +30613,8 @@
         "lemma":"man",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:442",
@@ -29143,6 +30661,17 @@
         "unsandhied":"viṣṇunā",
         "lemma":"viṣṇu",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇunā",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -29207,6 +30736,26 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"parama",
+        "lemma":"parama",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -29229,6 +30778,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maitreyī-śākhāyām",
+        "lemma":"maitreyī śākhā",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -29383,7 +30943,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:446",
@@ -29421,7 +30982,8 @@
         "lemma":"hetu",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:447",
@@ -29479,7 +31041,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:448",
@@ -29537,7 +31100,8 @@
         "lemma":"vāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:449",
@@ -29630,7 +31194,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:450",
@@ -29753,7 +31318,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:451",
@@ -29916,7 +31482,8 @@
         "lemma":"bhrama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:452",
@@ -30084,7 +31651,8 @@
         "lemma":"bhrama",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:453",
@@ -30252,7 +31820,8 @@
         "lemma":"kvāpi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:454",
@@ -30405,7 +31974,8 @@
         "lemma":"pakṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:455",
@@ -30443,7 +32013,8 @@
         "lemma":"doṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:456",
@@ -30596,7 +32167,8 @@
         "lemma":"anātman",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:457",
@@ -30709,7 +32281,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:458",
@@ -30752,7 +32325,8 @@
         "lemma":"vinā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:459",
@@ -30780,7 +32354,8 @@
         "lemma":"kvāpi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:460",
@@ -30823,7 +32398,8 @@
         "lemma":"kalpana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:461",
@@ -30871,7 +32447,8 @@
         "lemma":"vastu",
         "tag":"Case=Locative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:462",
@@ -30919,7 +32496,8 @@
         "lemma":"iṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:463",
@@ -30977,6 +32555,26 @@
         "lemma":"brahmavaivarta",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"brahmavaivarte",
+        "lemma":"brahmavaivarta",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -31025,7 +32623,8 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:465",
@@ -31083,7 +32682,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:466",
@@ -31126,7 +32726,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:467",
@@ -31189,7 +32790,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:468",
@@ -31352,7 +32954,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:469",
@@ -31500,7 +33103,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:470",
@@ -31648,7 +33252,8 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:471",
@@ -31806,7 +33411,8 @@
         "lemma":"bhrama",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:472",
@@ -31844,7 +33450,8 @@
         "lemma":"kṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:473",
@@ -31882,7 +33489,8 @@
         "lemma":"paramāṇu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:474",
@@ -31925,7 +33533,8 @@
         "lemma":"pṛthaka",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:475",
@@ -31973,6 +33582,17 @@
         "lemma":"pakṣa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vatsa-śruteḥ",
+        "lemma":"vatsa śruti",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -32016,7 +33636,8 @@
         "lemma":"rāśi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:477",
@@ -32079,7 +33700,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:478",
@@ -32111,6 +33733,17 @@
         "unsandhied":"viśvakarmaṇaḥ",
         "lemma":"viśvakarman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viśvakarmaṇaḥ",
+        "lemma":"viśvakarman",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -32154,6 +33787,17 @@
         "unsandhied":"skānde",
         "lemma":"skānda",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"skānde",
+        "lemma":"skānda",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -32303,7 +33947,8 @@
         "lemma":"ati",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:481",
@@ -32466,7 +34111,8 @@
         "lemma":"antara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:482",
@@ -32614,7 +34260,8 @@
         "lemma":"balavat",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:483",
@@ -32737,7 +34384,8 @@
         "lemma":"dṛś",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:484",
@@ -32805,7 +34453,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:485",
@@ -32933,7 +34582,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:486",
@@ -33051,7 +34701,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:487",
@@ -33194,7 +34845,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:488",
@@ -33362,7 +35014,8 @@
         "lemma":"gam",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:489",
@@ -33460,7 +35113,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:490",
@@ -33508,7 +35162,8 @@
         "lemma":"ukṣi",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:491",
@@ -33551,7 +35206,8 @@
         "lemma":"yudh",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:492",
@@ -33588,6 +35244,17 @@
         "unsandhied":"viśeṣaḥ",
         "lemma":"viśeṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -33737,7 +35404,8 @@
         "lemma":"kṛ",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:494",
@@ -33835,7 +35503,8 @@
         "lemma":"dṛś",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:495",
@@ -33983,7 +35652,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:496",
@@ -34096,7 +35766,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:497",
@@ -34259,7 +35930,8 @@
         "lemma":"mokṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:498",
@@ -34417,7 +36089,8 @@
         "lemma":"mithyātva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:499",
@@ -34530,7 +36203,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:500",
@@ -34618,7 +36292,8 @@
         "lemma":"tātparya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:501",
@@ -34751,7 +36426,8 @@
         "lemma":"prāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:502",
@@ -34919,7 +36595,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:503",
@@ -34977,7 +36654,8 @@
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:504",
@@ -35035,7 +36713,8 @@
         "lemma":"samasta",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:505",
@@ -35093,6 +36772,17 @@
         "lemma":"anya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vedāḥ",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -35116,7 +36806,8 @@
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:507",
@@ -35204,6 +36895,17 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -35272,6 +36974,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānandatīrtha",
+        "lemma":"ānandatīrtha",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"viṣṇutattvavinirṇaye",
+        "lemma":"viṣṇutattvavinirṇaya",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -35290,7 +37012,8 @@
         "lemma":"pariccheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:510",
@@ -35337,6 +37060,26 @@
         "unsandhied":"kṣarāḥ",
         "lemma":"kṣara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmā",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -35386,6 +37129,26 @@
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"lakṣmīḥ",
+        "lemma":"lakṣmī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -35429,7 +37192,8 @@
         "lemma":"guṇa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:513",
@@ -35482,14 +37246,16 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:514",
     "original":"sargasthitikṣayayatiprakāśāvṛtibandhanam|",
     "analyzed":"           ",
     "folio":52,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:515",
@@ -35532,7 +37298,8 @@
         "lemma":"mokṣaṇa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:516",
@@ -35580,7 +37347,8 @@
         "lemma":"ukṣara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:517",
@@ -35627,6 +37395,17 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -35686,7 +37465,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:519",
@@ -35709,7 +37489,8 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:520",
@@ -35756,6 +37537,71 @@
         "unsandhied":"ādayaḥ",
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śeṣa",
+        "lemma":"śeṣa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"suparṇa",
+        "lemma":"suparṇa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"īśa",
+        "lemma":"īśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śakra",
+        "lemma":"śakra",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"sūrya",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"guhā",
+        "lemma":"guhā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -35819,6 +37665,35 @@
         "unsandhied":"skānde",
         "lemma":"skānda",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīḥ",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"skānde",
+        "lemma":"skānda",
+        "type":"TEXT",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -35893,6 +37768,17 @@
         "lemma":"medhā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmāṇam",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -35951,6 +37837,17 @@
         "lemma":"u",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rudrāya",
+        "lemma":"rudra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -35994,7 +37891,8 @@
         "lemma":"āviś",
         "tag":"Tense=Past, Mood=Indicative, Formation=red, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:525",
@@ -36052,7 +37950,8 @@
         "lemma":"samudra",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:526",
@@ -36105,7 +38004,8 @@
         "lemma":"prajā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:527",
@@ -36153,7 +38053,8 @@
         "lemma":"bhūmi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:528",
@@ -36201,7 +38102,8 @@
         "lemma":"carācara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:529",
@@ -36254,7 +38156,8 @@
         "lemma":"mahat",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:530",
@@ -36307,7 +38210,8 @@
         "lemma":"parastāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:531",
@@ -36375,7 +38279,8 @@
         "lemma":"kavi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:532",
@@ -36422,6 +38327,17 @@
         "unsandhied":"havirbhiḥ",
         "lemma":"havis",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -36471,6 +38387,17 @@
         "lemma":"avirāvat",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rudraḥ",
+        "lemma":"rudra",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -36508,6 +38435,17 @@
         "unsandhied":"ajāyata",
         "lemma":"jan",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryaḥ",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -36556,6 +38494,35 @@
         "unsandhied":"ajāyata",
         "lemma":"jan",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"agniḥ",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vāyuḥ",
+        "lemma":"vāyu",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -36625,6 +38592,53 @@
         "lemma":"dyāvāpṛthivī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"īśānaḥ",
+        "lemma":"īśāna",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"agnīṣomau",
+        "lemma":"agnīṣoma",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"dyāvāpṛthivī",
+        "lemma":"dyāvāpṛthivī",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -36673,6 +38687,35 @@
         "lemma":"śaṃkara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"brahmā",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"śaṅkaraḥ",
+        "lemma":"śaṃkara",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -36716,7 +38759,8 @@
         "lemma":"vijan",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:539",
@@ -36768,6 +38812,71 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viśvaḥ",
+        "lemma":"viśva",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"hiraṇya-garbha",
+        "lemma":"hiraṇya garbha",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"ugniḥ",
+        "lemma":"ugni",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"yamaḥ",
+        "lemma":"yama",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"varuṇa",
+        "lemma":"varuṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rudra",
+        "lemma":"rudra",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"indrāḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -36826,6 +38935,26 @@
         "unsandhied":"śaṅkaraḥ",
         "lemma":"śaṃkara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmā",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"śaṅkaraḥ",
+        "lemma":"śaṃkara",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -36899,6 +39028,53 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indra",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sūryau",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"guhaḥ",
+        "lemma":"guha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"somaḥ",
+        "lemma":"soma",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"vināyakaḥ",
+        "lemma":"vināyaka",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -36978,7 +39154,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:543",
@@ -37116,7 +39293,8 @@
         "lemma":"virodha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:544",
@@ -37169,6 +39347,17 @@
         "lemma":"udāhṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -37202,7 +39391,8 @@
         "lemma":"sarvatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:546",
@@ -37254,6 +39444,17 @@
         "unsandhied":"mataḥ",
         "lemma":"man",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -37333,7 +39534,8 @@
         "lemma":"vac",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:548",
@@ -37451,7 +39653,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:549",
@@ -37494,7 +39697,8 @@
         "lemma":"apara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:550",
@@ -37541,6 +39745,17 @@
         "unsandhied":"īraṇāt",
         "lemma":"īraṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -37589,6 +39804,26 @@
         "unsandhied":"anityakāḥ",
         "lemma":"anityaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -37653,7 +39888,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:553",
@@ -37721,6 +39957,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānandatīrtha",
+        "lemma":"ānandatīrtha",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"viṣṇutattvāvinirṇaye",
+        "lemma":"viṣṇutattvāvinirṇaya",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -37739,7 +39995,8 @@
         "lemma":"pariccheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:555",
@@ -37787,7 +40044,8 @@
         "lemma":"mūrtimat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:556",
@@ -37835,6 +40093,17 @@
         "lemma":"man",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -37858,7 +40127,8 @@
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:558",
@@ -37906,7 +40176,8 @@
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:559",
@@ -37949,6 +40220,17 @@
         "lemma":"varjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -37966,6 +40248,17 @@
         "unsandhied":"uvāca",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nāradaḥ",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -38005,6 +40298,17 @@
         "lemma":"utpad",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -38023,7 +40327,8 @@
         "lemma":"katham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:563",
@@ -38070,6 +40375,17 @@
         "unsandhied":"arpitaḥ",
         "lemma":"arpay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"barahman",
+        "lemma":"barahman",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -38124,7 +40440,8 @@
         "lemma":"uddhṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:565",
@@ -38141,6 +40458,17 @@
         "unsandhied":"uvāca",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmā",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -38195,6 +40523,17 @@
         "lemma":"jan",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -38238,7 +40577,8 @@
         "lemma":"tanu",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:568",
@@ -38291,6 +40631,17 @@
         "lemma":"apara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -38339,7 +40690,8 @@
         "lemma":"kvacid",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:570",
@@ -38392,7 +40744,8 @@
         "lemma":"guṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:571",
@@ -38450,7 +40803,8 @@
         "lemma":"guṇa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:572",
@@ -38492,6 +40846,17 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -38541,7 +40906,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:574",
@@ -38589,7 +40955,8 @@
         "lemma":"vivarjay",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:575",
@@ -38642,6 +41009,26 @@
         "lemma":"brahmāṇḍa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"brahmāṇḍe",
+        "lemma":"brahmāṇḍa",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -38689,6 +41076,17 @@
         "unsandhied":"iṣyate",
         "lemma":"iṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -38738,7 +41136,8 @@
         "lemma":"kadācana",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:578",
@@ -38791,7 +41190,8 @@
         "lemma":"ti",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:579",
@@ -38854,6 +41254,17 @@
         "lemma":"upaniṣad",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-upaniṣadi",
+        "lemma":"mahat upaniṣad",
+        "type":"TEXT",
+        "words":[
+          9,
+          11
+        ]
+      }
     ]
   },
   {
@@ -38897,7 +41308,8 @@
         "lemma":"vivarjay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:581",
@@ -38945,6 +41357,17 @@
         "lemma":"hari",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -38988,7 +41411,8 @@
         "lemma":"bhid",
         "tag":"Case=Genitive, Gender=Masculine, Number=Dual, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:583",
@@ -39026,7 +41450,8 @@
         "lemma":"ati",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:584",
@@ -39069,7 +41494,8 @@
         "lemma":"anantadhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:585",
@@ -39101,6 +41527,17 @@
         "unsandhied":"hareḥ",
         "lemma":"hari",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -39165,6 +41602,17 @@
         "lemma":"brahmatarka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmatarke",
+        "lemma":"brahmatarka",
+        "type":"TEXT",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -39218,7 +41666,8 @@
         "lemma":"kaścana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:588",
@@ -39271,7 +41720,8 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:589",
@@ -39309,7 +41759,8 @@
         "lemma":"vidhāv",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:590",
@@ -39372,7 +41823,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:591",
@@ -39415,7 +41867,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:592",
@@ -39458,7 +41911,8 @@
         "lemma":"rūpin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:593",
@@ -39531,6 +41985,26 @@
         "lemma":"brahmatarka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"brahmatarke",
+        "lemma":"brahmatarka",
+        "type":"TEXT",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -39573,6 +42047,17 @@
         "unsandhied":"varjitaḥ",
         "lemma":"varjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -39622,7 +42107,8 @@
         "lemma":"mud",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:596",
@@ -39664,6 +42150,17 @@
         "unsandhied":"tathā",
         "lemma":"tathā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -39733,6 +42230,17 @@
         "lemma":"śruti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"parama",
+        "lemma":"parama",
+        "type":"TEXT",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -39801,6 +42309,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmaṇā",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -39844,7 +42363,8 @@
         "lemma":"uttarottara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:600",
@@ -39896,6 +42416,17 @@
         "unsandhied":"pādme",
         "lemma":"pādma",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pādme",
+        "lemma":"pādma",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -39955,6 +42486,17 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -40008,7 +42550,8 @@
         "lemma":"mahat",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:603",
@@ -40101,6 +42644,35 @@
         "lemma":"keśava",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāyoḥ",
+        "lemma":"vāyu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"keśave",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -40139,7 +42711,8 @@
         "lemma":"rūpin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_visnutattvavinirnaya:605",
@@ -40181,6 +42754,17 @@
         "unsandhied":"te",
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇāya",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -40255,6 +42839,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānandatīrtha",
+        "lemma":"ānandatīrtha",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"viṣa-aṇutattvavinirṇaye",
+        "lemma":"viṣa aṇutattvavinirṇaya",
+        "type":"TEXT",
+        "words":[
+          8,
+          10
+        ]
+      }
     ]
   },
   {
@@ -40277,6 +42881,17 @@
         "unsandhied":"vinirṇayaḥ",
         "lemma":"vinirṇaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇutattva-vinirṇayaḥ",
+        "lemma":"viṣṇutattva vinirṇaya",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -40305,6 +42920,17 @@
         "unsandhied":"astu",
         "lemma":"as",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   }

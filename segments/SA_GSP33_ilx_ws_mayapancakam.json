@@ -60,7 +60,8 @@
         "lemma":"śūnya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:1",
@@ -118,7 +119,8 @@
         "lemma":"māyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:2",
@@ -181,7 +183,8 @@
         "lemma":"sadyas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:3",
@@ -239,7 +242,8 @@
         "lemma":"māyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:4",
@@ -297,7 +301,8 @@
         "lemma":"niyojay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:5",
@@ -355,7 +360,8 @@
         "lemma":"māyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:6",
@@ -423,7 +429,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:7",
@@ -486,7 +493,8 @@
         "lemma":"māyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP33_ilx_ws_mayapancakam:8",
@@ -548,6 +556,26 @@
         "unsandhied":"prakāmam",
         "lemma":"prakāma",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"hara",
+        "lemma":"hara",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -612,6 +640,26 @@
         "lemma":"māyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"hara",
+        "lemma":"hara",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -675,6 +723,17 @@
         "lemma":"śiṣya",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"govinda",
+        "lemma":"govinda",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -712,6 +771,26 @@
         "unsandhied":"saṃpūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaṅkara",
+        "lemma":"śaṃkara",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"māyāpañcakam",
+        "lemma":"māyāpañcaka",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   }
