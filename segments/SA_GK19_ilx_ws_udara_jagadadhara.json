@@ -75,7 +75,8 @@
         "lemma":"intara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_udara_jagadadhara:1",
@@ -163,6 +164,17 @@
         "lemma":"hari",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -241,7 +253,8 @@
         "lemma":"anugraha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_udara_jagadadhara:3",
@@ -344,7 +357,8 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_udara_jagadadhara:4",
@@ -452,7 +466,8 @@
         "lemma":"amala",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_udara_jagadadhara:5",
@@ -529,6 +544,44 @@
         "unsandhied":"mama",
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -613,7 +666,8 @@
         "lemma":"ekaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_udara_jagadadhara:7",
@@ -691,6 +745,7 @@
         "lemma":"prati",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

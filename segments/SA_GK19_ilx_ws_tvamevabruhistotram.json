@@ -20,6 +20,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇeśāya",
+        "lemma":"gaṇeśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -83,7 +94,8 @@
         "lemma":"garīyas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:2",
@@ -146,7 +158,8 @@
         "lemma":"deśa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:3",
@@ -203,6 +216,17 @@
         "unsandhied":"iha",
         "lemma":"iha",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ayodhyā",
+        "lemma":"ayodhyā",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -262,7 +286,8 @@
         "lemma":"cetas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:5",
@@ -320,7 +345,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:6",
@@ -398,6 +424,17 @@
         "lemma":"han",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kharaḥ",
+        "lemma":"khara",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -460,6 +497,17 @@
         "unsandhied":"eva",
         "lemma":"eva",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rāvaṇaḥ",
+        "lemma":"rāvaṇa",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -539,7 +587,8 @@
         "lemma":"bhī",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:9",
@@ -601,6 +650,35 @@
         "unsandhied":"bhedaḥ",
         "lemma":"bheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sītā",
+        "lemma":"sītā",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"daśa",
+        "lemma":"daśan",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kandhareṇa",
+        "lemma":"kaṃdhara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -665,7 +743,8 @@
         "lemma":"kheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:11",
@@ -743,7 +822,8 @@
         "lemma":"tan",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_tvamevabruhistotram:12",
@@ -811,6 +891,17 @@
         "lemma":"brū",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāratam",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -848,6 +939,26 @@
         "unsandhied":"sampūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maṇiśarma",
+        "lemma":"maṇiśarman",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"tvamevabrūhistotram",
+        "lemma":"tvamevabrūhistotra",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   }

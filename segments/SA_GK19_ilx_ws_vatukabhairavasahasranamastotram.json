@@ -30,6 +30,17 @@
         "lemma":"stotra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vaṭuka-bhairava-sahasranāma-stotram",
+        "lemma":"vaṭuka bhairava sahasranāman stotra",
+        "type":"TEXT",
+        "words":[
+          1,
+          5
+        ]
+      }
     ]
   },
   {
@@ -48,7 +59,8 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:2",
@@ -81,7 +93,8 @@
         "lemma":"vand",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:3",
@@ -119,7 +132,8 @@
         "lemma":"brū",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:4",
@@ -162,7 +176,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:5",
@@ -210,7 +225,8 @@
         "lemma":"īśvara",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:6",
@@ -232,6 +248,17 @@
         "unsandhied":"uvāca",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahādevaḥ",
+        "lemma":"mahādeva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -316,6 +343,35 @@
         "lemma":"devatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vaṭuka-bhairava-sahasranāma-mālā",
+        "lemma":"vaṭuka bhairava sahasranāman mālā",
+        "type":"TEXT",
+        "words":[
+          2,
+          6
+        ]
+      },
+      {
+        "text":"brahmānanda-bhairava",
+        "lemma":"brahmānanda bhairava",
+        "type":"PERSON",
+        "words":[
+          7,
+          9
+        ]
+      },
+      {
+        "text":"vaṭuka-bhairavaḥ",
+        "lemma":"vaṭuka bhairava",
+        "type":"DEITY",
+        "words":[
+          12,
+          14
+        ]
+      }
     ]
   },
   {
@@ -369,28 +425,32 @@
         "lemma":"viniyoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:9",
     "original":"vaṭukaḥ kāmado nātho nāthapriyaḥ prabhākaraḥ।",
     "analyzed":"          ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:10",
     "original":"bhairavo bhītihā darpaḥ kandarpo mīnaketanaḥ ॥ 3",
     "analyzed":"          ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:11",
     "original":"radro vaṭurvibhūtīśo bhūtanāthaḥ prajāpatiḥ ।",
     "analyzed":"            ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:12",
@@ -428,28 +488,32 @@
         "lemma":"vallabha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:13",
     "original":"devo daityeśvaro vīro vīravandho divākaraḥ ।",
     "analyzed":"           ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:14",
     "original":"balipriyaḥ suraśreṣṭhaḥ kaniṣṭhaḥ kaniṣṭhaśiśuḥ ॥ 5",
     "analyzed":"             ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:15",
     "original":"mahābalo mahātejā vittajit dhyutivardhanaḥ ।",
     "analyzed":"              ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:16",
@@ -482,6 +546,17 @@
         "lemma":"bhūtanāyaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhūtanāyakaḥ",
+        "lemma":"bhūtanāyaka",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -489,70 +564,80 @@
     "original":"kālaḥ kapālakāmādivikāraḥ kāmamardanaḥ।",
     "analyzed":"              ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:18",
     "original":"kāmikāramaṇaḥ kāmī nāyakaḥ kālikāpriyaḥ॥ 7",
     "analyzed":"          ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:19",
     "original":"kālīśaḥ kāminīkāntaḥ kālikānandavardhanaḥ।",
     "analyzed":"             ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:20",
     "original":"kālikāhṛdayajñānī kālikātanayo nayaḥ ।। 8",
     "analyzed":"         ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:21",
     "original":"khageśaḥ khecaraḥ kheṭo viśiṣṭaḥ kheṭakapriyaḥ।",
     "analyzed":"             ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:22",
     "original":"kumāraḥ krodhanaḥ kālīpriyaḥ parvatarakṣakaḥ॥ 9",
     "analyzed":"         ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:23",
     "original":"gaṇejyo gaṇano gūḍho gūḍhāśayo gaṇeśvaraḥ ।",
     "analyzed":"             ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:24",
     "original":"gaṇanātho gaṇaśreṣṭho gaṇamukhyo gaṇapriyaḥ॥ 10",
     "analyzed":"           ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:25",
     "original":"ghoranātho ghanaśyāmo ghanamūrtirghanātmakaḥ ।",
     "analyzed":"            ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:26",
     "original":"ghoranāśo ghaneśāno dhanapatirdhanātmakaḥ ।। 11",
     "analyzed":"           ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:27",
@@ -595,7 +680,8 @@
         "lemma":"acara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:28",
@@ -633,63 +719,72 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:29",
     "original":"chatrī chatrapatiśchatrachinnanāsāmanaḥ priyaḥ।",
     "analyzed":"                     ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:30",
     "original":"chinnābhaśchinnasantāpachardirācchardanandanaḥ ॥ 13",
     "analyzed":"            ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:31",
     "original":"jano jiṣṇurjaṭīśāno janārdano janeśvaraḥ ।",
     "analyzed":"            ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:32",
     "original":"janauko janasantoṣo janajāḍya vināśanaḥ ।। 14",
     "analyzed":"        ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:33",
     "original":"janaprastho janārādhyo janādhyakṣo janapriyaḥ ।",
     "analyzed":"           ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:34",
     "original":"jīvahā jīvado janturjīvanātho janeśvaraḥ ॥ 15",
     "analyzed":"            ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:35",
     "original":"jayado jitvaro jiṣṇurjayaśrīḥ jayavardhanaḥ ।",
     "analyzed":"              ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:36",
     "original":"jayābhūmirjayākāro jayaheturjayeśvaraḥ ।। 16",
     "analyzed":"            ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:37",
@@ -732,14 +827,16 @@
         "lemma":"ātmabhū",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:38",
     "original":"jñabheśvarī harirbhartā vibhartā bhṛtyakeśvaraḥ ।। 17",
     "analyzed":"          ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:39",
@@ -777,21 +874,24 @@
         "lemma":"nāyaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:40",
     "original":"ṭhakārabhūṣṭharandhreśāṣṭirīśāṣṭakurapatiḥ ।। 18",
     "analyzed":"                ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:41",
     "original":"ḍuḍīḍakkāpriyaḥ pāntho ḍuṇḍhirājo nirantakaḥ।",
     "analyzed":"           ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:42",
@@ -839,21 +939,24 @@
         "lemma":"prabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:43",
     "original":"ṛkṣaraḥ ṛkṣakastambhastārkṣyakastambhadeśvaraḥ।",
     "analyzed":"             ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:44",
     "original":"sthalajaḥ sthāvarasthātā sthirabuddhiḥ sthitendriyaḥ ॥ 20",
     "analyzed":"               ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:45",
@@ -901,49 +1004,56 @@
         "lemma":"āśaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:46",
     "original":"daro dāmodaro dambho dāḍimīkusumapriyaḥ ॥ 21",
     "analyzed":"            ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:47",
     "original":"dāridhryahādimī divyo divyadeho divaprabhaḥ ।",
     "analyzed":"             ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:48",
     "original":"dīkṣākāro divānātho divaseśo divākaraḥ ॥ 22",
     "analyzed":"           ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:49",
     "original":"dīrghaśāntirdalajyotirdaleśo dalasundaraḥ ।",
     "analyzed":"           ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:50",
     "original":"dalapriyo dalābhāśo dalaśreṣṭho dalaprabhuḥ ॥ 23",
     "analyzed":"          ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:51",
     "original":"dalakāntirdalākāro dalasevyo dalārcitaḥ ।",
     "analyzed":"            ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:52",
@@ -986,42 +1096,48 @@
         "lemma":"ākṛti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:53",
     "original":"dānaveśo dayāsindhurdayālurdīnavallabhaḥ ।",
     "analyzed":"            ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:54",
     "original":"dhaneśo dhanado dharmo dhanarājo dhanapriyaḥ ।। 25",
     "analyzed":"            ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:55",
     "original":"dhanaprado dhanādhyakṣo dhanamānyo dhanañjayaḥ।",
     "analyzed":"           ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:56",
     "original":"dhīvaro dhātuko dhātā dhūmro dhūmacchavivardhanaḥ ॥26",
     "analyzed":"               ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:57",
     "original":"dhaniṣṭho dhanalacchatrī dhanakāmyo dhaneśvaraḥ।",
     "analyzed":"            ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:58",
@@ -1054,35 +1170,40 @@
         "lemma":"dharaṇīprabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:59",
     "original":"dharānātho dharādhīśo dharaṇīnāyako dharaḥ ।",
     "analyzed":"          ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:60",
     "original":"dharākānto dharāpālo dharaṇībhṛddharāpriyaḥ ॥ 28",
     "analyzed":"             ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:61",
     "original":"dharādhāro dharādhṛṣṇo dhṛtarāṣṭro dhanīśvaraḥ ।",
     "analyzed":"              ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:62",
     "original":"nārado narado netā natipūjyo natiprabhuḥ ॥ 29",
     "analyzed":"            ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:63",
@@ -1130,49 +1251,56 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:64",
     "original":"pāṇḍavaḥ pārthasampūjyaḥ pāthodaḥ praṇataḥ pṛthuḥ॥ 30",
     "analyzed":"           ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:65",
     "original":"purāṇaḥ prāṇado pāntho pāñcālī pāvakaprabhuḥ ।",
     "analyzed":"           ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:66",
     "original":"pṛthivīśaḥ pṛthāsūnuḥ pṛthivībhṛtyakeśvaraḥ ॥ 31",
     "analyzed":"               ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:67",
     "original":"pūrvaśūrapatiḥ śreyān prītidaḥ prītivardhanaḥ ।",
     "analyzed":"            ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:68",
     "original":"pārvatīśaḥ pareśānaḥ pārvatīhṛdayapriyaḥ ॥ 32",
     "analyzed":"            ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:69",
     "original":"pārvatīramaṇaḥ pūtaḥ pavitraḥ pāpanāśanaḥ ।",
     "analyzed":"            ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:70",
@@ -1215,49 +1343,56 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:71",
     "original":"parveśaḥ parvatādhīśaḥ parvato nāyakātmajaḥ ।",
     "analyzed":"            ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:72",
     "original":"phālgunaḥ phalguno nāthaḥ phaṇeśaḥ phaṇirakṣakaḥ ॥ 34",
     "analyzed":"            ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:73",
     "original":"phaṇīpatiḥ phaṇīśānaḥ phaṇālindaḥ phaṇākṛtiḥ।",
     "analyzed":"              ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:74",
     "original":"balabhadro balī bālo baladhīrbalavardhanaḥ ।। 35",
     "analyzed":"           ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:75",
     "original":"balaprāṇo balādhīśo balidānapriyaṅkaraḥ।",
     "analyzed":"             ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:76",
     "original":"balirājo baliprāṇo balinātho baliprabhuḥ॥ 36",
     "analyzed":"          ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:77",
@@ -1295,35 +1430,40 @@
         "lemma":"priyadarśana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:78",
     "original":"bhadrī bhadraprado bhīmo bhīmaseno bhayaṅkaraḥ ॥ 37",
     "analyzed":"           ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:79",
     "original":"bhavyo bhavyapriyo bhūtapatirbhūtavināśakaḥ ।",
     "analyzed":"             ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:80",
     "original":"bhūteśo bhūtido bhargo bhūtabhavyo bhaveśvaraḥ ॥ 38",
     "analyzed":"             ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:81",
     "original":"bhavānīśo bhaveśānī bhavānīnāyako bhavaḥ ।",
     "analyzed":"          ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:82",
@@ -1356,6 +1496,17 @@
         "lemma":"maheśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśvaraḥ",
+        "lemma":"maheśvara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -1363,133 +1514,152 @@
     "original":"maharṣirmadano mantho mithuneśo'marādhipaḥ ।",
     "analyzed":"                   ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:84",
     "original":"marīcirmañjulo moho mohahā mohamardanaḥ ॥ 40",
     "analyzed":"          ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:85",
     "original":"mohako mohano medhāpriyo mohavināśakaḥ।",
     "analyzed":"            ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:86",
     "original":"mahīpatirmaheśāno mahārājo maheśvaraḥ ।। 41",
     "analyzed":"          ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:87",
     "original":"mahīśvaro mahīpālo mahīnātho mahīpriyaḥ ।",
     "analyzed":"            ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:88",
     "original":"mahīdharo mahīśāno madhurājo munipriyaḥ ॥ 42",
     "analyzed":"           ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:89",
     "original":"maunī maunadharo medho mandāro mativardhanaḥ",
     "analyzed":"             ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:90",
     "original":"matido mandharo mantro mantrīśo mantranāyakaḥ ॥ 43",
     "analyzed":"           ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:91",
     "original":"medhāvī mānado mānī mānahā mānamardanaḥ ।",
     "analyzed":"            ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:92",
     "original":"mīnago makarādhīśo makaro maṇirajitaḥ ॥ 44",
     "analyzed":"           ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:93",
     "original":"maṇiramyo maṇibhrātā maṇimaṇḍala maṇḍitaḥ ।",
     "analyzed":"           ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:94",
     "original":"mantriṇo mantrado mugdho mokṣado mokṣavallabhaḥ ॥ 45",
     "analyzed":"             ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:95",
     "original":"mallo mallapiyo mantro melako melanaprabhaḥ",
     "analyzed":"           ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:96",
     "original":"mallikāgandharamaṇo mālatīkusumaprabhaḥ ॥ 46",
     "analyzed":"             ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:97",
     "original":"mālatīśo maghādhīśo māghamūrtirmagheśvaraḥ ।",
     "analyzed":"             ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:98",
     "original":"mūlābho mūlahā mūlo mūlado mūlasambhavaḥ ॥ 47",
     "analyzed":"           ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:99",
     "original":"māṇikyarociḥ sammugdho maṇikūṭo maṇipriyaḥ।",
     "analyzed":"         ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:100",
     "original":"mukundo madano mando madavandyo manuprabhuḥ ॥ 48",
     "analyzed":"             ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:101",
     "original":"manasastho menakādhīśo menakāpriyadarśanaḥ ।",
     "analyzed":"              ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:102",
@@ -1527,6 +1697,17 @@
         "lemma":"yadunāyaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yamaḥ",
+        "lemma":"yama",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -1534,133 +1715,152 @@
     "original":"yācako yajñako yajño yajñeśo yajñavardhanaḥ ।",
     "analyzed":"             ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:104",
     "original":"ramāpatī ramādhīśo rameśo rāmavallabhaḥ ॥ 50",
     "analyzed":"            ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:105",
     "original":"ramāpatī ramānātho ramākānto rameśvaraḥ।",
     "analyzed":"            ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:106",
     "original":"revatīramaṇo rāmo rāmeśo rāmanandanaḥ ॥ 51",
     "analyzed":"          ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:107",
     "original":"ramyamūrtī ratīśāno rākāyā nāyako raviḥ ।",
     "analyzed":"          ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:108",
     "original":"lakṣmīgharoṃ lalajjihvo lakṣmībījajape rataḥ ॥ 52",
     "analyzed":"                ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:109",
     "original":"lampaṭo lambarājeśo lambadeśo lakārabhūḥ ।",
     "analyzed":"            ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:110",
     "original":"vāmano vallabho vandhyo vanamālī valeśvaraḥ॥ 53",
     "analyzed":"            ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:111",
     "original":"vaśastho vanago vandhyo vanarājo vanāhlayaḥ।",
     "analyzed":"           ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:112",
     "original":"vanecaro vanādhīśo vanamālāvibhūṣaṇaḥ ॥ 54",
     "analyzed":"              ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:113",
     "original":"veṇupriyo vanākāro vanarādhyo vanaprabhuḥ ।",
     "analyzed":"           ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:114",
     "original":"śambhuḥ śaṅkarasantuṣṭaḥ śambarāriḥ sanātanaḥ ॥ 55",
     "analyzed":"            ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:115",
     "original":"śabarīpraṇataḥ śālaḥ śilīmukhadhvanipriyaḥ ।",
     "analyzed":"             ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:116",
     "original":"śakulaḥ śallakaḥ śīlaḥ śītaraśmiḥ sitāṃśukaḥ ॥ 56",
     "analyzed":"           ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:117",
     "original":"śīladaḥ śīkaraḥ śīlaḥ śīlaśālī śanaiścaraḥ ।",
     "analyzed":"           ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:118",
     "original":"siddhaḥ siddhikaraḥ sādhyaḥ siddhibhūḥ siddhibhāvanaḥ।। 57",
     "analyzed":"                ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:119",
     "original":"siddhāntavallabhaḥ sindhuḥ sindhutīraniṣevakaḥ ।",
     "analyzed":"            ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:120",
     "original":"sindhupatiḥ surādhīśaḥ sarasīruhalocanaḥ॥ 58",
     "analyzed":"            ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:121",
     "original":"saritpatissaritsaṃsthaḥ saraḥ sindhusarovaraḥ।",
     "analyzed":"            ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:122",
@@ -1698,14 +1898,16 @@
         "lemma":"sita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:123",
     "original":"sindhurājaḥ sadābhūtaḥ sadāśivaḥ satāṅgatiḥ ।",
     "analyzed":"            ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:124",
@@ -1743,42 +1945,48 @@
         "lemma":"pati",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:125",
     "original":"sūryaḥ sūryapatiḥ sevyaḥ sevāpriyaḥ sanātanaḥ।",
     "analyzed":"           ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:126",
     "original":"sanīśaḥ śaśināthaḥ satīsevyaḥ satīrataḥ ॥ 61",
     "analyzed":"           ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:127",
     "original":"satīprāṇaḥ satīnāthassatīsevyaḥ satīśvaraḥ।",
     "analyzed":"            ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:128",
     "original":"siddharājaḥ satītuṣṭaḥ sacivaḥ savyavāhanaḥ ॥ 62",
     "analyzed":"          ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:129",
     "original":"satīnāyakasantuṣṭaḥ savyasācī samantakaḥ ।",
     "analyzed":"          ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:130",
@@ -1791,14 +1999,16 @@
         "lemma":"da",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:131",
     "original":"sarvārādhyaḥ śacīvācyaḥ satīpatiḥ susevitaḥ ।",
     "analyzed":"             ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:132",
@@ -1826,7 +2036,8 @@
         "lemma":"samudrapriyadarśana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:133",
@@ -1839,175 +2050,200 @@
         "lemma":"para",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:134",
     "original":"sarasījaladākāraḥ sarasījaladārcitaḥ ॥ 65",
     "analyzed":"               ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:135",
     "original":"sāmudrikaḥ samudrātmā sevyamānaḥ sureśvaraḥ ।",
     "analyzed":"sāmudrikaḥ samudra ātmā sevyamānaḥ sureśvaraḥ ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:136",
     "original":"surasevyaḥ sureśānaḥ suranāthassureśvaraḥ ॥ 66",
     "analyzed":"            ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:137",
     "original":"surādhyakṣaḥ surārādhyaḥ surabṛndaviśāradaḥ ।",
     "analyzed":"               ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:138",
     "original":"suraśreṣṭhaḥ surāprāṇaḥ surasindhunivāsinaḥ ।। 67",
     "analyzed":"            ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:139",
     "original":"sudhāpriyaḥ sudhādhīśaḥ sudhāsādhyaḥ sudhāpatiḥ ।",
     "analyzed":"            ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:140",
     "original":"sudhānāthaḥ sudhābhūtaḥ sudhāsāgarasevitaḥ ॥ 68",
     "analyzed":"              ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:141",
     "original":"hāṭako hīrako hantā hāṭako ruciraprabhaḥ ।",
     "analyzed":"           ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:142",
     "original":"havyavāho haridrābho haridrārasamardanaḥ । 69",
     "analyzed":"             ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:143",
     "original":"hetirheturharirnātho harinātho haripriyaḥ ।",
     "analyzed":"            ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:144",
     "original":"haripūjyo hariprāṇo harihṛṣṭo haridrakaḥ ।। 70",
     "analyzed":"          ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:145",
     "original":"harīśo hantriko hīro harināma parāyaṇaḥ ।",
     "analyzed":"           ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:146",
     "original":"harimugdho harīramyo haridāso harīśvaraḥ ॥ 71",
     "analyzed":"            ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:147",
     "original":"iro harapatirhāro hariṇīcittahārakaḥ ।",
     "analyzed":"           ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:148",
     "original":"haro hito hariprāṇo harivāhanaśomanaḥ ।। 72",
     "analyzed":"              ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:149",
     "original":"haṃso hāsapriyo huṃhuṃ hutabhuk hutavāhanaḥ ।",
     "analyzed":"            ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:150",
     "original":"hutāśano havī hikko hālāhalahalāyudhaḥ ।। 73",
     "analyzed":"               ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:151",
     "original":"halākāro halīśāno halipūjyo halipriyaḥ ।",
     "analyzed":"           ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:152",
     "original":"haraputro harotsāho harasūnurharātmajaḥ ॥ 74",
     "analyzed":"            ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:153",
     "original":"harabandho harādhīśo harāntako harākṛtiḥ।",
     "analyzed":"             ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:154",
     "original":"haraprāṇo haramānyo haravairivināśanaḥ ॥ 75",
     "analyzed":"              ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:155",
     "original":"haraśatrurharābhyarcyo huṅkāro hariṇīpriyaḥ ।",
     "analyzed":"               ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:156",
     "original":"hāṭakeśo hareśāno hāṭakapriyadarśanaḥ ॥ 76",
     "analyzed":"            ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:157",
     "original":"hāṭako hāṭakaprāṇo hāṭabhūṣaṇabhūṣakaḥ ।",
     "analyzed":"             ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:158",
@@ -2040,42 +2276,48 @@
         "lemma":"āhvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:159",
     "original":"haṃsīpatirharonmatto haṃsīśo haravallabhaḥ ।",
     "analyzed":"            ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:160",
     "original":"harapuṣpaprabho haṃsīpriyo haṃsavilāsitaḥ ॥ 78",
     "analyzed":"             ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:161",
     "original":"harajīvarato hārī harito haritāṃpatiḥ ।",
     "analyzed":"          ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:162",
     "original":"haritprabhurharitpālo haridantaranāyakaḥ ॥ 79",
     "analyzed":"            ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:163",
     "original":"haridīśo haritprāyo haripriyapriyā hitaḥ ।",
     "analyzed":"          ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:164",
@@ -2118,6 +2360,35 @@
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"herambaḥ",
+        "lemma":"heramba",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"herambaḥ",
+        "lemma":"heramba",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"harī",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2125,112 +2396,128 @@
     "original":"heramba prāṇasaṃhartā herambahṛdayapriyaḥ ।",
     "analyzed":"                 ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:166",
     "original":"kṣamāpatiḥ kṣaṇaṃ kṣāntaḥ kṣuradhāraḥ kṣitīśvaraḥ ॥ 81",
     "analyzed":"             ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:167",
     "original":"kṣitīśaḥ kṣitibhṛt kṣīṇaḥ kṣitipālaḥ kṣitiprabhuḥ ।",
     "analyzed":"            ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:168",
     "original":"kṣitīśānaḥ kṣitiprāṇaḥ kṣitināyaka sātpriyaḥ॥ 82",
     "analyzed":"            ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:169",
     "original":"kṣitirājaḥ kṣaṇādhīśaḥ kṣaṇapatiḥ kṣaṇeśvaraḥ ।",
     "analyzed":"             ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:170",
     "original":"kṣaṇapriyaḥ kṣamānāthaḥ kṣaṇadānāyakapriyaḥ॥ 83",
     "analyzed":"           ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:171",
     "original":"kṣaṇikaḥ kṣaṇakādhīśaḥ kṣaṇadāprāṇadaḥ kṣamī ।",
     "analyzed":"            ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:172",
     "original":"kṣamaḥ kṣoṇīpatiḥ kṣobhaḥ kṣobhakārī kṣamāpriyaḥ ॥ 84",
     "analyzed":"             ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:173",
     "original":"kṣamāśīlaḥ kṣamārūpaḥ kṣamāmaṇḍalamaṇḍitaḥ।",
     "analyzed":"             ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:174",
     "original":"kṣamānāthaḥ kṣamādhāraḥ kṣamādhārī kṣamādharaḥ॥ 85",
     "analyzed":"           ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:175",
     "original":"kṣemakṣīṇarujākṣudraḥ kṣudrapālaviśāradaḥ ।",
     "analyzed":"                 ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:176",
     "original":"kṣudrāsanaḥ kṣaṇākāraḥ kṣīrapānakatatparaḥ ॥ 86",
     "analyzed":"                 ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:177",
     "original":"kṣīraśāyī kṣaṇeśānaḥ kṣeṇībhṛt kṣaṇadotsavaḥ।",
     "analyzed":"             ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:178",
     "original":"kṣemaṅkarakṣamālubdhaḥ kṣamāhṛdayamaṇḍanaḥ ।। 87",
     "analyzed":"             ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:179",
     "original":"nīlādrirucirāveśaḥ nīlopacitasannibhaḥ ।",
     "analyzed":"                                          ",
     "folio":18,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:180",
     "original":"nīlamaṇiprabhāramyo nīlabhūṣaṇabhūṣitaḥ ।। 88",
     "analyzed":"            ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:181",
@@ -2273,91 +2560,104 @@
         "lemma":"vibhūṣay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:182",
     "original":"muṇḍastho muṇḍasantuṣṭo muṇḍamālādharo nayaḥ ॥ 89",
     "analyzed":"               ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:183",
     "original":"digvāsā viditākāro digambaravarapradaḥ ।",
     "analyzed":"                                        ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:184",
     "original":"digambarīśa ānandī digbandha priyanandanaḥ ॥ 90",
     "analyzed":"            ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:185",
     "original":"piṅgalaikajaṭo hṛṣṭo ḍamarūvādanapriyaḥ।",
     "analyzed":"             ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:186",
     "original":"śreṇīkaraḥ śreṇāśāyaḥ khaḍgadhṛk khaṅgapālakaḥ ।। 91",
     "analyzed":"             ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:187",
     "original":"śūlahasto mataṅgābho mātaṅgotsavasundaraḥ ।",
     "analyzed":"              ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:188",
     "original":"abhayaṅkara ūrvaṅko laṅkāpatirvināyakaḥ ।। 92",
     "analyzed":"abhayaṅkaraḥ ūrvaṅkaḥ laṅkāpatiḥ vināyakaḥ ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:189",
     "original":"nageśayo nageśāno nāgamaṇḍalamaṇḍitaḥ ।",
     "analyzed":"            ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:190",
     "original":"nāgākāro nāgādhīśo nāgaśāyī nāgapriyaḥ ॥ 93",
     "analyzed":"           ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:191",
     "original":"ghaṭotsarvo ghaṭākāro ghaṇṭāvādhyaviśāradaḥ ।",
     "analyzed":"                   ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:192",
     "original":"kapālapāṇirambeśaḥ kapālāśanaśāradaḥ ॥ 94",
     "analyzed":"            ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:193",
     "original":"padmapāṇiḥ karālāsyastrinetro nāgavallabhaḥ ।",
     "analyzed":"            ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:194",
@@ -2400,98 +2700,112 @@
         "lemma":"nāyaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:195",
     "original":"apamṛtyuharo māyāmohamūlavināśakaḥ ।",
     "analyzed":"             ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:196",
     "original":"āyukaḥ kamalānāthaḥ kamalākāntavallabhaḥ ॥ 96",
     "analyzed":"              ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:197",
     "original":"rājyado rājarājeśo rājavatsadaśobhanaḥ ।",
     "analyzed":"                                                                   ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:198",
     "original":"ḍākinīnāyako nityo nityadharmaparāyaṇaḥ ॥ 97",
     "analyzed":"            ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:199",
     "original":"ḍākinīhṛdayajñānī ḍākinīdehanāyakaḥ ।",
     "analyzed":"            ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:200",
     "original":"ḍākinīprāṇadaḥ siddhaḥ śraddheyacarito vibhuḥ ॥ 98",
     "analyzed":"             ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:201",
     "original":"hemaprabho himeśāno himānīpriyadarśanaḥ ।",
     "analyzed":"             ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:202",
     "original":"hemado narmado mānī nāmadheyo nagātmakaḥ ॥ 99",
     "analyzed":"               ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:203",
     "original":"vaikuṇṭho vāsukiprāṇo vāsukīkaṇṭhabhūṣaṇaḥ ।",
     "analyzed":"                 ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:204",
     "original":"kuṇḍalīśo makhadhvaṃsī makharājo makheśvaraḥ ॥ 100",
     "analyzed":"            ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:205",
     "original":"makhākāro makhādhīśo makhamālivibhūṣaṇaḥ ।",
     "analyzed":"               ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:206",
     "original":"ambikāvallabho vāṇīmatirvāṇīviśāradaḥ ।। 101",
     "analyzed":"              ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:207",
     "original":"vāṇīśo vacanaprāṇo vacanastho vanapriyaḥ ।",
     "analyzed":"            ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:208",
@@ -2504,112 +2818,128 @@
         "lemma":"hi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:209",
     "original":"paṭupriyo durārādhyo dāridryabhañjanakṣamaḥ ।",
     "analyzed":"              ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:210",
     "original":"tarkatarkapriyo'tarkyo vitarkyastarkavallabhaḥ ॥ 103",
     "analyzed":"            ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:211",
     "original":"tarkasiddhaḥ susiddhātmā siddhadeho grahāsanaḥ ।",
     "analyzed":"             ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:212",
     "original":"grahagarvo graheśāno gandho gandhīviśāradaḥ ॥ 104",
     "analyzed":"               ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:213",
     "original":"maṅgalaṃ maṅgalākāro maṅgalavādyavādakaḥ ।",
     "analyzed":"              ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:214",
     "original":"maṅgalīśo vimānastho vimānaikasunāyakaḥ ॥ 105",
     "analyzed":"              ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:215",
     "original":"budheśo vividhādhīśo budhavāro budhākaraḥ ।",
     "analyzed":"            ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:216",
     "original":"budhanātho budhaprīto budhavandyo budhādhipaḥ ॥ 106",
     "analyzed":"            ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:217",
     "original":"budhasiddho budhaprāṇo budhapriyo budhobudhaḥ ।",
     "analyzed":"              ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:218",
     "original":"somaḥ somasamākāraḥ somapāḥ somanāyakaḥ ॥ 107",
     "analyzed":"            ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:219",
     "original":"somaprabhaḥ somasiddho manaḥprāṇapraṇāyakaḥ।",
     "analyzed":"             ",
     "folio":22,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:220",
     "original":"kāmagaḥ kāmahā bauddha kāmanāphalado'dhipaḥ ॥ 109",
     "analyzed":"             ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:221",
     "original":"tridaśo daśarātrīśo daśānanavināśakaḥ ।",
     "analyzed":"            ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:222",
     "original":"lakṣmaṇo lakṣasambhartā lakṣyasaṃkhyo manaḥpriyaḥ॥ 109",
     "analyzed":"           ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:223",
     "original":"vibhāvasurnaveśāno nāyako nagarapriyaḥ ।",
     "analyzed":"            ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:224",
@@ -2652,28 +2982,32 @@
         "lemma":"ākṛti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:225",
     "original":"narapatirnareśāno nārāyaṇo nareśvaraḥ ।",
     "analyzed":"           ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:226",
     "original":"anilo māruto māso māṃsaikarasasevitaḥ ॥ 111",
     "analyzed":"anilaḥ mārutaḥ māsaḥ māṃsa eka rasa sevitaḥ ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:227",
     "original":"marīciramareśāno māgadho magadhaprabhuḥ ।",
     "analyzed":"              ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:228",
@@ -2711,7 +3045,8 @@
         "lemma":"nivāsin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:229",
@@ -2744,70 +3079,80 @@
         "lemma":"kuhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:230",
     "original":"bṛhaspatiḥ kaviḥ śukraḥ śāradāsādhanapriyaḥ॥ 113",
     "analyzed":"             ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:231",
     "original":"śāradāsādhakaprāṇaḥ śāradāsevakotsukaḥ।",
     "analyzed":"               ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:232",
     "original":"śāradāsādhakaśreṣṭho madhupānasadāratiḥ ॥ 114",
     "analyzed":"               ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:233",
     "original":"modakādānasamprīto modakāmodamoditaḥ।",
     "analyzed":"           ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:234",
     "original":"āmodānandano nando nandikeśo maheśvaraḥ ॥ 115",
     "analyzed":"            ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:235",
     "original":"nandipriyo nadīnātho nadītīratarustathā ।",
     "analyzed":"             ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:236",
     "original":"tapanastāpanastaptā tāpahā tāpakārakaḥ ॥ 116",
     "analyzed":"            ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:237",
     "original":"pataṅgagomukho gauragopālo gopavardhanaḥ ।",
     "analyzed":"            ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:238",
     "original":"gopatirgopasaṃhartā govindaikapriyo'tigaḥ ॥ 117",
     "analyzed":"               ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:239",
@@ -2820,21 +3165,24 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:240",
     "original":"guṇapūjyo guṇopeto guṇavādyaguṇotsavaḥ ॥ 118",
     "analyzed":"                ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:241",
     "original":"guṇīsakevalo garbhaḥ sugarbho garbharakṣakaḥ ।",
     "analyzed":"           ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:242",
@@ -2872,105 +3220,120 @@
         "lemma":"pālaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:243",
     "original":"jagadīśo jaganmitro sagajāḍyavināśanaḥ ।",
     "analyzed":"          ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:244",
     "original":"jagatkartā jagaddhātā jagajjīvanajīvanaḥ ॥ 120",
     "analyzed":"            ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:245",
     "original":"mālatīpuṣpasamprīto mālatīkusumotsavaḥ ।",
     "analyzed":"             ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:246",
     "original":"mālatīkusumākāro mālatīkusumaprabhuḥ ॥ 121",
     "analyzed":"              ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:247",
     "original":"rasālamañjarīramyo rasālagandhasevitaḥ।",
     "analyzed":"             ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:248",
     "original":"rasālamañjarī lubdho rasālataruvallabhaḥ ॥ 122",
     "analyzed":"          ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:249",
     "original":"rasālapādapāsīno rasālaphalasundaraḥ।",
     "analyzed":"             ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:250",
     "original":"rasālarasasantuṣṭo rasālarasasālayaḥ ॥ 123",
     "analyzed":"            ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:251",
     "original":"ketakīpuṣpasantuṣṭaḥ ketakīgarbhasambhavaḥ ।",
     "analyzed":"           ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:252",
     "original":"ketakīpatrasaṅkāśaḥ ketakīprāṇanāśakaḥ ॥ 124",
     "analyzed":"            ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:253",
     "original":"gartastho gartagambhīro gartatīranivāsinaḥ ।",
     "analyzed":"               ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:254",
     "original":"gaṇasevyo gaṇādhyakṣo gaṇarājo gaṇāhvayaḥ ॥ 125",
     "analyzed":"            ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:255",
     "original":"ānandabhairavo bhīrurbhairaveśo rururbhagaḥ।",
     "analyzed":"              ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:256",
     "original":"subrahmaybhairavo nāmabhairavo bhūtabhāvanaḥ ॥ 126",
     "analyzed":"          ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:257",
@@ -3007,6 +3370,17 @@
         "unsandhied":"sannibhaḥ",
         "lemma":"saṃnibha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavī",
+        "lemma":"bhairavī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3045,6 +3419,17 @@
         "unsandhied":"bhairavam",
         "lemma":"bhairava",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vaṭuka-bhairavam",
+        "lemma":"vaṭuka bhairava",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
       }
     ]
   },
@@ -3089,7 +3474,8 @@
         "lemma":"durlabha",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:260",
@@ -3126,6 +3512,17 @@
         "unsandhied":"bhavet",
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yogendra",
+        "lemma":"yogendra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -3165,6 +3562,17 @@
         "lemma":"avāp",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśānaḥ",
+        "lemma":"maheśāna",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3198,7 +3606,8 @@
         "lemma":"nareśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:263",
@@ -3246,7 +3655,8 @@
         "lemma":"dhruvam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:264",
@@ -3284,7 +3694,8 @@
         "lemma":"yathāvidhi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:265",
@@ -3322,7 +3733,8 @@
         "lemma":"namaskṛ",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:266",
@@ -3365,7 +3777,8 @@
         "lemma":"kadācana",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:267",
@@ -3413,7 +3826,8 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:268",
@@ -3456,7 +3870,8 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:269",
@@ -3494,7 +3909,8 @@
         "lemma":"kesarin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:270",
@@ -3537,7 +3953,8 @@
         "lemma":"nī",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:271",
@@ -3575,7 +3992,8 @@
         "lemma":"kathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:272",
@@ -3618,7 +4036,8 @@
         "lemma":"udīray",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:273",
@@ -3655,6 +4074,17 @@
         "unsandhied":"prasādataḥ",
         "lemma":"prasāda",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vaṭukasya",
+        "lemma":"vaṭuka",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3694,7 +4124,8 @@
         "lemma":"durlabha",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:275",
@@ -3732,7 +4163,8 @@
         "lemma":"upakāraka",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:276",
@@ -3765,7 +4197,8 @@
         "lemma":"bhairavadīpaka",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:277",
@@ -3808,7 +4241,8 @@
         "lemma":"nirantaram",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:278",
@@ -3845,6 +4279,17 @@
         "unsandhied":"uttamam",
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"stavarāja",
+        "lemma":"stavarāja",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -3889,7 +4334,8 @@
         "lemma":"ciram",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:280",
@@ -3932,7 +4378,8 @@
         "lemma":"samanvita",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:281",
@@ -3975,7 +4422,8 @@
         "lemma":"jagant",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:282",
@@ -4023,7 +4471,8 @@
         "lemma":"vana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:283",
@@ -4056,7 +4505,8 @@
         "lemma":"siddhi",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:284",
@@ -4109,7 +4559,8 @@
         "lemma":"pradarśay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:285",
@@ -4157,7 +4608,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:286",
@@ -4205,7 +4657,8 @@
         "lemma":"saṃkula",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:287",
@@ -4248,7 +4701,8 @@
         "lemma":"susādhaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:288",
@@ -4291,7 +4745,8 @@
         "lemma":"surapriyā",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:289",
@@ -4349,7 +4804,8 @@
         "lemma":"bhaya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_vatukabhairavasahasranamastotram:290",
@@ -4397,6 +4853,17 @@
         "lemma":"maheśvarī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśvari",
+        "lemma":"maheśvarī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -4440,6 +4907,17 @@
         "lemma":"prabhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairava",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -4477,6 +4955,26 @@
         "unsandhied":"bhāṣitam",
         "lemma":"bhāṣ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sadāśivaḥ",
+        "lemma":"sadāśiva",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bhairaveṇa",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -4550,6 +5048,17 @@
         "unsandhied":"mahāsiddhayaḥ",
         "lemma":"mahāsiddhi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavarāja",
+        "lemma":"bhairavarāja",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -4639,6 +5148,17 @@
         "lemma":"sic",
         "tag":"Tense=Present, Mood=Imperative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maudgyam",
+        "lemma":"maudgya",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -4697,6 +5217,35 @@
         "lemma":"stotra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavatantre",
+        "lemma":"bhairavatantra",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"hara",
+        "lemma":"hara",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vaṭuka-bhairava-sahasranāma-stotram",
+        "lemma":"vaṭuka bhairava sahasranāman stotra",
+        "type":"TEXT",
+        "words":[
+          6,
+          10
+        ]
+      }
     ]
   },
   {
@@ -4710,6 +5259,7 @@
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

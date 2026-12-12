@@ -15,6 +15,17 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -47,6 +58,17 @@
         "unsandhied":"avadhūtāya",
         "lemma":"avadhūta",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dattātreyāya",
+        "lemma":"dattātreya",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -101,6 +123,26 @@
         "lemma":"śakti",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"harāya",
+        "lemma":"hara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -144,7 +186,8 @@
         "lemma":"sākṣin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:4",
@@ -187,7 +230,8 @@
         "lemma":"atī",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:5",
@@ -225,14 +269,16 @@
         "lemma":"viśveśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:6",
     "original":"viśvanāthaḥ tvaṃ viśvanāṭakasūtradhāraḥ",
     "analyzed":"              ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:7",
@@ -280,7 +326,8 @@
         "lemma":"nityam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:8",
@@ -328,7 +375,8 @@
         "lemma":"ānanda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:9",
@@ -361,7 +409,8 @@
         "lemma":"saccidānanda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:10",
@@ -388,6 +437,17 @@
         "unsandhied":"caitanyadattātreyaḥ",
         "lemma":"caitanyadattātreya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanyadattātreyaḥ",
+        "lemma":"caitanyadattātreya",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -417,6 +477,26 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanyadatta",
+        "lemma":"caitanyadatta",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"ātreyāya",
+        "lemma":"ātreya",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -424,21 +504,24 @@
     "original":"tvaṃ bhaktavatsalaḥ bhaktatārakaḥ bhaktarakṣakaḥ",
     "analyzed":"               ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:13",
     "original":"dayāghanaḥ bhajanapriyaḥ tvaṃ patitapāvanaḥ",
     "analyzed":"                     ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:14",
     "original":"karuṇākaraḥ bhavabhayaharaḥ || 5||",
     "analyzed":"          ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:15",
@@ -486,6 +569,26 @@
         "lemma":"ātmaja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"atri",
+        "lemma":"atri",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"anasūya",
+        "lemma":"anasūya",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -524,6 +627,26 @@
         "lemma":"nivāsin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīvallabhaḥ",
+        "lemma":"śrīvallabha",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"gāṇagagrāma",
+        "lemma":"gāṇagagrāma",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -531,14 +654,16 @@
     "original":"śrīmannṛsiṃhasarasvatī tvaṃ śrīnṛsiṃhabhānaḥ",
     "analyzed":"                ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:18",
     "original":"akkalakoṭanivāsī śrīsvāmīsamarthaḥ",
     "analyzed":"            ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:19",
@@ -586,6 +711,26 @@
         "lemma":"kṛṣṇasarasvatī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"karavīra",
+        "lemma":"karavīra",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"kṛṣṇasarasvatī",
+        "lemma":"kṛṣṇasarasvatī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -623,6 +768,17 @@
         "unsandhied":"sarasvatī",
         "lemma":"sarasvatī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mādhava-sarasvatī",
+        "lemma":"mādhava sarasvatī",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
       }
     ]
   },
@@ -682,7 +838,8 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:22",
@@ -715,7 +872,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:23",
@@ -763,7 +921,8 @@
         "lemma":"kāraka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:24",
@@ -795,6 +954,17 @@
         "unsandhied":"dattātreya",
         "lemma":"dattātreya",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dattātreya",
+        "lemma":"dattātreya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -844,7 +1014,8 @@
         "lemma":"prārthay",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_dattatharvasirsam:26",
@@ -871,6 +1042,17 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dattātreyāya",
+        "lemma":"dattātreya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -925,6 +1107,7 @@
         "lemma":"pracoday",
         "tag":"Tense=Present, Mood=Sub, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

@@ -10,7 +10,8 @@
         "lemma":"oṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:1",
@@ -38,7 +39,8 @@
         "lemma":"ji",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:2",
@@ -65,6 +67,17 @@
         "unsandhied":"maṅgalam",
         "lemma":"maṅgala",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"citsabha-īśāya",
+        "lemma":"citsabha īśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -99,6 +112,17 @@
         "lemma":"stotra",
         "tag":"Case=Vocative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭa-īśa-sahasranāma-stotra",
+        "lemma":"naṭa īśa sahasranāman stotra",
+        "type":"TEXT",
+        "words":[
+          1,
+          5
+        ]
+      }
     ]
   },
   {
@@ -117,7 +141,8 @@
         "lemma":"pīṭhikā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:5",
@@ -189,6 +214,17 @@
         "unsandhied":"mūrtaye",
         "lemma":"mūrti",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭa-īśāya",
+        "lemma":"naṭa īśa",
+        "type":"DEITY",
+        "words":[
+          8,
+          10
+        ]
       }
     ]
   },
@@ -263,6 +299,26 @@
         "lemma":"mud",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kailāsa",
+        "lemma":"kailāsa",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śaṅkaram",
+        "lemma":"śaṃkara",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -325,6 +381,17 @@
         "unsandhied":"avyaya",
         "lemma":"avyaya",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhava",
+        "lemma":"bhava",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -409,6 +476,17 @@
         "lemma":"prabhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭa-īśasya",
+        "lemma":"naṭa īśa",
+        "type":"DEITY",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -487,6 +565,17 @@
         "lemma":"abhipūrti",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śaṃbho",
+        "lemma":"śambhu",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -509,6 +598,17 @@
         "unsandhied":"uvāca",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -582,6 +682,26 @@
         "unsandhied":"parāyaṇaḥ",
         "lemma":"parāyaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahādevi",
+        "lemma":"mahādevī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -666,6 +786,44 @@
         "lemma":"acyuta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṣīrābdhau",
+        "lemma":"kṣīrābdhi",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"sa amba",
+        "lemma":"sa ambā",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      },
+      {
+        "text":"śivam",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"acyutaḥ",
+        "lemma":"acyuta",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -738,6 +896,26 @@
         "unsandhied":"paryapūjayat",
         "lemma":"paripūjay",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"lakṣmyā",
+        "lemma":"lakṣmī",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -816,6 +994,17 @@
         "unsandhied":"sthitam",
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vedānta",
+        "lemma":"vedānta",
+        "type":"SCHOOL",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -910,6 +1099,17 @@
         "lemma":"prabhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"īkṣaṇaḥ",
+        "lemma":"īkṣaṇa",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -993,7 +1193,8 @@
         "lemma":"ādiś",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:17",
@@ -1065,6 +1266,26 @@
         "unsandhied":"dam",
         "lemma":"da",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mādhavena",
+        "lemma":"mādhava",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"ambike",
+        "lemma":"ambikā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -1138,6 +1359,26 @@
         "unsandhied":"jagat",
         "lemma":"jagant",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭeśa",
+        "lemma":"naṭeśa",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"viṣṇave",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -1217,6 +1458,17 @@
         "lemma":"ambikā",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ambike",
+        "lemma":"ambikā",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -1295,7 +1547,8 @@
         "lemma":"nṛ",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:21",
@@ -1383,7 +1636,8 @@
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:22",
@@ -1430,6 +1684,26 @@
         "unsandhied":"stotram",
         "lemma":"stotra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭa",
+        "lemma":"naṭa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"īśa-sahasranāma-stotram",
+        "lemma":"īśa sahasranāman stotra",
+        "type":"TEXT",
+        "words":[
+          5,
+          8
+        ]
       }
     ]
   },
@@ -1564,6 +1838,44 @@
         "lemma":"vat",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭeśa",
+        "lemma":"naṭeśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"sahasranāma-stotra",
+        "lemma":"sahasranāman stotra",
+        "type":"TEXT",
+        "words":[
+          4,
+          6
+        ]
+      },
+      {
+        "text":"sadāśiva",
+        "lemma":"sadāśiva",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"naṭa-īśaḥ",
+        "lemma":"naṭa īśa",
+        "type":"DEITY",
+        "words":[
+          13,
+          15
+        ]
+      }
     ]
   },
   {
@@ -1577,7 +1889,8 @@
         "lemma":"dhyāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:25",
@@ -1710,6 +2023,17 @@
         "lemma":"śyāmalā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivām",
+        "lemma":"śivā",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -1717,56 +2041,64 @@
     "original":"śrīśivaḥ śrīśivānāthaḥ śrīmān śrīpatipūjitaḥ । śivaṅkuraśśivataraśśiṣṭahṛṣṭaśśivāgamaḥ ॥ 1",
     "analyzed":"                               ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:27",
     "original":"akhaṇḍānandacidrūpaḥ paramānandatāṇḍavaḥ । apasmṛtinyastapādaḥ kṛttivāsāḥ kṛpākaraḥ ॥ 2",
     "analyzed":"                                        ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:28",
     "original":"kālīvādapriyaḥ kālaḥ kālātītaḥ kalādharaḥ । kālanetā kālahantā kālacakrapravartakaḥ ॥ 3",
     "analyzed":"                           ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:29",
     "original":"kālajñaḥ kāmadaḥ kāntaḥ kāmāriḥ kāmapālakaḥ । kalyāṇamūrtiḥ kalyāṇīramaṇaḥ kamalekṣaṇaḥ ॥ 4",
     "analyzed":"                          ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:30",
     "original":"kālakaṇṭhaḥ kālakālaḥ kālakūṭaviṣāśanaḥ । kṛtajñaḥ kṛtisārajñaḥ kṛśānuḥ kṛṣṇapiṅgalaḥ ॥ 5",
     "analyzed":"                               ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:31",
     "original":"karicarmāmbaradharaḥ kapālī kaluṣāpahaḥ । kapālamālābharaṇaḥ kaṅkālaḥ kalināśanaḥ ॥ 6",
     "analyzed":"                      ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:32",
     "original":"kailāsavāsī kāmeśaḥ kaviḥ kapaṭavarjitaḥ । kamanīyaḥ kalānāthaśekharaḥ kambukandharaḥ ॥ 7",
     "analyzed":"                   ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:33",
     "original":"kandarpakoṭisadṛśaḥ kapardī kamalānanaḥ । karābjadhṛtakālāgniḥ kadambakusumāruṇaḥ ॥ 8",
     "analyzed":"                            ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:34",
@@ -1839,7 +2171,8 @@
         "lemma":"nisvana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:35",
@@ -1907,6 +2240,17 @@
         "lemma":"vaibhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍaḥ",
+        "lemma":"caṇḍa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -1914,21 +2258,24 @@
     "original":"brahmāṇḍakāṇḍavisphoṭamahāpralayatāṇḍavaḥ । mahogratāṇḍavābhijñaḥ paribhramaṇatāṇḍavaḥ ॥ 11",
     "analyzed":"brahmāṇḍa kāṇḍa visphoṭa mahāpralaya tāṇḍavaḥ mahogra tāṇḍavābhijñaḥ paribhramaṇa tāṇḍavaḥ ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:37",
     "original":"nandināṭyapriyo nandī naṭeśo nadaveṣabhṛt । kālikānāṭyarasiko niśānaṭananiścalaḥ ॥ 12",
     "analyzed":"                                ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:38",
     "original":"bhṛṅgināṭhyapramāṇajño bhramarāyitanāṭyakṛt । viyadādijagatsraṣṭā vividhānandadāyakaḥ ॥ 13",
     "analyzed":"                              ",
     "folio":4,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:39",
@@ -2011,6 +2358,17 @@
         "lemma":"vibhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -2018,7 +2376,8 @@
     "original":"vīrabhadro viśālākṣo viṣṇubāṇo viśāṃ patiḥ । vidyānidhirvirūpākṣo viśvayonirvṛṣadhvajaḥ ॥ 15",
     "analyzed":"                             ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:41",
@@ -2096,6 +2455,17 @@
         "lemma":"ākṛti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"virocanaḥ",
+        "lemma":"virocana",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2103,14 +2473,16 @@
     "original":"vyāghrapādapriyo vyāghracarmadhṛvdyādhināśanaḥ । vyākṛto vyāpṛto vyāpī vyāpyasākṣī viśāradaḥ ॥",
     "analyzed":"                            ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:43",
     "original":"vyāmohanāśano vyāso vyākhyāmudrālasatkaraḥ । varado vāmano vandyo variṣṭho vajravarbhabhṛt ॥ 18",
     "analyzed":"                                ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:44",
@@ -2193,21 +2565,24 @@
         "lemma":"saṃtu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:45",
     "original":"vaikuṇṭhavallabho'varṣyo vaiśvānaravilocanaḥ । samastabhuvanavyāpī samṛddhassatatoditaḥ ॥ 20",
     "analyzed":"                               ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:46",
     "original":"sūkṣmātsūkṣmataraḥ sūryaḥ sūkṣmasthūlatvavarjitaḥ । jahnukanyādharo janmajarāmṛtyunivārakaḥ ॥ 21",
     "analyzed":"                             ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:47",
@@ -2280,14 +2655,16 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:48",
     "original":"sudhārūpaḥ surādhyakṣaḥ subhrūḥ sukhadhanaḥ sudhīḥ । bhadro bhadraprado bhadravāhano bhaktavatsalaḥ ॥ 23",
     "analyzed":"                                      ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:49",
@@ -2300,7 +2677,8 @@
         "lemma":"da",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:50",
@@ -2373,7 +2751,8 @@
         "lemma":"da",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:51",
@@ -2431,28 +2810,32 @@
         "lemma":"tattvabodhaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:52",
     "original":"rājarājeśvaro ramyo rātriñcaravināśanaḥ । gahvareṣṭho gaṇādhīśo gaṇeśo gativarjitaḥ ॥ 27",
     "analyzed":"                          ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:53",
     "original":"patañjaliprāṇanāthaḥ parāparavivarjitaḥ । paramātmā paraṃjyotiḥ parameṣṭhī parātparaḥ ॥ 28",
     "analyzed":"                     ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:54",
     "original":"nārasiṃho nagādhyakṣo nādānto nādavarjitaḥ । namadānandado namyo nagarājaniketanaḥ ॥ 29",
     "analyzed":"                               ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:55",
@@ -2529,6 +2912,17 @@
         "unsandhied":"ākṛtiḥ",
         "lemma":"ākṛti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -2613,6 +3007,17 @@
         "lemma":"saṃstu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bṛhaspatiḥ",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2675,6 +3080,26 @@
         "unsandhied":"adhīśvaraḥ",
         "lemma":"adhīśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aghora",
+        "lemma":"aghora",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"īśāna",
+        "lemma":"īśāna",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -2759,6 +3184,17 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sthāṇuḥ",
+        "lemma":"sthāṇu",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -2766,7 +3202,8 @@
     "original":"janārdano jagatsvāmī janmakarmanivārakaḥ । mocako mohavicchettā modanīyo mahāprabhuḥ ॥ 34",
     "analyzed":"                        ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:60",
@@ -2818,6 +3255,17 @@
         "unsandhied":"ambujaḥ",
         "lemma":"ambuja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣvaksenaḥ",
+        "lemma":"viṣvaksena",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2887,6 +3335,26 @@
         "lemma":"balin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sahasrākṣa",
+        "lemma":"sahasrākṣa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"babhruḥ",
+        "lemma":"babhru",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2894,7 +3362,8 @@
     "original":"manobhartā manogamyo mananaikaparāyaṇaḥ । udāsīna upadraṣṭā maunagamyo munīśvaraḥ ॥ 37",
     "analyzed":"                        ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:63",
@@ -2962,7 +3431,8 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:64",
@@ -3019,6 +3489,17 @@
         "unsandhied":"vihāravān",
         "lemma":"vihāravat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mṛkaṇḍa",
+        "lemma":"mṛkaṇḍa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3083,6 +3564,17 @@
         "lemma":"śyāmalāpriya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pūṣā",
+        "lemma":"pūṣan",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -3090,7 +3582,8 @@
     "original":"bhāvajño bandhavicchettā bhāvātīto'bhayaṅkaraḥ । manīṣī manujādhīśo mithyāpratyayanāśanaḥ ॥ 41",
     "analyzed":"                        ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:67",
@@ -3148,21 +3641,24 @@
         "lemma":"nirāmaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:68",
     "original":"niraṅkuśo nirādhāro nirapāyo niratyayaḥ । guhāśayo guṇātīto gurumūrtirguhapriyaḥ ॥ 43",
     "analyzed":"                    ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:69",
     "original":"pramāṇaṃ praṇavaḥ prājñaḥ prāṇadaḥ prāṇanāyakaḥ । sūtrātmā sulabhassvacchaḥ sūdarassundarānanaḥ ॥ 44",
     "analyzed":"pramāṇam praṇavaḥ prājñaḥ prāṇadaḥ prāṇanāyakaḥ sūtra ātmā sulabhaḥ svacchaḥ sūdaraḥ sundara ānanaḥ ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:70",
@@ -3230,14 +3726,16 @@
         "lemma":"durāsada",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:71",
     "original":"durvijñeyo durācāranāśano durmadāntakaḥ । sarveśvaraḥ sarvasākṣī sarvātmā sākṣivarjitaḥ ॥ 46",
     "analyzed":"                        ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:72",
@@ -3265,7 +3763,8 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:73",
@@ -3343,7 +3842,8 @@
         "lemma":"nidhi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:74",
@@ -3416,6 +3916,17 @@
         "lemma":"parāyaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sanaka",
+        "lemma":"sanaka",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3423,21 +3934,24 @@
     "original":"pañcayajñapriyaḥ pañcaprāṇādhipatiravyayaḥ। paścabhūtaprabhuḥ paścapūjāsantuṣṭamānasaḥ ॥ 50",
     "analyzed":"                                                              ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:76",
     "original":"vighneśvaro vighnahantā śaktipāṇiśśarodbhavaḥ । gūḍho guhyatamo gopyo gorakṣī gaṇasavitaḥ ॥ 51",
     "analyzed":"                                   ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:77",
     "original":"suvratassatyasaṅkalpaḥ svasaṃvedyassukhāvahaḥ । yogagamyo yoganiṣṭho yogānando yudhiṣṭhiraḥ ॥ 52",
     "analyzed":"                            ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:78",
@@ -3480,14 +3994,16 @@
         "lemma":"vivarjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:79",
     "original":"māṇibhadrārcito mānyo māyāvī mātrinko mahān । kuṭhārabhṛtkulādrīśaḥ kuñcitaikapadāmbujaḥ ॥ 54",
     "analyzed":"                                                     ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:80",
@@ -3500,7 +4016,8 @@
         "lemma":"",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:81",
@@ -3573,7 +4090,8 @@
         "lemma":"varuṇeśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:82",
@@ -3646,14 +4164,16 @@
         "lemma":"antaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:83",
     "original":"caturvaktraścakradharaḥ pañcavaktraḥ paraṃ tapaḥ । viśvasyāyatano varyo vandārujanavatsalaḥ ॥ 58",
     "analyzed":"                                                                   ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:84",
@@ -3726,7 +4246,8 @@
         "lemma":"svadhā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:85",
@@ -3794,6 +4315,17 @@
         "lemma":"vidhāyaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śūlī",
+        "lemma":"śūlin",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -3856,6 +4388,17 @@
         "unsandhied":"ānanaḥ",
         "lemma":"ānana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pradyumnaḥ",
+        "lemma":"pradyumna",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3940,14 +4483,16 @@
         "lemma":"bhuja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:88",
     "original":"mahānando mahāskando mahendro mahasāṃnidhiḥ । bhājiṣṇurbhāvanāgamyaḥ bhrāntijñānavināśanaḥ ॥ 63",
     "analyzed":"                          ",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:89",
@@ -3960,14 +4505,16 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:90",
     "original":"dīrghapiṅgajaṭājūṭo dīrghabāhurdigambaraḥ । saṃyadvāmassaṃyamīndraḥ saṃśayacchitsahasnadṛk ॥ 65",
     "analyzed":"                               ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:91",
@@ -4039,6 +4586,17 @@
         "unsandhied":"hiraṇmayaḥ",
         "lemma":"hiraṇmaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"heramba",
+        "lemma":"heramba",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -4138,7 +4696,8 @@
         "lemma":"akhila",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:93",
@@ -4211,6 +4770,17 @@
         "lemma":"varuṇātmaja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"varuṇātmajaḥ",
+        "lemma":"varuṇātmaja",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -4218,14 +4788,16 @@
     "original":"caitanyaścicchidadvaitaḥ cinmātraścitśubhādhipaḥ । bhūmā bhūtapatirbhavyaḥ bhūrbhuvo vyāhṛtipriyaḥ ॥ 69",
     "analyzed":"caitanyaḥ cit chid advaitaḥ cit mātraḥ cit śubha adhipaḥ bhūmā bhūtapatiḥ bhavyaḥ bhūḥ bhuvaḥ vyāhṛti priyaḥ ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:95",
     "original":"vācyavācakanimukto vāgīśo vāgagocaraḥ । vedāntakṛtturyapādo vaidyutassukṛtodbhavaḥ ॥ 70",
     "analyzed":"                                          ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:96",
@@ -4318,7 +4890,8 @@
         "lemma":"hara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:97",
@@ -4391,14 +4964,16 @@
         "lemma":"mṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:98",
     "original":"aparokṣo'vraṇo'liṅgo'dveṣṭā premasāgaraḥ । jñānaliṅgo gatirjñānī jñānagamyo'vamāsakaḥ ॥ 73",
     "analyzed":"                    ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:99",
@@ -4471,6 +5046,17 @@
         "lemma":"pati",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"harikeśaḥ",
+        "lemma":"harikeśa",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -4538,6 +5124,17 @@
         "unsandhied":"jvaraḥ",
         "lemma":"jvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"paśupatiḥ",
+        "lemma":"paśupati",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -4607,6 +5204,17 @@
         "lemma":"jagatpati",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"harikeśaḥ",
+        "lemma":"harikeśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -4670,7 +5278,8 @@
         "lemma":"vara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:103",
@@ -4748,7 +5357,8 @@
         "lemma":"kṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:104",
@@ -4815,6 +5425,17 @@
         "unsandhied":"satvapaḥ",
         "lemma":"satvapa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"uccairghoṣaḥ",
+        "lemma":"uccairghoṣa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -4884,6 +5505,26 @@
         "lemma":"kovida",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yamaḥ",
+        "lemma":"yama",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"ādityaḥ",
+        "lemma":"āditya",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -4941,6 +5582,17 @@
         "unsandhied":"adbhutaḥ",
         "lemma":"adbhuta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -5010,7 +5662,8 @@
         "lemma":"guru",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:108",
@@ -5078,6 +5731,26 @@
         "lemma":"sura",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kūpyaḥ",
+        "lemma":"kūpya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"dhanada",
+        "lemma":"dhanada",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -5141,14 +5814,16 @@
         "lemma":"abhidhā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:110",
     "original":"dhṛṣṇuītastīkṣṇadaṃṣṭraḥ sudhanvā sulabhassukhī । srutyaḥ pathyaḥ svatantrasthaḥ kāṭyonīpyaḥ karoṭibhṛt ॥ 85",
     "analyzed":"                            ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:111",
@@ -5216,7 +5891,8 @@
         "lemma":"vasu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:112",
@@ -5284,7 +5960,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:113",
@@ -5357,7 +6034,8 @@
         "lemma":"kiṃśila",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:114",
@@ -5440,28 +6118,32 @@
         "lemma":"bhū",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:115",
     "original":"parṇaśadyaḥ pratyagātmā prasannaḥ paramonnataḥ । śīghriyaśśībhya ānandaḥ kṣayadvīraśśaro'kṣaraḥ ॥ 90",
     "analyzed":"parṇa śadyaḥ pratyagātmā prasannaḥ parama unnataḥ śīghriyaḥ śībhyaḥ ānandaḥ kṣayadvīraḥ śara ukṣaraḥ ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:116",
     "original":"pāśī pātakasaṃhartā tīkṣṇeṣustimirāpahaḥ । varābhayaprado brahmapuccho brahmavidāṃ varaḥ ॥ 91",
     "analyzed":"                                   ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:117",
     "original":"brahmavidyāgururguhyo guhyakaissamabhiṣṭutaḥ । kṛtāntakṛtkriyādhāraḥ kṛtī kṛpaṇarakṣakaḥ ॥ 92",
     "analyzed":"brahma vidyā guruḥ guhyaḥ guhyakaiḥ samabhiṣṭutaḥ kṛtānta kṛt kriyā dhāraḥ kṛtī kṛpaṇa rakṣakaḥ ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:118",
@@ -5539,6 +6221,17 @@
         "lemma":"atiga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"tripurabhairavaḥ",
+        "lemma":"tripurabhairava",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -5546,7 +6239,8 @@
     "original":"tridhāmā trijagaddhetuḥ trikartā tiryagūrdhvagaḥ । prapañcopaśamo nāmarūpaṃdvayavivarjitaḥ ॥ 94",
     "analyzed":"                                    ",
     "folio":12,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:120",
@@ -5624,7 +6318,8 @@
         "lemma":"maya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:121",
@@ -5637,7 +6332,8 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:122",
@@ -5650,14 +6346,16 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:123",
     "original":"purajitpūrvajaḥ puṣpahāsaḥ puṇyaphalapradaḥ । dhyānagamyo dhyātṛrūpaḥ dhyeyo dharmavidāṃ varaḥ ॥98",
     "analyzed":"                               ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:124",
@@ -5725,6 +6423,17 @@
         "lemma":"mocaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śatakratuḥ",
+        "lemma":"śatakratu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -5738,14 +6447,16 @@
         "lemma":"",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:126",
     "original":"javano jagadādhāro jamadagnirjarāharaḥ। jaṭādharo'mṛtādhāro'mṛtāṃśuramṛtodbhavaḥ ॥ 101",
     "analyzed":"                                ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:127",
@@ -5798,7 +6509,8 @@
         "lemma":"kautuka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:128",
@@ -5866,6 +6578,17 @@
         "lemma":"cetanā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmasūtra",
+        "lemma":"brahmasūtra",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -5873,14 +6596,16 @@
     "original":"gāyako garuḍārūḍho gajāsuravimardanaḥ । garvito gaganāvāso granthitrayavibhedanaḥ ॥ 104",
     "analyzed":"                         ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:130",
     "original":"bhūtamuktāvalītantuḥ bhūtapūrvo bhujaṅgabhṛt । atarkyasūkaraḥ sūraḥ sattāmātrassadāśivaḥ ॥ 105",
     "analyzed":"                                    ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:131",
@@ -5948,14 +6673,16 @@
         "lemma":"puraṃdara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:132",
     "original":"anāvaraṇavijñāno nirvibhāgo vibhāvasuḥ। vijñānamātro virajāḥ virāmo vibudhāśrayaḥ॥107",
     "analyzed":"                          ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:133",
@@ -5968,21 +6695,24 @@
         "lemma":"da",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:134",
     "original":"māyānāṭakakṛnmāyī māyāyantravimocakaḥ । vṛddhikṣayavinirmuko vidyoto viśvavañckaḥ ॥ 109",
     "analyzed":"                            ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:135",
     "original":"kālāsmā kālikānāthaḥ kākeṭikavibhūṣaṇaḥ । ṣaḍūrmirahitaḥ stavyaḥ ṣaḍguṇaiśvaryadāyakaḥ ॥ 110",
     "analyzed":"                            ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:136",
@@ -6055,6 +6785,17 @@
         "lemma":"vaibhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sāṃkhyaḥ",
+        "lemma":"sāṃkhya",
+        "type":"SCHOOL",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -6123,28 +6864,32 @@
         "lemma":"vimocaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:138",
     "original":"niraṃśo nigamānando nirānando nidānabhūḥ। ādibhūto mahābhūtaḥ svecchākalitavigrahaḥ ॥ 113",
     "analyzed":"                                   ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:139",
     "original":"nispandaḥ pratyagānando vinirmeṣo nirantaraḥ। prabuddhaḥ paramodāraḥ paramānandasāgaraḥ ॥ 114",
     "analyzed":"nispandaḥ pratyagānandaḥ vinirmeṣaḥ nirantaraḥ prabuddhaḥ parama udāraḥ parama ānanda sāgaraḥ ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:140",
     "original":"saṃvatsaraḥ kalāpūrṇaḥ surāsuranamaskṛtaḥ । nirvāṇado nirvṛtistho nirvairo nirupādhikaḥ ॥ 115",
     "analyzed":"saṃvatsaraḥ kalā pūrṇaḥ sura asura namaskṛtaḥ nirvāṇa daḥ nirvṛti sthaḥ nirvairaḥ nirupādhikaḥ ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:141",
@@ -6222,7 +6967,8 @@
         "lemma":"udi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:142",
@@ -6295,6 +7041,17 @@
         "lemma":"prada",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sāmbaḥ",
+        "lemma":"sāmba",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -6302,28 +7059,32 @@
     "original":"sarvakṛtsarvabhṛtsarvamayassatvāvalambakaḥ । kevalaḥ keśavaḥ kelīkaraḥ kevalanāyakaḥ॥ 118",
     "analyzed":"                            ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:144",
     "original":"icchānicchāvirahito vihārī vīryavardhanaḥ । vinighatyo vigatabhīḥ vipipāso vibhāvanaḥ ।।",
     "analyzed":"                                         ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:145",
     "original":"viśrāntibhūrvivasano vihanahantā viśodhakaḥ । vīrapriyo vītabhayo vindhyadarpavināśanaḥ ॥ 120",
     "analyzed":"                            ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:146",
     "original":"vetālanaṭanaprīto vetaṇḍatvakṛtāmbaraḥ । velātilaṅghikaraṇo vilāsī vikramonnataḥ ॥ 121",
     "analyzed":"                          ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:147",
@@ -6336,7 +7097,8 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:148",
@@ -6414,7 +7176,8 @@
         "lemma":"ākṛti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:149",
@@ -6427,7 +7190,8 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:150",
@@ -6485,7 +7249,8 @@
         "lemma":"samutsuka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:151",
@@ -6553,7 +7318,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:152",
@@ -6636,21 +7402,24 @@
         "lemma":"cetanā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:153",
     "original":"ādityavarṇassaṃjyotiḥ samyagdarśanatatparaḥ mahātātparyanilayaḥ pratyagbrahmaikyaniścayaḥ ॥ 128",
     "analyzed":"āditya varṇaḥ saṃjyotiḥ samyak darśana tatparaḥ mahā tātparya nilayaḥ pratyak brahma aikya niścayaḥ ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:154",
     "original":"prapañcollāsanirmuktaḥ pratyakṣā pratibhātmakaḥ। pravegaḥ pramadārdhāṅgaḥ pranartanaparāyaṇaḥ ।। 129",
     "analyzed":"                                        ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:155",
@@ -6723,42 +7492,48 @@
         "lemma":"lampaṭa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:156",
     "original":"pāṭalāṃśu paṭutaraḥ pārijātasya mūlagaḥ pāpāṭavībṛhadbhānuḥ bhānumatkoṭikoṭibhaḥ ॥ 131",
     "analyzed":"                                                                ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:157",
     "original":"koṭikandarpasaubhāgyasundaro madhurasmitaḥ। lāsyāmṛtābdhilaharīpūrṇenduḥ puṇyagocaraḥ ॥ 132",
     "analyzed":"                                   ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:158",
     "original":"rudrākṣasraṅmayākalpaḥ kalhārakiraṇadyutiḥ । amūtyamaṇisambhāvasphaṇīndrakarakaṅkaṇaḥ ॥",
     "analyzed":"                                   ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:159",
     "original":"cicchaktilocanānandakandalaḥ kundapāṇḍuraḥ । agamyamahimāmbhodhiranaupamyayaśonidhiḥ ॥ 134",
     "analyzed":"                                         ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:160",
     "original":"cidānandanaṭādhīśaḥ citkevalavapurdharaḥ । cidekarasasampūrṇaḥ śrīśivaḥ śrīmaheśvaraḥ ॥",
     "analyzed":"                                                                                                        ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:161",
@@ -6800,6 +7575,17 @@
         "unsandhied":"sampūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭa-īśa-sahastranāma-stotram",
+        "lemma":"naṭa īśa sahastranāman stotra",
+        "type":"TEXT",
+        "words":[
+          2,
+          6
+        ]
       }
     ]
   },
@@ -6899,6 +7685,53 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhūdhara",
+        "lemma":"bhūdhara",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vṛṣarāj",
+        "lemma":"vṛṣarāj",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"jaiminiḥ",
+        "lemma":"jaimini",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vyāsa",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"patañjali",
+        "lemma":"patañjali",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -6957,6 +7790,26 @@
         "lemma":"pura",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"hrutpuṇḍarīke",
+        "lemma":"hrutpuṇḍarīka",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -6990,6 +7843,17 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭa-īśa",
+        "lemma":"naṭa īśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -7008,7 +7872,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:166",
@@ -7031,6 +7896,26 @@
         "lemma":"paścaratna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"naṭeśa",
+        "lemma":"naṭeśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"paścaratnam",
+        "lemma":"paścaratna",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -7038,7 +7923,8 @@
     "original":"śrīmaccidambaranaṭāt naṭarājarājāt",
     "analyzed":"             ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:168",
@@ -7071,14 +7957,16 @@
         "lemma":"śauṇḍa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:169",
     "original":"pūrṇendusundaramukhāt dvijarājacūḍāt",
     "analyzed":"                                                      ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_natesasahasranamastotram:170",
@@ -7126,6 +8014,17 @@
         "lemma":"jñā",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhargāt",
+        "lemma":"bharga",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -7158,6 +8057,17 @@
         "unsandhied":"nīlakaṇṭhāt",
         "lemma":"nīlakaṇṭha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣa-nīlakaṇṭhāt",
+        "lemma":"viṣa nīlakaṇṭha",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
       }
     ]
   },
@@ -7196,6 +8106,17 @@
         "unsandhied":"vandyāt",
         "lemma":"vand",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"phaṇi-rāja",
+        "lemma":"phaṇin rājan",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
       }
     ]
   },
@@ -7239,6 +8160,26 @@
         "unsandhied":"aṅgreḥ",
         "lemma":"aṅgri",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vyāghra-aṃghri",
+        "lemma":"vyāghra aṅghri",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -7287,6 +8228,17 @@
         "unsandhied":"jāne",
         "lemma":"jñā",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śambhoḥ",
+        "lemma":"śambhu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   }

@@ -50,7 +50,8 @@
         "lemma":"adhīdeva",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:1",
@@ -108,7 +109,8 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:2",
@@ -156,7 +158,8 @@
         "lemma":"tvad",
         "tag":"Case=Nominative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:3",
@@ -224,7 +227,8 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:4",
@@ -282,7 +286,8 @@
         "lemma":"dainya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:5",
@@ -350,7 +355,8 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:6",
@@ -428,7 +434,8 @@
         "lemma":"hartṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:7",
@@ -485,6 +492,17 @@
         "unsandhied":"te",
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"purṇarāte",
+        "lemma":"purṇarāti",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -549,7 +567,8 @@
         "lemma":"mukti",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:9",
@@ -617,7 +636,8 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:10",
@@ -660,7 +680,8 @@
         "lemma":"vardhana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_aghorakastoddharanastotram:11",
@@ -702,6 +723,17 @@
         "unsandhied":"bhaveta",
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīdatta",
+        "lemma":"śrīdatta",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -765,6 +797,26 @@
         "unsandhied":"sampūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudeva-ānanda-sarasvati",
+        "lemma":"vāsudeva ānanda sarasvatī",
+        "type":"PERSON",
+        "words":[
+          2,
+          5
+        ]
+      },
+      {
+        "text":"aghora-kaṣṭa-uddhāraṇa-stotram",
+        "lemma":"aghora kaṣṭa uddhāraṇa stotra",
+        "type":"TEXT",
+        "words":[
+          6,
+          10
+        ]
       }
     ]
   }

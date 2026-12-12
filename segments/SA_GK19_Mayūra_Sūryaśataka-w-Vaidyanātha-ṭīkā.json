@@ -20,6 +20,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇeśāya",
+        "lemma":"gaṇeśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -58,7 +69,8 @@
         "lemma":"śivā",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:2",
@@ -96,7 +108,8 @@
         "lemma":"cala",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:3",
@@ -134,7 +147,8 @@
         "lemma":"jana",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:4",
@@ -167,7 +181,8 @@
         "lemma":"saptasapti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:5",
@@ -210,7 +225,8 @@
         "lemma":"kīrtay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:6",
@@ -247,6 +263,17 @@
         "unsandhied":"śāntaye",
         "lemma":"śānti",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryaśatam",
+        "lemma":"sūryaśata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -296,7 +323,8 @@
         "lemma":"sādara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:8",
@@ -333,6 +361,17 @@
         "unsandhied":"stanyate",
         "lemma":"stan",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"raviśataka",
+        "lemma":"raviśataka",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -387,6 +426,26 @@
         "lemma":"bhūṣay",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mālava",
+        "lemma":"mālava",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"avantikā",
+        "lemma":"avantikā",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -440,7 +499,8 @@
         "lemma":"kṛt",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:11",
@@ -503,6 +563,26 @@
         "lemma":"harṣabarman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ratnāvalī",
+        "lemma":"ratnāvalī",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"harṣabarmaṇaḥ",
+        "lemma":"harṣabarman",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -561,7 +641,8 @@
         "lemma":"as",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:13",
@@ -629,6 +710,35 @@
         "lemma":"viṣaya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūrabhaṭṭaḥ",
+        "lemma":"mayūrabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kādambarīvilasitā",
+        "lemma":"kādambarīvilasitā",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"bāṇabhaṭṭaḥ",
+        "lemma":"bāṇabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -647,7 +757,8 @@
         "lemma":"as",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:15",
@@ -790,7 +901,8 @@
         "lemma":"sva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:16",
@@ -818,7 +930,8 @@
         "lemma":"saṃsthāpay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:17",
@@ -926,7 +1039,8 @@
         "lemma":"utkaṇṭhā",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:18",
@@ -969,6 +1083,17 @@
         "lemma":"mayūrabhaṭṭa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūrabhaṭṭaḥ",
+        "lemma":"mayūrabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -997,7 +1122,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:20",
@@ -1065,7 +1191,8 @@
         "lemma":"nipā",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:21",
@@ -1167,6 +1294,17 @@
         "unsandhied":"mandire",
         "lemma":"mandira",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bāṇabhaṭṭa",
+        "lemma":"bāṇabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
       }
     ]
   },
@@ -1301,6 +1439,17 @@
         "lemma":"kaścit",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūrabhaṭṭaḥ",
+        "lemma":"mayūrabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -1394,7 +1543,8 @@
         "lemma":"deśa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:24",
@@ -1472,7 +1622,8 @@
         "lemma":"svap",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:25",
@@ -1599,6 +1750,17 @@
         "unsandhied":"su",
         "lemma":"su",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūrabhaṭṭaḥ",
+        "lemma":"mayūrabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -1733,6 +1895,35 @@
         "lemma":"nodana",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bāṇa-bhaṭṭa",
+        "lemma":"bāṇa bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"mayūra-bhaṭṭa",
+        "lemma":"mayūra bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          4,
+          6
+        ]
+      },
+      {
+        "text":"mayūra-bhaṭṭena",
+        "lemma":"mayūra bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          19,
+          21
+        ]
+      }
     ]
   },
   {
@@ -1791,7 +1982,8 @@
         "lemma":"vastra",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:28",
@@ -1839,7 +2031,8 @@
         "lemma":"śaṅkay",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:29",
@@ -1897,7 +2090,8 @@
         "lemma":"pā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:30",
@@ -1950,6 +2144,26 @@
         "lemma":"ka",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hara",
+        "lemma":"hara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"manmathaḥ",
+        "lemma":"manmatha",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -1988,7 +2202,8 @@
         "lemma":"kara",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:32",
@@ -2036,7 +2251,8 @@
         "lemma":"dakṣiṇena",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:33",
@@ -2084,7 +2300,8 @@
         "lemma":"anurāgin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:34",
@@ -2127,7 +2344,8 @@
         "lemma":"prārthay",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:35",
@@ -2174,6 +2392,17 @@
         "unsandhied":"avekṣaṇā",
         "lemma":"avekṣaṇa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaurī",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2233,7 +2462,8 @@
         "lemma":"tala",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:37",
@@ -2276,7 +2506,8 @@
         "lemma":"bhāṣin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:38",
@@ -2324,7 +2555,8 @@
         "lemma":"idṛśa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:39",
@@ -2372,7 +2604,8 @@
         "lemma":"adhika",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:40",
@@ -2420,14 +2653,16 @@
         "lemma":"candray",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:41",
     "original":"rākācandra praphullapaṃkajamukhī kṣāmodarī sundarī",
     "analyzed":"         ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:42",
@@ -2470,7 +2705,8 @@
         "lemma":"kṛti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:43",
@@ -2523,7 +2759,8 @@
         "lemma":"vibhṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:44",
@@ -2571,7 +2808,8 @@
         "lemma":"ulaṃkṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:45",
@@ -2614,7 +2852,8 @@
         "lemma":"līlā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:46",
@@ -2672,7 +2911,8 @@
         "lemma":"akāmin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:47",
@@ -2725,7 +2965,8 @@
         "lemma":"vraj",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:48",
@@ -2773,7 +3014,8 @@
         "lemma":"śabday",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:49",
@@ -2826,7 +3068,8 @@
         "lemma":"luṭh",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:50",
@@ -2874,7 +3117,8 @@
         "lemma":"praviś",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:51",
@@ -2927,7 +3171,8 @@
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:52",
@@ -2980,7 +3225,8 @@
         "lemma":"adhara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:53",
@@ -3023,7 +3269,8 @@
         "lemma":"khaṇḍīkṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:54",
@@ -3065,6 +3312,17 @@
         "unsandhied":"vikrīḍitā",
         "lemma":"vikrīḍ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rati",
+        "lemma":"rati",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3114,7 +3372,8 @@
         "lemma":"haridrāṃvat",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:56",
@@ -3147,7 +3406,8 @@
         "lemma":"yūthāmṛgī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:57",
@@ -3200,7 +3460,8 @@
         "lemma":"gam",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:58",
@@ -3253,6 +3514,17 @@
         "lemma":"kāmāy",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"anaṅga",
+        "lemma":"anaṅga",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3286,7 +3558,8 @@
         "lemma":"alaṃkṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:60",
@@ -3389,6 +3662,17 @@
         "lemma":"roga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūra-bhaṭṭasya",
+        "lemma":"mayūra bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3417,7 +3701,8 @@
         "lemma":"deha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:62",
@@ -3465,7 +3750,8 @@
         "lemma":"ācchāday",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:63",
@@ -3543,7 +3829,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:64",
@@ -3601,7 +3888,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:65",
@@ -3639,7 +3927,8 @@
         "lemma":"ṛte",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:66",
@@ -3667,7 +3956,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:67",
@@ -3720,7 +4010,8 @@
         "lemma":"samyak",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:68",
@@ -3768,7 +4059,8 @@
         "lemma":"bhūmi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:69",
@@ -3806,7 +4098,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:70",
@@ -3949,6 +4242,17 @@
         "lemma":"cintay",
         "tag":"S3ImI"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bāṇabhaṭṭasya",
+        "lemma":"bāṇabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -4037,7 +4341,8 @@
         "lemma":"niśaṅaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:72",
@@ -4135,7 +4440,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:73",
@@ -4278,7 +4584,8 @@
         "lemma":"pīḍay",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:74",
@@ -4336,7 +4643,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:75",
@@ -4364,7 +4672,8 @@
         "lemma":"bhuj",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:76",
@@ -4402,7 +4711,8 @@
         "lemma":"dāpay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:77",
@@ -4500,7 +4810,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:78",
@@ -4533,7 +4844,8 @@
         "lemma":"tvad",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:79",
@@ -4656,6 +4968,17 @@
         "lemma":"rajjuka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiprā",
+        "lemma":"śiprā",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -4719,7 +5042,8 @@
         "lemma":"upararātra",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:81",
@@ -4742,7 +5066,8 @@
         "lemma":"śayyā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:82",
@@ -4785,7 +5110,8 @@
         "lemma":"nī",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:83",
@@ -4938,6 +5264,26 @@
         "lemma":"tad",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūrabhaṭṭa",
+        "lemma":"mayūrabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          22,
+          23
+        ]
+      },
+      {
+        "text":"śiprā",
+        "lemma":"śiprā",
+        "type":"PLACE",
+        "words":[
+          25,
+          26
+        ]
+      }
     ]
   },
   {
@@ -4961,7 +5307,8 @@
         "lemma":"bhavat",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:85",
@@ -5019,7 +5366,8 @@
         "lemma":"āyā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:86",
@@ -5157,7 +5505,8 @@
         "lemma":"mūla",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:87",
@@ -5195,7 +5544,8 @@
         "lemma":"alaṃkṛ",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:88",
@@ -5238,7 +5588,8 @@
         "lemma":"vāta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:89",
@@ -5306,7 +5657,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:90",
@@ -5359,7 +5711,8 @@
         "lemma":"apanoda",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:91",
@@ -5402,6 +5755,17 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"saptasaptiḥ",
+        "lemma":"saptasapti",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -5420,7 +5784,8 @@
         "lemma":"atidūra",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:93",
@@ -5438,7 +5803,8 @@
         "lemma":"atidūra",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:94",
@@ -5491,7 +5857,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:95",
@@ -5639,6 +6006,17 @@
         "lemma":"rajju",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryam",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -5752,7 +6130,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:97",
@@ -5885,6 +6264,26 @@
         "lemma":"dhṛ",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūrya",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāskareṇa",
+        "lemma":"bhāskara",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -5918,7 +6317,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:99",
@@ -5981,7 +6381,8 @@
         "lemma":"bhavat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:100",
@@ -6049,7 +6450,8 @@
         "lemma":"dā",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:101",
@@ -6082,7 +6484,8 @@
         "lemma":"bhoga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:102",
@@ -6140,7 +6543,8 @@
         "lemma":"śataka",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:103",
@@ -6178,7 +6582,8 @@
         "lemma":"rahita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:104",
@@ -6206,7 +6611,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:105",
@@ -6289,7 +6695,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:106",
@@ -6331,6 +6738,17 @@
         "unsandhied":"raśmimālā",
         "lemma":"raśmimālā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"raśmimālā",
+        "lemma":"raśmimālā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -6409,6 +6827,17 @@
         "unsandhied":"aṅgān",
         "lemma":"aṅga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūrabhaṭṭaḥ",
+        "lemma":"mayūrabhaṭṭa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -6523,6 +6952,17 @@
         "lemma":"sampūjay",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryadatta",
+        "lemma":"sūryadatta",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -6551,7 +6991,8 @@
         "lemma":"praṇam",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:110",
@@ -6584,7 +7025,8 @@
         "lemma":"niṣkṛti",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:111",
@@ -6667,7 +7109,8 @@
         "lemma":"bhuj",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:112",
@@ -6710,7 +7153,8 @@
         "lemma":"ativāhay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:113",
@@ -6763,6 +7207,26 @@
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūrya",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mayūḥ-bhaṭṭasya",
+        "lemma":"mayūr bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -6796,7 +7260,8 @@
         "lemma":"atha",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:115",
@@ -6879,6 +7344,17 @@
         "lemma":"kṛtyā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrī-harṣeṇa",
+        "lemma":"śrī harṣa",
+        "type":"PERSON",
+        "words":[
+          9,
+          11
+        ]
+      }
     ]
   },
   {
@@ -6926,6 +7402,17 @@
         "unsandhied":"atas",
         "lemma":"atas",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mayūra-bhaṭṭaḥ",
+        "lemma":"mayūra bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -7050,6 +7537,17 @@
         "lemma":"dā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryaśatakena",
+        "lemma":"sūryaśataka",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -7173,7 +7671,8 @@
         "lemma":"arpaṇa",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:119",
@@ -7211,7 +7710,8 @@
         "lemma":"samprarthay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:120",
@@ -7249,7 +7749,8 @@
         "lemma":"anujñā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:121",
@@ -7272,7 +7773,8 @@
         "lemma":"viś",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:122",
@@ -7415,6 +7917,44 @@
         "lemma":"sūryaśataka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rājadatta",
+        "lemma":"rājadatta",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"bāṇa-bhaṭṭa",
+        "lemma":"bāṇa bhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          9,
+          11
+        ]
+      },
+      {
+        "text":"harṣa-bhānum",
+        "lemma":"harṣa bhānu",
+        "type":"PERSON",
+        "words":[
+          19,
+          21
+        ]
+      },
+      {
+        "text":"sūryaśatakam",
+        "lemma":"sūryaśataka",
+        "type":"TEXT",
+        "words":[
+          26,
+          27
+        ]
+      }
     ]
   },
   {
@@ -7538,7 +8078,8 @@
         "lemma":"viṃśati",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:124",
@@ -7656,7 +8197,8 @@
         "lemma":"aśānti",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:125",
@@ -7794,6 +8336,35 @@
         "lemma":"āśīrvāda",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jambha",
+        "lemma":"jambha",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"indra",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"ravi",
+        "lemma":"ravi",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -7852,6 +8423,17 @@
         "lemma":"reṇu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jambha",
+        "lemma":"jambha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -7904,6 +8486,17 @@
         "unsandhied":"dravasya",
         "lemma":"drava",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"udayagiri",
+        "lemma":"udayagiri",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -7958,7 +8551,8 @@
         "lemma":"vibhūti",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:129",
@@ -7996,7 +8590,8 @@
         "lemma":"bhānavīya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:130",
@@ -8068,6 +8663,17 @@
         "unsandhied":"bhavantu",
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jambha",
+        "lemma":"jambha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -8167,7 +8773,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:132",
@@ -8200,7 +8807,8 @@
         "lemma":"tridhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:133",
@@ -8242,6 +8850,17 @@
         "unsandhied":"arāteḥ",
         "lemma":"arāti",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jambhaḥ",
+        "lemma":"jambha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -8300,6 +8919,35 @@
         "unsandhied":"tasyāḥ",
         "lemma":"tad",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indrasya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"airāvatasya",
+        "lemma":"airāvata",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"jambhasya",
+        "lemma":"jambha",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -8434,7 +9082,8 @@
         "lemma":"śobhā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:136",
@@ -8452,7 +9101,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:137",
@@ -8520,6 +9170,17 @@
         "lemma":"vāruṇa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"airāvata",
+        "lemma":"airāvata",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -8538,7 +9199,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:139",
@@ -8595,6 +9257,17 @@
         "unsandhied":"teṣām",
         "lemma":"tad",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"udayagireḥ",
+        "lemma":"udayagiri",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -8744,7 +9417,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:141",
@@ -8757,7 +9431,8 @@
         "lemma":"atra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:142",
@@ -8780,7 +9455,8 @@
         "lemma":"svatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:143",
@@ -8803,7 +9479,8 @@
         "lemma":"drava",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:144",
@@ -8831,7 +9508,8 @@
         "lemma":"rajana",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:145",
@@ -8854,7 +9532,8 @@
         "lemma":"utprekṣyaṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:146",
@@ -8927,7 +9606,8 @@
         "lemma":"atra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:147",
@@ -9080,7 +9760,8 @@
         "lemma":"anuprāsa",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:148",
@@ -9108,7 +9789,8 @@
         "lemma":"liṅ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:149",
@@ -9156,7 +9838,8 @@
         "lemma":"kroḍalin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:150",
@@ -9174,14 +9857,16 @@
         "lemma":"kuṭī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:151",
     "original":"; kamalapuṭi",
     "analyzed":"kamalapuṭi ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:152",
@@ -9233,6 +9918,17 @@
         "unsandhied":"iya",
         "lemma":"iya",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"lakṣmīm",
+        "lemma":"lakṣmī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -9287,7 +9983,8 @@
         "lemma":"kalya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:154",
@@ -9300,7 +9997,8 @@
         "lemma":"nap",
         "tag":"Mood=Sub, Number=Singular, Person=3, Tense=Past"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:155",
@@ -9313,7 +10011,8 @@
         "lemma":"napati",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:156",
@@ -9356,7 +10055,8 @@
         "lemma":"kara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:157",
@@ -9369,7 +10069,8 @@
         "lemma":"kalyāṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:158",
@@ -9382,7 +10083,8 @@
         "lemma":"kalyaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:159",
@@ -9435,7 +10137,8 @@
         "lemma":"tvad",
         "tag":"Case=Genitive, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:160",
@@ -9473,7 +10176,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:161",
@@ -9601,7 +10305,8 @@
         "lemma":"aucita",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:162",
@@ -9614,7 +10319,8 @@
         "lemma":"udghāṭanā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:163",
@@ -9627,7 +10333,8 @@
         "lemma":"karṣaṇa",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:164",
@@ -9685,7 +10392,8 @@
         "lemma":"laukika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:165",
@@ -9738,7 +10446,8 @@
         "lemma":"utprekṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:166",
@@ -9821,7 +10530,8 @@
         "lemma":"manoratha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:167",
@@ -9899,7 +10609,8 @@
         "lemma":"vikāsa",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:168",
@@ -9917,7 +10628,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:169",
@@ -10065,7 +10777,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:170",
@@ -10153,7 +10866,8 @@
         "lemma":"tad",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:171",
@@ -10256,7 +10970,8 @@
         "lemma":"dravya",
         "tag":"Case=Vocative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:172",
@@ -10309,7 +11024,8 @@
         "lemma":"jācaka",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:173",
@@ -10446,6 +11162,17 @@
         "unsandhied":"prasiddham",
         "lemma":"prasidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"valāt",
+        "lemma":"vala",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
       }
     ]
   },
@@ -10585,7 +11312,8 @@
         "lemma":"kalpa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:175",
@@ -10607,6 +11335,17 @@
         "unsandhied":"amaraḥ",
         "lemma":"amara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"amaraḥ",
+        "lemma":"amara",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -10661,7 +11400,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:177",
@@ -10674,7 +11414,8 @@
         "lemma":"kṛtānta",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:178",
@@ -10692,7 +11433,8 @@
         "lemma":"antāna",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:179",
@@ -10740,7 +11482,8 @@
         "lemma":"prasaṅga",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:180",
@@ -10783,7 +11526,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:181",
@@ -10821,6 +11565,17 @@
         "lemma":"amara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"amaraḥ",
+        "lemma":"amara",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -10849,7 +11604,8 @@
         "lemma":"prāgvat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:183",
@@ -10897,7 +11653,8 @@
         "lemma":"pat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:184",
@@ -10915,7 +11672,8 @@
         "lemma":"ambu",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:185",
@@ -10933,7 +11691,8 @@
         "lemma":"ambhu",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:186",
@@ -10981,7 +11740,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:187",
@@ -11024,7 +11784,8 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:188",
@@ -11087,7 +11848,8 @@
         "lemma":"pāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:189",
@@ -11115,7 +11877,8 @@
         "lemma":"kiraṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:190",
@@ -11138,7 +11901,8 @@
         "lemma":"rakṣ",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:191",
@@ -11175,6 +11939,17 @@
         "unsandhied":"amaraḥ",
         "lemma":"amara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"amaraḥ",
+        "lemma":"amara",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -11229,7 +12004,8 @@
         "lemma":"utprekṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:193",
@@ -11287,7 +12063,8 @@
         "lemma":"iva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_Mayūra_Sūryaśataka-w-Vaidyanātha-ṭīkā:194",
@@ -11325,6 +12102,7 @@
         "lemma":"aucita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

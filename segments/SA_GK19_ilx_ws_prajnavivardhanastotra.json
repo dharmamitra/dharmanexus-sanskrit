@@ -45,6 +45,26 @@
         "lemma":"ṛṣi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prajñā-vivardhana-stotra",
+        "lemma":"prajñā vivardhana stotra",
+        "type":"TEXT",
+        "words":[
+          2,
+          5
+        ]
+      },
+      {
+        "text":"sanatkumāra",
+        "lemma":"sanatkumāra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -77,6 +97,17 @@
         "unsandhied":"chaṃdaḥ",
         "lemma":"chandas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kārtikeyaḥ",
+        "lemma":"kārttikeya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -121,7 +152,8 @@
         "lemma":"viniyoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:3",
@@ -144,6 +176,17 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"skaṃdaḥ",
+        "lemma":"skanda",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -151,14 +194,16 @@
     "original":"yogīśvaro mahāsenaḥ kārtikeyoSgninandanaḥ|",
     "analyzed":"           ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:5",
     "original":"skaṃdaḥkumāraḥ senānīḥ svāmiśaṃkarasaṃbhavaḥ ||1||",
     "analyzed":"          ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:6",
@@ -190,6 +235,44 @@
         "unsandhied":"śikhidhvajaḥ",
         "lemma":"śikhidhvaja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gāṃgeyaḥ",
+        "lemma":"gāṅgeya",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"tāmracūḍaḥ",
+        "lemma":"tāmracūḍa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"brahmacārī",
+        "lemma":"brahmacārin",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śikhidhvajaḥ",
+        "lemma":"śikhidhvaja",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -223,6 +306,44 @@
         "unsandhied":"ṣaḍānanaḥ",
         "lemma":"ṣaḍānana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tārakāriḥ",
+        "lemma":"tārakāri",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"umāputraḥ",
+        "lemma":"umāputra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"krauṃcāriḥ",
+        "lemma":"krauñcāri",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"ṣaḍānanaḥ",
+        "lemma":"ṣaḍānana",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -262,6 +383,53 @@
         "lemma":"guha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śabdabrahma",
+        "lemma":"śabdabrahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"samudraḥ",
+        "lemma":"samudra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"siddhaḥ",
+        "lemma":"siddha",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"sārasvataḥ",
+        "lemma":"sārasvata",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"guhaḥ",
+        "lemma":"guha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -269,14 +437,16 @@
     "original":"sanatkumāro bhagavān bhogamokṣaphalapradaḥ ||3||",
     "analyzed":"             ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:10",
     "original":"śarajanmā gaṇādhīśapūrvajo muktimārgakṛt|",
     "analyzed":"               ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:11",
@@ -319,7 +489,8 @@
         "lemma":"pradarśana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:12",
@@ -357,7 +528,8 @@
         "lemma":"paṭh",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:13",
@@ -395,7 +567,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:14",
@@ -438,7 +611,8 @@
         "lemma":"anukīrtana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:15",
@@ -481,7 +655,8 @@
         "lemma":"vicāraṇā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GK19_ilx_ws_prajnavivardhanastotra:16",
@@ -513,6 +688,17 @@
         "unsandhied":"saṃpūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, Tense=Past, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prajñāvivardhana-stotram",
+        "lemma":"prajñāvivardhana stotra",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   }
