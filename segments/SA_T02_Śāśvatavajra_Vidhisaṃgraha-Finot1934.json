@@ -40,7 +40,8 @@
         "lemma":"dhāraka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:1",
@@ -103,7 +104,8 @@
         "lemma":"cāpala",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:2",
@@ -176,7 +178,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:3",
@@ -254,7 +257,8 @@
         "lemma":"naktaga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:4",
@@ -327,7 +331,8 @@
         "lemma":"anvita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:5",
@@ -395,7 +400,8 @@
         "lemma":"pakṣin",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:6",
@@ -463,7 +469,8 @@
         "lemma":"rādhaka",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:7",
@@ -531,7 +538,8 @@
         "lemma":"sampuṭa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:8",
@@ -679,7 +687,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:9",
@@ -701,6 +710,17 @@
         "unsandhied":"samāptaḥ",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śmaśāna-vidhiḥ",
+        "lemma":"śmaśāna vidhi",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -729,6 +749,17 @@
         "unsandhied":"pādānām",
         "lemma":"pāda",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"lūyi",
+        "lemma":"lūyi",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -808,7 +839,8 @@
         "lemma":"paś",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:12",
@@ -951,7 +983,8 @@
         "lemma":"adhimuc",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:13",
@@ -1079,7 +1112,8 @@
         "lemma":"uccāray",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:14",
@@ -1227,6 +1261,17 @@
         "lemma":"huṃkāra",
         "tag":"Case=Locative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sumeru",
+        "lemma":"sumeru",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -1359,6 +1404,17 @@
         "unsandhied":"dadyāt",
         "lemma":"dā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vīṇā",
+        "lemma":"vīṇā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -1493,6 +1549,17 @@
         "lemma":"puṣpa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ḍākinī",
+        "lemma":"ḍākinī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -1611,7 +1678,8 @@
         "lemma":"praveśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:18",
@@ -1754,7 +1822,8 @@
         "lemma":"mantra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:19",
@@ -1837,7 +1906,8 @@
         "lemma":"parāyaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:20",
@@ -1864,6 +1934,17 @@
         "unsandhied":"samāptaḥ",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bāhya-pūjā-vidhiḥ",
+        "lemma":"bāhya pūjā vidhi",
+        "type":"TEXT",
+        "words":[
+          0,
+          3
+        ]
       }
     ]
   },
@@ -1898,6 +1979,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śāśvata-vajra-pādānām",
+        "lemma":"śāśvata vajra pāda",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1916,7 +2008,8 @@
         "lemma":"pāṭha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:23",
@@ -2044,6 +2137,17 @@
         "lemma":"dhārin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vīreśāya",
+        "lemma":"vīreśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -2062,7 +2166,8 @@
         "lemma":"bandh",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:25",
@@ -2080,7 +2185,8 @@
         "lemma":"trāsay",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:26",
@@ -2098,7 +2204,8 @@
         "lemma":"kṣobhay",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:27",
@@ -2136,7 +2243,8 @@
         "lemma":"pheṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:28",
@@ -2174,7 +2282,8 @@
         "lemma":"pac",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:29",
@@ -2192,7 +2301,8 @@
         "lemma":"bhakṣ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:30",
@@ -2225,7 +2335,8 @@
         "lemma":"avalambin",
         "tag":"Case=Vocative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:31",
@@ -2243,7 +2354,8 @@
         "lemma":"grih",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:32",
@@ -2291,7 +2403,8 @@
         "lemma":"tarjay",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:33",
@@ -2319,7 +2432,8 @@
         "lemma":"hrīṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:34",
@@ -2422,7 +2536,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:35",
@@ -2460,6 +2575,17 @@
         "lemma":"mūlamantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"herukasya",
+        "lemma":"heruka",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -2483,7 +2609,8 @@
         "lemma":"vajra",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:37",
@@ -2531,7 +2658,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:38",
@@ -2559,7 +2687,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:39",
@@ -2577,7 +2706,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:40",
@@ -2620,7 +2750,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:41",
@@ -2638,7 +2769,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:42",
@@ -2691,7 +2823,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:43",
@@ -2709,7 +2842,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:44",
@@ -2747,6 +2881,17 @@
         "lemma":"svāhā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravairocanīye",
+        "lemma":"vajravairocanīya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -2765,7 +2910,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:46",
@@ -2807,6 +2953,26 @@
         "unsandhied":"likhyate",
         "lemma":"likh",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cakra",
+        "lemma":"cakra",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"saṃvarasya",
+        "lemma":"saṃvara",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2891,7 +3057,8 @@
         "lemma":"bhasara",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:48",
@@ -2939,7 +3106,8 @@
         "lemma":"kara",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:49",
@@ -2957,7 +3125,8 @@
         "lemma":"bandh",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:50",
@@ -2975,7 +3144,8 @@
         "lemma":"trasay",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:51",
@@ -2993,7 +3163,8 @@
         "lemma":"bhakṣay",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:52",
@@ -3021,7 +3192,8 @@
         "lemma":"hraḥ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:53",
@@ -3069,7 +3241,8 @@
         "lemma":"pac",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:54",
@@ -3087,7 +3260,8 @@
         "lemma":"bhakṣ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:55",
@@ -3120,7 +3294,8 @@
         "lemma":"vana",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:56",
@@ -3138,7 +3313,8 @@
         "lemma":"grahṇa",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:57",
@@ -3195,6 +3371,17 @@
         "unsandhied":"saṃvarāya",
         "lemma":"saṃvara",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cakra-saṃvarāya",
+        "lemma":"cakra saṃvara",
+        "type":"DEITY",
+        "words":[
+          8,
+          10
+        ]
       }
     ]
   },
@@ -3253,6 +3440,17 @@
         "unsandhied":"mayā",
         "lemma":"mad",
         "tag":"Case=Instrumental, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhīm",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -3397,6 +3595,17 @@
         "lemma":"sattva",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sattva",
+        "lemma":"vajra sattva",
+        "type":"DEITY",
+        "words":[
+          25,
+          27
+        ]
+      }
     ]
   },
   {
@@ -3535,6 +3744,62 @@
         "lemma":"harita",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yāminī",
+        "lemma":"yāminī",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"mohanī",
+        "lemma":"mohanī",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"sañcālinī",
+        "lemma":"saṃcālinī",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      },
+      {
+        "text":"santrāsinī",
+        "lemma":"saṃtrāsinī",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"caṇḍikā",
+        "lemma":"caṇḍikā",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
+      },
+      {
+        "text":"svarūpāṇi",
+        "lemma":"svarūpa",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -3598,7 +3863,8 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:62",
@@ -3706,7 +3972,8 @@
         "lemma":"ādhā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:63",
@@ -3844,7 +4111,8 @@
         "lemma":"grah",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:64",
@@ -3997,6 +4265,17 @@
         "lemma":"svabhāva",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sañcāra-tantra",
+        "lemma":"saṃcāra tantra",
+        "type":"TEXT",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -4135,7 +4414,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:66",
@@ -4278,7 +4558,8 @@
         "lemma":"upasaṃhāra",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:67",
@@ -4426,7 +4707,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:68",
@@ -4498,6 +4780,17 @@
         "unsandhied":"kāriṇī",
         "lemma":"kārin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cakrasaṃvara",
+        "lemma":"cakrasaṃvara",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -4582,7 +4875,8 @@
         "lemma":"parāyaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:70",
@@ -4610,7 +4904,8 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:71",
@@ -4643,6 +4938,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śāśvata-vajra-pādānām",
+        "lemma":"śāśvata vajra pāda",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
+      }
     ]
   },
   {
@@ -4650,7 +4956,8 @@
     "original":"cakrasaṃvarabalividhi \/",
     "analyzed":"     ",
     "folio":"p. 56",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:73",
@@ -4677,6 +4984,17 @@
         "unsandhied":"saṃvarāya",
         "lemma":"saṃvara",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cakra-saṃvarāya",
+        "lemma":"cakra saṃvara",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -4750,6 +5068,17 @@
         "unsandhied":"māṃsataḥ",
         "lemma":"māṃsa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"saṃvaram",
+        "lemma":"saṃvara",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -4834,7 +5163,8 @@
         "lemma":"viśodhay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:76",
@@ -4957,7 +5287,8 @@
         "lemma":"bhājana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:77",
@@ -5105,7 +5436,8 @@
         "lemma":"maya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:78",
@@ -5198,7 +5530,8 @@
         "lemma":"adhiṣṭhā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:79",
@@ -5331,7 +5664,8 @@
         "lemma":"hūṃkāra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:80",
@@ -5469,7 +5803,8 @@
         "lemma":"āvarta",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:81",
@@ -5502,7 +5837,8 @@
         "lemma":"niveday",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:82",
@@ -5660,6 +5996,44 @@
         "lemma":"catur",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ḍākinī",
+        "lemma":"ḍākinī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kāka-āsya",
+        "lemma":"kāka āsya",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
+      },
+      {
+        "text":"vajrāralli",
+        "lemma":"vajrārallī",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"vajra-ḍākinyaḥ",
+        "lemma":"vajra ḍākinī",
+        "type":"DEITY",
+        "words":[
+          18,
+          20
+        ]
+      }
     ]
   },
   {
@@ -5798,7 +6172,8 @@
         "lemma":"anukampā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:84",
@@ -5941,7 +6316,8 @@
         "lemma":"rakṣ",
         "tag":"P"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:85",
@@ -5994,7 +6370,8 @@
         "lemma":"ḍhaukay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:86",
@@ -6052,7 +6429,8 @@
         "lemma":"bhāvay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:87",
@@ -6190,6 +6568,17 @@
         "lemma":"artha",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vīṇā",
+        "lemma":"vīṇā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -6223,7 +6612,8 @@
         "lemma":"hoḥ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:89",
@@ -6255,6 +6645,17 @@
         "unsandhied":"muñca",
         "lemma":"muc",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajraheruka",
+        "lemma":"vajraheruka",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6304,7 +6705,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:91",
@@ -6352,7 +6754,8 @@
         "lemma":"paṭh",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:92",
@@ -6485,7 +6888,8 @@
         "lemma":"oṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:93",
@@ -6573,6 +6977,17 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrī-cakra-saṃvara",
+        "lemma":"śrī cakra saṃvara",
+        "type":"TEXT",
+        "words":[
+          10,
+          13
+        ]
+      }
     ]
   },
   {
@@ -6605,6 +7020,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śāśvata-vajra-pādānām",
+        "lemma":"śāśvata vajra pāda",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
       }
     ]
   },
@@ -6679,7 +7105,8 @@
         "lemma":"svayam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:96",
@@ -6777,7 +7204,8 @@
         "lemma":"sarvadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:97",
@@ -6799,6 +7227,17 @@
         "unsandhied":"vajravārāhyai",
         "lemma":"vajravārāhī",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhyai",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -6948,6 +7387,17 @@
         "lemma":"kṛ",
         "tag":"Compound, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-vārāhī",
+        "lemma":"vajra vārāhī",
+        "type":"DEITY",
+        "words":[
+          18,
+          20
+        ]
+      }
     ]
   },
   {
@@ -7076,6 +7526,26 @@
         "lemma":"raśmi",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"akaniṣṭha",
+        "lemma":"akaniṣṭha",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vajravārāhīm",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -7169,7 +7639,8 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:101",
@@ -7332,6 +7803,26 @@
         "lemma":"pañjara",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sumerum",
+        "lemma":"sumeru",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vajri",
+        "lemma":"vajrī",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -7425,7 +7916,8 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:103",
@@ -7552,6 +8044,17 @@
         "unsandhied":"netrām",
         "lemma":"netra",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhīm",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -7686,6 +8189,35 @@
         "lemma":"dakṣiṇa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"lāma",
+        "lemma":"lāma",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"ākhaṇḍa",
+        "lemma":"ākhaṇḍa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"rohā",
+        "lemma":"rohā",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -7699,7 +8231,8 @@
         "lemma":"vicintay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:106",
@@ -7817,7 +8350,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:107",
@@ -7970,7 +8504,8 @@
         "lemma":"hum",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:108",
@@ -7998,7 +8533,8 @@
         "lemma":"jap",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:109",
@@ -8021,7 +8557,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:110",
@@ -8059,6 +8596,17 @@
         "lemma":"svāhā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravairocaniye",
+        "lemma":"vajravairocaniyā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -8077,7 +8625,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:112",
@@ -8130,6 +8679,26 @@
         "lemma":"svāhā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"buddha-ḍākinīye",
+        "lemma":"buddha ḍākinīya",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      },
+      {
+        "text":"vajravarṇṇanīye",
+        "lemma":"vajravarṇṇanīya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -8148,7 +8717,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:114",
@@ -8186,7 +8756,8 @@
         "lemma":"bhāvay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:115",
@@ -8219,7 +8790,8 @@
         "lemma":"vihṛ",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:116",
@@ -8261,6 +8833,17 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhī",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -8314,6 +8897,17 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aparājite",
+        "lemma":"aparājitā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -8373,7 +8967,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:119",
@@ -8431,7 +9026,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:120",
@@ -8479,7 +9075,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:121",
@@ -8527,7 +9124,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:122",
@@ -8575,7 +9173,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:123",
@@ -8613,6 +9212,26 @@
         "lemma":"khaga",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhi",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kāmeśvari",
+        "lemma":"kāmeśvarī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -8641,7 +9260,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:125",
@@ -8658,6 +9278,17 @@
         "unsandhied":"vajravārāhi",
         "lemma":"vajravārāhī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhi",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -8692,7 +9323,8 @@
         "lemma":"prāṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:127",
@@ -8750,7 +9382,8 @@
         "lemma":"dhārin",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:128",
@@ -8778,7 +9411,8 @@
         "lemma":"aśan",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:129",
@@ -8801,7 +9435,8 @@
         "lemma":"prāvṛ",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:130",
@@ -8839,7 +9474,8 @@
         "lemma":"dhārin",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:131",
@@ -8866,6 +9502,26 @@
         "unsandhied":"prāṇān",
         "lemma":"prāṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sumbha",
+        "lemma":"sumbha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"nisumbhe",
+        "lemma":"nisumbha",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -8895,7 +9551,8 @@
         "lemma":"chedana",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:133",
@@ -8913,7 +9570,8 @@
         "lemma":"mūrti",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:134",
@@ -8936,7 +9594,8 @@
         "lemma":"mahāmudrā",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:135",
@@ -8963,6 +9622,17 @@
         "unsandhied":"agramahiṣi",
         "lemma":"agramahiṣī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"heruka",
+        "lemma":"heruka",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -8992,7 +9662,8 @@
         "lemma":"bāhu",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:137",
@@ -9015,7 +9686,8 @@
         "lemma":"ānana",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:138",
@@ -9033,7 +9705,8 @@
         "lemma":"locana",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:139",
@@ -9056,7 +9729,8 @@
         "lemma":"vajrāsana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:140",
@@ -9119,6 +9793,17 @@
         "lemma":"mahāyoginī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"advaite",
+        "lemma":"advaita",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -9137,7 +9822,8 @@
         "lemma":"sidh",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:142",
@@ -9245,7 +9931,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:143",
@@ -9268,7 +9955,8 @@
         "lemma":"kha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:144",
@@ -9291,7 +9979,8 @@
         "lemma":"ā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:145",
@@ -9309,7 +9998,8 @@
         "lemma":"dara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:146",
@@ -9332,7 +10022,8 @@
         "lemma":"oṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:147",
@@ -9355,7 +10046,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:148",
@@ -9403,7 +10095,8 @@
         "lemma":"ḍākinī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:149",
@@ -9441,7 +10134,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:150",
@@ -9459,7 +10153,8 @@
         "lemma":"trāsan",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:151",
@@ -9492,7 +10187,8 @@
         "lemma":"īśvarā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:152",
@@ -9530,7 +10226,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:153",
@@ -9543,7 +10240,8 @@
         "lemma":"mūlamantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:154",
@@ -9570,6 +10268,17 @@
         "unsandhied":"sattvāya",
         "lemma":"sattva",
         "tag":"Case=Dative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sattvāya",
+        "lemma":"vajra sattva",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -9659,7 +10368,8 @@
         "lemma":"pada",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:156",
@@ -9737,7 +10447,8 @@
         "lemma":"dhunā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:157",
@@ -9820,7 +10531,8 @@
         "lemma":"advaya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śāśvatavajra_Vidhisaṃgraha-Finot1934:158",
@@ -9883,6 +10595,7 @@
         "lemma":"sādhay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

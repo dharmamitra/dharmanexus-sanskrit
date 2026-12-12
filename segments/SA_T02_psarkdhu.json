@@ -35,7 +35,8 @@
         "lemma":"anukampā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:1",
@@ -73,7 +74,8 @@
         "lemma":"saṃgha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:2",
@@ -116,6 +118,17 @@
         "lemma":"samyaksambuddha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śākyamunaye",
+        "lemma":"śākyamuni",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -139,7 +152,8 @@
         "lemma":"samyaksambuddha",
         "tag":"Case=Dative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:4",
@@ -212,7 +226,8 @@
         "lemma":"vigam",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:5",
@@ -290,7 +305,8 @@
         "lemma":"dhara",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:6",
@@ -368,7 +384,8 @@
         "lemma":"pratyutpad",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:7",
@@ -446,7 +463,8 @@
         "lemma":"kṣaya",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:8",
@@ -524,7 +542,8 @@
         "lemma":"subhadravat",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:9",
@@ -581,6 +600,89 @@
         "unsandhied":"gauri",
         "lemma":"gaurī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"subhadre",
+        "lemma":"subhadrā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vimale",
+        "lemma":"vimala",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"jayabhadre",
+        "lemma":"jayabhadra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"caṇḍi",
+        "lemma":"caṇḍī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"pracaṇḍi",
+        "lemma":"pracaṇḍī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"caṇḍe",
+        "lemma":"caṇḍā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vajracaṇḍe",
+        "lemma":"vajracaṇḍā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"mahācaṇḍe",
+        "lemma":"mahācaṇḍā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"gauri",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -644,6 +746,107 @@
         "unsandhied":"dramaṇḍi",
         "lemma":"dramaṇḍā",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gandhāri",
+        "lemma":"gandhārī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"caṇḍāli",
+        "lemma":"caṇḍālī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"mātaṅgi",
+        "lemma":"mātaṃgī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vaccasi",
+        "lemma":"vaccasī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"sumati",
+        "lemma":"sumati",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"pukkasi",
+        "lemma":"pukkasī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"sumukhi",
+        "lemma":"sumukhī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"śabari",
+        "lemma":"śabarī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"śāvari",
+        "lemma":"śāvarī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"śaṃkari",
+        "lemma":"śaṃkarī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"dramaṇḍi",
+        "lemma":"dramaṇḍā",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -723,6 +926,26 @@
         "lemma":"dah",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"drāmaṇḍi",
+        "lemma":"drāmaṇḍī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"raudriṇi",
+        "lemma":"raudriṇī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -766,7 +989,8 @@
         "lemma":"amanuṣya",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:13",
@@ -839,7 +1063,8 @@
         "lemma":"bhagavatī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:14",
@@ -902,7 +1127,8 @@
         "lemma":"upadrava",
         "tag":"Case=Ablative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:15",
@@ -935,7 +1161,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:16",
@@ -993,7 +1220,8 @@
         "lemma":"mahāmāninī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:17",
@@ -1071,7 +1299,8 @@
         "lemma":"dhariṇī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:18",
@@ -1133,6 +1362,26 @@
         "unsandhied":"śarasi",
         "lemma":"śṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍāli",
+        "lemma":"caṇḍālī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"mātaṅgi",
+        "lemma":"mātaṃgī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -1202,6 +1451,26 @@
         "lemma":"pacanī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pukkasi",
+        "lemma":"pukkasī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śaṃkari",
+        "lemma":"śaṃkarī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -1265,7 +1534,8 @@
         "lemma":"mahāmahilī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:21",
@@ -1328,7 +1598,8 @@
         "lemma":"jvala",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:22",
@@ -1401,6 +1672,17 @@
         "lemma":"mahācuṇḍinī",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahācuṇḍini",
+        "lemma":"mahācuṇḍinī",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -1469,7 +1751,8 @@
         "lemma":"vyavalokana",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:24",
@@ -1542,7 +1825,8 @@
         "lemma":"rakṣ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:25",
@@ -1630,7 +1914,8 @@
         "lemma":"vyādhi",
         "tag":"Case=Ablative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:26",
@@ -1738,7 +2023,8 @@
         "lemma":"varadā",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:27",
@@ -1776,7 +2062,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:28",
@@ -1804,7 +2091,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:29",
@@ -1832,7 +2120,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:30",
@@ -1855,7 +2144,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:31",
@@ -1883,7 +2173,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:32",
@@ -1926,7 +2217,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:33",
@@ -1949,7 +2241,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:34",
@@ -1967,7 +2260,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:35",
@@ -1985,7 +2279,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:36",
@@ -2003,7 +2298,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:37",
@@ -2026,7 +2322,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:38",
@@ -2069,7 +2366,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:39",
@@ -2087,7 +2385,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:40",
@@ -2115,7 +2414,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:41",
@@ -2143,7 +2443,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:42",
@@ -2216,7 +2517,8 @@
         "lemma":"balavat",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:43",
@@ -2244,7 +2546,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:44",
@@ -2286,6 +2589,17 @@
         "unsandhied":"svāhā",
         "lemma":"svāhā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maṇidhari",
+        "lemma":"maṇidharī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -2395,6 +2709,26 @@
         "lemma":"sambhṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maṇivajre",
+        "lemma":"maṇivajrā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vajragarbhe",
+        "lemma":"vajragarbhā",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -2413,7 +2747,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:47",
@@ -2481,7 +2816,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_psarkdhu:48",
@@ -2503,6 +2839,17 @@
         "unsandhied":"samāptā",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pratisarākalpadhāraṇī",
+        "lemma":"pratisarākalpadhāraṇī",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   }

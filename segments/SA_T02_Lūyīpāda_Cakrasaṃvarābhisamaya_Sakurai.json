@@ -4,7 +4,8 @@
     "original":"% p. 3",
     "analyzed":"p 3",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:1",
@@ -36,6 +37,17 @@
         "unsandhied":"saṃvarāya",
         "lemma":"saṃvara",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cakra-saṃvarāya",
+        "lemma":"cakra saṃvara",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
       }
     ]
   },
@@ -75,7 +87,8 @@
         "lemma":"bhū",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:3",
@@ -108,7 +121,8 @@
         "lemma":"utpāday",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:4",
@@ -130,6 +144,17 @@
         "unsandhied":"vairocanaḥ",
         "lemma":"vairocana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vairocanaḥ",
+        "lemma":"vairocana",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -159,6 +184,17 @@
         "lemma":"sūrya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sūryaḥ",
+        "lemma":"vajra sūrya",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      }
     ]
   },
   {
@@ -166,21 +202,24 @@
     "original":"saṃjñāskandhe padmanarteśvaraḥ |",
     "analyzed":"        ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:7",
     "original":"saṃskāraskandhe vajrarājaḥ |",
     "analyzed":"     ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:8",
     "original":"vijñānaskandhe vajrasattvaḥ |",
     "analyzed":"       ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:9",
@@ -218,6 +257,26 @@
         "lemma":"vajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrī",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"heruka-vajraḥ",
+        "lemma":"heruka vajra",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -240,6 +299,17 @@
         "unsandhied":"vajraḥ",
         "lemma":"vajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"moha-vajraḥ",
+        "lemma":"moha vajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -264,6 +334,17 @@
         "lemma":"vajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dveṣa-vajraḥ",
+        "lemma":"dveṣa vajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -286,6 +367,17 @@
         "unsandhied":"vajraḥ",
         "lemma":"vajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"īrṣyā-vajraḥ",
+        "lemma":"īrṣyā vajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -310,6 +402,17 @@
         "lemma":"vajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāga-vajraḥ",
+        "lemma":"rāga vajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -332,6 +435,17 @@
         "unsandhied":"vajraḥ",
         "lemma":"vajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mātsarya-vajraḥ",
+        "lemma":"mātsarya vajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -361,6 +475,17 @@
         "lemma":"avajra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"aiśvarya-avajraḥ",
+        "lemma":"aiśvarya avajra",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      }
     ]
   },
   {
@@ -383,6 +508,17 @@
         "unsandhied":"pātanī",
         "lemma":"pātanī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pātanī",
+        "lemma":"pātanī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -407,6 +543,17 @@
         "lemma":"māraṇa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"māraṇī",
+        "lemma":"māraṇa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -429,6 +576,17 @@
         "unsandhied":"ākarṣaṇī",
         "lemma":"ākarṣaṇī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ākarṣaṇī",
+        "lemma":"ākarṣaṇī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -458,6 +616,26 @@
         "lemma":"īśvarā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nartā",
+        "lemma":"nartā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"īśvarī",
+        "lemma":"īśvarā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -480,6 +658,17 @@
         "unsandhied":"padmajvālinī",
         "lemma":"padmajvālinī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"padmajvālinī",
+        "lemma":"padmajvālinī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -519,14 +708,16 @@
         "lemma":"viśuddhi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:22",
     "original":"% p. 4",
     "analyzed":"p 4",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:23",
@@ -554,7 +745,8 @@
         "lemma":"vicintay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:24",
@@ -587,6 +779,26 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sumbha",
+        "lemma":"sumbha",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"nisumbha",
+        "lemma":"nisumbha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -615,7 +827,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:26",
@@ -643,7 +856,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:27",
@@ -691,7 +905,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:28",
@@ -719,7 +934,8 @@
         "lemma":"niveśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:29",
@@ -777,7 +993,8 @@
         "lemma":"adhiṣṭhā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:30",
@@ -825,7 +1042,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:31",
@@ -963,6 +1181,17 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajradharaḥ",
+        "lemma":"vajradhara",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -1006,7 +1235,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:33",
@@ -1139,7 +1369,8 @@
         "lemma":"ratnatraya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:34",
@@ -1192,7 +1423,8 @@
         "lemma":"had",
         "tag":"Case=Nominative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:35",
@@ -1235,7 +1467,8 @@
         "lemma":"sthā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:36",
@@ -1273,7 +1506,8 @@
         "lemma":"jñāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:37",
@@ -1316,7 +1550,8 @@
         "lemma":"had",
         "tag":"Case=Nominative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:38",
@@ -1443,6 +1678,17 @@
         "unsandhied":"āgneya-",
         "lemma":"āgneya",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairambha",
+        "lemma":"bhairambha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -1582,6 +1828,17 @@
         "lemma":"maya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sumeru",
+        "lemma":"sumeru",
+        "type":"PLACE",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -1615,14 +1872,16 @@
         "lemma":"yoga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:41",
     "original":"[7]",
     "analyzed":"R ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:42",
@@ -1684,6 +1943,17 @@
         "unsandhied":"vicintayet",
         "lemma":"vicintay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sattva",
+        "lemma":"vajra sattva",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
       }
     ]
   },
@@ -1753,6 +2023,17 @@
         "lemma":"śman",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīheruka",
+        "lemma":"śrīheruka",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -1760,7 +2041,8 @@
     "original":"% p. 5",
     "analyzed":"p 5",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:45",
@@ -1783,7 +2065,8 @@
         "lemma":"maṇḍay",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:46",
@@ -1806,7 +2089,8 @@
         "lemma":"prakathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:47",
@@ -1874,6 +2158,17 @@
         "lemma":"madhya",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"īśa",
+        "lemma":"īśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1922,6 +2217,17 @@
         "lemma":"karaṅkaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍa",
+        "lemma":"caṇḍa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -1965,6 +2271,17 @@
         "lemma":"saṃsthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vibhīṣaṇaḥ",
+        "lemma":"vibhīṣaṇa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -1992,6 +2309,17 @@
         "unsandhied":"hutāśanam",
         "lemma":"hutāśana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aṭṭaṭṭahāse",
+        "lemma":"aṭṭaṭṭahāsa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -2025,6 +2353,26 @@
         "unsandhied":"kilikilāravaḥ",
         "lemma":"kilikilārava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ghora-andhakāra",
+        "lemma":"ghora andhakāra",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"kilikilāravaḥ",
+        "lemma":"kilikilārava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -2084,7 +2432,8 @@
         "lemma":"rava",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:53",
@@ -2152,7 +2501,8 @@
         "lemma":"indra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:54",
@@ -2195,7 +2545,8 @@
         "lemma":"pūrvavat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:55",
@@ -2238,7 +2589,8 @@
         "lemma":"pārthiva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:56",
@@ -2276,6 +2628,26 @@
         "lemma":"adhipa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dhanadaḥ",
+        "lemma":"dhanada",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"yama-adhipaḥ",
+        "lemma":"yama adhipa",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2308,6 +2680,26 @@
         "unsandhied":"adhipaḥ",
         "lemma":"adhipa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hutāśana",
+        "lemma":"hutāśana",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"nila",
+        "lemma":"nila",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2352,6 +2744,35 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsukiḥ",
+        "lemma":"vāsuki",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"takṣakaḥ",
+        "lemma":"takṣaka",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"karkoṭakapadmaḥ",
+        "lemma":"karkoṭakapadma",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -2379,6 +2800,35 @@
         "unsandhied":"śaṅkhapālakaḥ",
         "lemma":"śaṅkhapālaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahāpadmaḥ",
+        "lemma":"mahāpadma",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"huluhulukulikaḥ",
+        "lemma":"huluhulukulika",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śaṅkhapālakaḥ",
+        "lemma":"śaṅkhapālaka",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2423,7 +2873,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:61",
@@ -2465,6 +2916,17 @@
         "unsandhied":"ime",
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍaḥ",
+        "lemma":"caṇḍa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2589,6 +3051,35 @@
         "lemma":"bhuja",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caturmukham",
+        "lemma":"caturmukha",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mahābhairava",
+        "lemma":"mahābhairava",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"vajravārāhī",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -2707,7 +3198,8 @@
         "lemma":"mālā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:64",
@@ -2800,7 +3292,8 @@
         "lemma":"mudray",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:65",
@@ -2873,14 +3366,16 @@
         "lemma":"nagna",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:66",
     "original":"% p. 6",
     "analyzed":"p 6",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:67",
@@ -2953,6 +3448,17 @@
         "lemma":"dakṣiṇa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"māra",
+        "lemma":"māra",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -2991,7 +3497,8 @@
         "lemma":"vajrikā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:69",
@@ -3039,7 +3546,8 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:70",
@@ -3082,7 +3590,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:71",
@@ -3100,7 +3609,8 @@
         "lemma":"saṃveṣṭay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:72",
@@ -3138,6 +3648,26 @@
         "lemma":"rūpin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"lāmā",
+        "lemma":"lāmā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"khaṇḍarohā",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -3145,7 +3675,8 @@
     "original":"nyaset padmadiśaḥ sthāne sarvasiddhipradāyikā || 8 ||",
     "analyzed":"nyaset padma diśaḥ sthāne sarva siddhi pradāyikā ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:74",
@@ -3193,7 +3724,8 @@
         "lemma":"bhuja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:75",
@@ -3236,7 +3768,8 @@
         "lemma":"kartrikā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:76",
@@ -3279,7 +3812,8 @@
         "lemma":"saṃsthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:77",
@@ -3312,7 +3846,8 @@
         "lemma":"vibhūṣay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:78",
@@ -3350,7 +3885,8 @@
         "lemma":"bhāṇḍaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:79",
@@ -3393,7 +3929,8 @@
         "lemma":"viśuddhi",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:80",
@@ -3506,6 +4043,53 @@
         "lemma":"paścima",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pullīra-malaye",
+        "lemma":"pullīra malaya",
+        "type":"PLACE",
+        "words":[
+          13,
+          15
+        ]
+      },
+      {
+        "text":"khaṇḍakapālina",
+        "lemma":"khaṇḍakapālina",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"pracaṇḍā",
+        "lemma":"pracaṇḍā",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"jālandhare",
+        "lemma":"jālaṃdhara",
+        "type":"PLACE",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"mahākaṅkālacaṇḍākṣī",
+        "lemma":"mahākaṅkālacaṇḍākṣī",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -3583,6 +4167,62 @@
         "unsandhied":"cakram",
         "lemma":"cakra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"devīkoṭe",
+        "lemma":"devīkoṭa",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vajraprabha",
+        "lemma":"vajraprabha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"laṅkeśvarī",
+        "lemma":"laṅkeśvarī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mālave",
+        "lemma":"mālava",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vajra-deha",
+        "lemma":"vajra deha",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
+      },
+      {
+        "text":"druma-chāyā",
+        "lemma":"druma chāyā",
+        "type":"DEITY",
+        "words":[
+          8,
+          10
+        ]
       }
     ]
   },
@@ -3712,6 +4352,89 @@
         "lemma":"dakṣiṇa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kāmarūpe",
+        "lemma":"kāmarūpa",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"ṅkurika",
+        "lemma":"ṅkurika",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"airāvatī",
+        "lemma":"airāvatī",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"oḍre",
+        "lemma":"oḍra",
+        "type":"PLACE",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"vajra-jaṭila",
+        "lemma":"vajra jaṭila",
+        "type":"DEITY",
+        "words":[
+          15,
+          17
+        ]
+      },
+      {
+        "text":"mahābhairavī",
+        "lemma":"mahābhairavī",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      },
+      {
+        "text":"triśakunau",
+        "lemma":"triśakuni",
+        "type":"PLACE",
+        "words":[
+          20,
+          21
+        ]
+      },
+      {
+        "text":"mahāvīra",
+        "lemma":"mahāvīra",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
+      },
+      {
+        "text":"vāyuvegā",
+        "lemma":"vāyuvegā",
+        "type":"DEITY",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -3774,6 +4497,62 @@
         "unsandhied":"vākcakram",
         "lemma":"vākcakra",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kāñcyām",
+        "lemma":"kāñcī",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"mahāvairavahayakarṇāḥ",
+        "lemma":"mahāvairavahayakarṇa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"himālaye",
+        "lemma":"himālaya",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"virūpākṣa",
+        "lemma":"virūpākṣa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"khaga-ānanāḥ",
+        "lemma":"khaga ānana",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
+      },
+      {
+        "text":"upacchandoham",
+        "lemma":"upacchandoha",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -3903,6 +4682,80 @@
         "lemma":"hayagrīva",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"preta-puryām",
+        "lemma":"preta purī",
+        "type":"PLACE",
+        "words":[
+          10,
+          12
+        ]
+      },
+      {
+        "text":"mahābala",
+        "lemma":"mahābala",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"cakravegā",
+        "lemma":"cakravegā",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"gṛhadevatāyām",
+        "lemma":"gṛhadevatā",
+        "type":"PLACE",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"ratna-vajra",
+        "lemma":"ratna vajra",
+        "type":"DEITY",
+        "words":[
+          16,
+          18
+        ]
+      },
+      {
+        "text":"khaṇḍa-rohā",
+        "lemma":"khaṇḍa roha",
+        "type":"DEITY",
+        "words":[
+          18,
+          20
+        ]
+      },
+      {
+        "text":"saurāṣṭre",
+        "lemma":"saurāṣṭra",
+        "type":"PLACE",
+        "words":[
+          22,
+          23
+        ]
+      },
+      {
+        "text":"hayagrīva",
+        "lemma":"hayagrīva",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -3910,7 +4763,8 @@
     "original":"% p. 7",
     "analyzed":"p 7",
     "folio":9,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:86",
@@ -4008,6 +4862,98 @@
         "lemma":"vajrasattvamahāvīryā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"cakravarmiṇī",
+        "lemma":"cakravarmiṇī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śrīheruka",
+        "lemma":"śrīheruka",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"suvīrā",
+        "lemma":"suvīrā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"sindhau",
+        "lemma":"sindhu",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"padmanarteśvaramahābalā",
+        "lemma":"padmanarteśvaramahābalā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"maru-deśe",
+        "lemma":"maru deśa",
+        "type":"PLACE",
+        "words":[
+          11,
+          13
+        ]
+      },
+      {
+        "text":"vairocana",
+        "lemma":"vairocana",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"cakravartinī",
+        "lemma":"cakravartinī",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"kulatāyām",
+        "lemma":"kulatā",
+        "type":"PLACE",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"vajrasattvamahāvīryā",
+        "lemma":"vajrasattvamahāvīryā",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -4056,6 +5002,17 @@
         "lemma":"bhuja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍa-kapāla",
+        "lemma":"khaṇḍa kapāla",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -4094,7 +5051,8 @@
         "lemma":"paṭṭaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:89",
@@ -4132,7 +5090,8 @@
         "lemma":"ghaṇṭā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:90",
@@ -4170,7 +5129,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:91",
@@ -4213,7 +5173,8 @@
         "lemma":"saṃsthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:92",
@@ -4261,6 +5222,17 @@
         "lemma":"bhuja",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pracaṇḍa",
+        "lemma":"pracaṇḍa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -4299,7 +5271,8 @@
         "lemma":"kartrikā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:94",
@@ -4337,7 +5310,8 @@
         "lemma":"virāj",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:95",
@@ -4380,7 +5354,8 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:96",
@@ -4413,7 +5388,8 @@
         "lemma":"brahmasūtraka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:97",
@@ -4456,7 +5432,8 @@
         "lemma":"rava",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:98",
@@ -4584,6 +5561,80 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kāka-āsyāḥ",
+        "lemma":"kāka āsya",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
+      },
+      {
+        "text":"ulūka-āsyā",
+        "lemma":"ulūka āsya",
+        "type":"DEITY",
+        "words":[
+          7,
+          9
+        ]
+      },
+      {
+        "text":"śvāna-āsyā",
+        "lemma":"śvāna āsya",
+        "type":"DEITY",
+        "words":[
+          9,
+          11
+        ]
+      },
+      {
+        "text":"sūkara-āsyāḥ",
+        "lemma":"sūkara āsya",
+        "type":"DEITY",
+        "words":[
+          11,
+          13
+        ]
+      },
+      {
+        "text":"yamadāḍhī",
+        "lemma":"yamadāḍhī",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"yamadūtī",
+        "lemma":"yamadūtī",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
+      },
+      {
+        "text":"yamadaṃṣṭriṇī",
+        "lemma":"yamadaṃṣṭriṇī",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      },
+      {
+        "text":"yamamathanī",
+        "lemma":"yamamathanī",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -4637,6 +5688,17 @@
         "lemma":"bheda",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kāka-āsya",
+        "lemma":"kāka āsya",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -4675,7 +5737,8 @@
         "lemma":"manohara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:101",
@@ -4723,7 +5786,8 @@
         "lemma":"udyam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:102",
@@ -4766,7 +5830,8 @@
         "lemma":"mālā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:103",
@@ -4834,7 +5899,8 @@
         "lemma":"kathama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:104",
@@ -4922,6 +5988,44 @@
         "lemma":"rūpiṇī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ḍākinī",
+        "lemma":"ḍākinī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"lāmā",
+        "lemma":"lāmā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"khaṇḍarohā",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"rūpiṇī",
+        "lemma":"rūpiṇī",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -4990,6 +6094,44 @@
         "lemma":"mahānāsā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pracaṇḍā",
+        "lemma":"pracaṇḍā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"caṇḍākṣī",
+        "lemma":"caṇḍākṣī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"prabhāvatī",
+        "lemma":"prabhāvatī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"mahānāsā",
+        "lemma":"mahānāsā",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -5028,6 +6170,26 @@
         "lemma":"kharvarī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vīramatī",
+        "lemma":"vīramatī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kharvarī",
+        "lemma":"kharvarī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -5041,7 +6203,8 @@
         "lemma":"p",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:108",
@@ -5093,6 +6256,35 @@
         "unsandhied":"airāvatī",
         "lemma":"airāvatī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"laṅkeśvarī",
+        "lemma":"laṅkeśvarī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"drumacchāyā",
+        "lemma":"drumacchāyā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"airāvatī",
+        "lemma":"airāvatī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -5176,6 +6368,53 @@
         "unsandhied":"subhadrā",
         "lemma":"subhadrā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhairavā",
+        "lemma":"mahābhairavā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vāyuvegā",
+        "lemma":"vāyuvegā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"surābhakṣī",
+        "lemma":"surābhakṣī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"śyāmadevī",
+        "lemma":"śyāmadevī",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"subhadrā",
+        "lemma":"subhadrā",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -5294,6 +6533,53 @@
         "unsandhied":"smṛti-",
         "lemma":"smṛti",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hayakarṇā",
+        "lemma":"hayakarṇā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"khagānanā",
+        "lemma":"khagānanā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"cakravegā",
+        "lemma":"cakravegā",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"khaṇḍarohā",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"śauṇḍinī",
+        "lemma":"śauṇḍinī",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
       }
     ]
   },
@@ -5433,6 +6719,71 @@
         "lemma":"āsya",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābalā",
+        "lemma":"mahābalā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"cakravartinī",
+        "lemma":"cakravartinī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"mahā-vīryā",
+        "lemma":"mahat vīrya",
+        "type":"DEITY",
+        "words":[
+          8,
+          10
+        ]
+      },
+      {
+        "text":"kāka-āsyā",
+        "lemma":"kāka āsya",
+        "type":"DEITY",
+        "words":[
+          12,
+          14
+        ]
+      },
+      {
+        "text":"ulūka-āsyā",
+        "lemma":"ulūka āsya",
+        "type":"DEITY",
+        "words":[
+          16,
+          18
+        ]
+      },
+      {
+        "text":"śvāna-āsyā",
+        "lemma":"śvāna āsya",
+        "type":"DEITY",
+        "words":[
+          20,
+          22
+        ]
+      },
+      {
+        "text":"sūkara-āsyā",
+        "lemma":"sūkara āsya",
+        "type":"DEITY",
+        "words":[
+          24,
+          26
+        ]
+      }
     ]
   },
   {
@@ -5536,6 +6887,35 @@
         "lemma":"akuśala",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yamadāḍhī",
+        "lemma":"yamadāḍhī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"yamadūtī",
+        "lemma":"yamadūtī",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"yamadaṃṣṭriṇī",
+        "lemma":"yamadaṃṣṭriṇī",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -5579,7 +6959,8 @@
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:114",
@@ -5622,7 +7003,8 @@
         "lemma":"viśuddhi",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:115",
@@ -5720,7 +7102,8 @@
         "lemma":"ku",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:116",
@@ -5827,6 +7210,98 @@
         "unsandhied":"vāma-",
         "lemma":"vāma",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mullīra-malaye",
+        "lemma":"mullīra malaya",
+        "type":"PLACE",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"pracaṇḍā",
+        "lemma":"pracaṇḍā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"jālandhare",
+        "lemma":"jālaṃdhara",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"caṇḍākṣī",
+        "lemma":"caṇḍākṣī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"oḍḍiyāne",
+        "lemma":"uḍḍiyāna",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"prabhāvatī",
+        "lemma":"prabhāvatī",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"arbude",
+        "lemma":"arbuda",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"mahānāsā",
+        "lemma":"mahānāsā",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"pramuditā",
+        "lemma":"pramuditā",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"godāvaryām",
+        "lemma":"godāvarī",
+        "type":"PLACE",
+        "words":[
+          18,
+          19
+        ]
       }
     ]
   },
@@ -5941,6 +7416,107 @@
         "lemma":"kaliṅga",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kāmarūpe",
+        "lemma":"kāmarūpa",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"airāvatī",
+        "lemma":"airāvatī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"oḍre",
+        "lemma":"oḍra",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mahābhairavā",
+        "lemma":"mahābhairavā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"prabhākarī",
+        "lemma":"prabhākarī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"triśakunau",
+        "lemma":"triśakuni",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"vāyuvegā",
+        "lemma":"vāyuvegā",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"kośale",
+        "lemma":"kośala",
+        "type":"PLACE",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"surābhakṣī",
+        "lemma":"surābhakṣī",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"arciṣmatī",
+        "lemma":"arciṣmatī",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"kaliṅge",
+        "lemma":"kaliṅga",
+        "type":"PLACE",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -5983,6 +7559,17 @@
         "unsandhied":"carī",
         "lemma":"cara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhū-carī",
+        "lemma":"bhū cara",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
       }
     ]
   },
@@ -6037,6 +7624,35 @@
         "lemma":"melāpaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"preta-puryām",
+        "lemma":"preta purī",
+        "type":"PLACE",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"cakravegā",
+        "lemma":"cakravegā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"khaṇḍarohā",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -6050,7 +7666,8 @@
         "lemma":"p",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:121",
@@ -6158,6 +7775,89 @@
         "lemma":"śmaśāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"saurāṣṭre",
+        "lemma":"saurāṣṭra",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śauṇḍinī",
+        "lemma":"śauṇḍinī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"suvarṇadvīpe",
+        "lemma":"suvarṇadvīpa",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"cakravarmiṇī",
+        "lemma":"cakravarmiṇī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"acalā",
+        "lemma":"acala",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"nagare",
+        "lemma":"nagara",
+        "type":"PLACE",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"suvīrā",
+        "lemma":"suvīrā",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"sindhau",
+        "lemma":"sindhu",
+        "type":"PLACE",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"mahābalā",
+        "lemma":"mahābalā",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -6201,7 +7901,8 @@
         "lemma":"svabhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:123",
@@ -6244,7 +7945,8 @@
         "lemma":"kṣaṇa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:124",
@@ -6292,7 +7994,8 @@
         "lemma":"vat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:125",
@@ -6330,7 +8033,8 @@
         "lemma":"uccar",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:126",
@@ -6443,7 +8147,8 @@
         "lemma":"ham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:127",
@@ -6481,7 +8186,8 @@
         "lemma":"vibhāvay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:128",
@@ -6514,7 +8220,8 @@
         "lemma":"yogin",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:129",
@@ -6662,7 +8369,8 @@
         "lemma":"astra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:130",
@@ -6699,6 +8407,26 @@
         "unsandhied":"sthitaḥ",
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sattvena",
+        "lemma":"vajra sattva",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"vairocana",
+        "lemma":"vairocana",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6742,6 +8470,26 @@
         "unsandhied":"cyate",
         "lemma":"cyu",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"padmanarta-īśvaraḥ",
+        "lemma":"padmanarta īśvara",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"śrīherukaḥ",
+        "lemma":"śrīheruka",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -6800,6 +8548,26 @@
         "unsandhied":"rakṣitam",
         "lemma":"rakṣ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sūrya",
+        "lemma":"vajra sūrya",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"parama-aśvaḥ",
+        "lemma":"parama aśva",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
       }
     ]
   },
@@ -6914,6 +8682,62 @@
         "lemma":"astra",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravārāhī",
+        "lemma":"vajravārāhī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"yāminī",
+        "lemma":"yāminī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"mohanī",
+        "lemma":"mohanī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"saṃcālinī",
+        "lemma":"saṃcālinī",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"saṃtrāsanī",
+        "lemma":"saṃtrāsanī",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"caṇḍikā",
+        "lemma":"caṇḍikā",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -6967,7 +8791,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:135",
@@ -7010,7 +8835,8 @@
         "lemma":"sūci",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:136",
@@ -7038,7 +8864,8 @@
         "lemma":"saṃprapīḍay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:137",
@@ -7091,7 +8918,8 @@
         "lemma":"bhrāmay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:138",
@@ -7139,7 +8967,8 @@
         "lemma":"nāda",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:139",
@@ -7152,7 +8981,8 @@
         "lemma":"p",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:140",
@@ -7190,7 +9020,8 @@
         "lemma":"ākarṣay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:141",
@@ -7238,7 +9069,8 @@
         "lemma":"ham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:142",
@@ -7306,7 +9138,8 @@
         "lemma":"sukha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:143",
@@ -7389,7 +9222,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:144",
@@ -7432,7 +9266,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:145",
@@ -7495,6 +9330,26 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sarva-buddha-ḍākinīye",
+        "lemma":"sarva buddha ḍākinīya",
+        "type":"DEITY",
+        "words":[
+          1,
+          4
+        ]
+      },
+      {
+        "text":"vajra-varṇanīye",
+        "lemma":"vajra varṇanīya",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -7537,6 +9392,17 @@
         "unsandhied":"mantraḥ",
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajravairocanīye",
+        "lemma":"vajravairocanīya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -7720,6 +9586,35 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pracaṇḍe",
+        "lemma":"pracaṇḍā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"caṇḍākṣīye",
+        "lemma":"caṇḍākṣīyā",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"prabhāvatīye",
+        "lemma":"prabhāvatīyā",
+        "type":"DEITY",
+        "words":[
+          26,
+          27
+        ]
       }
     ]
   },
@@ -7909,6 +9804,35 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"laṅkeśvarīye",
+        "lemma":"laṅkeśvarīya",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"drumacchāye",
+        "lemma":"drumacchāyā",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"airāvatīye",
+        "lemma":"airāvatīya",
+        "type":"DEITY",
+        "words":[
+          26,
+          27
+        ]
+      }
     ]
   },
   {
@@ -8076,6 +10000,53 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"surābhakṣīye",
+        "lemma":"surābhakṣīyā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sapta-pātāla",
+        "lemma":"saptan pātāla",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      },
+      {
+        "text":"śyāmadevīye",
+        "lemma":"śyāmadevīyā",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"ākaṭṭha",
+        "lemma":"ākaṭṭh",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      },
+      {
+        "text":"subhadre",
+        "lemma":"subhadrā",
+        "type":"DEITY",
+        "words":[
+          28,
+          29
+        ]
       }
     ]
   },
@@ -8245,6 +10216,44 @@
         "lemma":"hūm",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍarohe",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"śauṇḍinīye",
+        "lemma":"śauṇḍinīyā",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"suvīre",
+        "lemma":"suvīrā",
+        "type":"DEITY",
+        "words":[
+          24,
+          25
+        ]
+      },
+      {
+        "text":"sili",
+        "lemma":"sili",
+        "type":"DEITY",
+        "words":[
+          29,
+          30
+        ]
+      }
     ]
   },
   {
@@ -8408,6 +10417,62 @@
         "lemma":"yamadāḍhīya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahāvīrye",
+        "lemma":"mahāvīrya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"kāka-āsye",
+        "lemma":"kāka āsya",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
+      },
+      {
+        "text":"ulūka-āsye",
+        "lemma":"ulūka āsya",
+        "type":"DEITY",
+        "words":[
+          12,
+          14
+        ]
+      },
+      {
+        "text":"śvāna-āsye",
+        "lemma":"śvāna āsya",
+        "type":"DEITY",
+        "words":[
+          18,
+          20
+        ]
+      },
+      {
+        "text":"sūkara-āsye",
+        "lemma":"sūkara āsya",
+        "type":"DEITY",
+        "words":[
+          24,
+          26
+        ]
+      },
+      {
+        "text":"yamadāḍhīye",
+        "lemma":"yamadāḍhīya",
+        "type":"DEITY",
+        "words":[
+          30,
+          31
+        ]
+      }
     ]
   },
   {
@@ -8421,7 +10486,8 @@
         "lemma":"p",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:153",
@@ -8589,6 +10655,62 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yamadūtīye",
+        "lemma":"yamadūtīyā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"yamadaṃṣṭriṇīye",
+        "lemma":"yamadaṃṣṭriṇīyā",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"yamamathanīye",
+        "lemma":"yamamathanīyā",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"ḍākinīye",
+        "lemma":"ḍākinīyā",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
+      },
+      {
+        "text":"lāme",
+        "lemma":"lāmā",
+        "type":"DEITY",
+        "words":[
+          24,
+          25
+        ]
+      },
+      {
+        "text":"khaṇḍarohe",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          28,
+          29
+        ]
+      }
     ]
   },
   {
@@ -8752,6 +10874,17 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vīreśāya",
+        "lemma":"vīreśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -8770,7 +10903,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:156",
@@ -8813,7 +10947,8 @@
         "lemma":"tathāgata",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:157",
@@ -8851,7 +10986,8 @@
         "lemma":"vāri",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:158",
@@ -8904,7 +11040,8 @@
         "lemma":"mantra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:159",
@@ -8972,6 +11109,17 @@
         "lemma":"hoḥ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-ḍākinyaḥ",
+        "lemma":"vajra ḍākinī",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
+      }
     ]
   },
   {
@@ -8990,7 +11138,8 @@
         "lemma":"dā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:161",
@@ -9143,7 +11292,8 @@
         "lemma":"iṣ",
         "tag":"SAP"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:162",
@@ -9256,6 +11406,80 @@
         "lemma":"vajradeha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍakapālinaḥ",
+        "lemma":"khaṇḍakapālin",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mahākaṅkālaḥ",
+        "lemma":"mahākaṅkāla",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kaṅkālaḥ",
+        "lemma":"kaṅkāla",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vikaṭa-daṃṣṭriṇaḥ",
+        "lemma":"vikaṭa daṃṣṭrin",
+        "type":"DEITY",
+        "words":[
+          10,
+          12
+        ]
+      },
+      {
+        "text":"surā-vairiṇaḥ",
+        "lemma":"surā vairin",
+        "type":"DEITY",
+        "words":[
+          13,
+          15
+        ]
+      },
+      {
+        "text":"amitābhaḥ",
+        "lemma":"amitābha",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"vajraprabhaḥ",
+        "lemma":"vajraprabha",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"vajradehaḥ",
+        "lemma":"vajradeha",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -9359,6 +11583,89 @@
         "lemma":"siṃhāṇa",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhairavaḥ",
+        "lemma":"mahābhairava",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"virūpākṣaḥ",
+        "lemma":"virūpākṣa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mahābalaḥ",
+        "lemma":"mahābala",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"ratnavajraḥ",
+        "lemma":"ratnavajra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"hayagrīvaḥ",
+        "lemma":"hayagrīva",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"ākāśagarbhaḥ",
+        "lemma":"ākāśagarbha",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"śrīherukaḥ",
+        "lemma":"śrīheruka",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"padmanarteśvaraḥ",
+        "lemma":"padmanarteśvara",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"vairocanaḥ",
+        "lemma":"vairocana",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -9402,7 +11709,8 @@
         "lemma":"kalpay",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:165",
@@ -9440,7 +11748,8 @@
         "lemma":"kalpay",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:166",
@@ -9483,7 +11792,8 @@
         "lemma":"śobhā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:167",
@@ -9496,14 +11806,16 @@
         "lemma":"p",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:168",
     "original":"vajravārāhyā yan mantraṃ kaṇṭhe kaṇṭhikamaṇḍanam || 29 ||",
     "analyzed":"            ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:169",
@@ -9541,7 +11853,8 @@
         "lemma":"bhūṣay",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:170",
@@ -9579,7 +11892,8 @@
         "lemma":"śobhana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:171",
@@ -9622,7 +11936,8 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:172",
@@ -9660,7 +11975,8 @@
         "lemma":"bhūṣana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:173",
@@ -9698,7 +12014,8 @@
         "lemma":"karoṭaka",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:174",
@@ -9740,6 +12057,17 @@
         "unsandhied":"śekharam",
         "lemma":"śekhara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vairocanī",
+        "lemma":"vairocanī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -9784,7 +12112,8 @@
         "lemma":"rakṣ",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:176",
@@ -9827,7 +12156,8 @@
         "lemma":"arcay",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:177",
@@ -9870,7 +12200,8 @@
         "lemma":"varjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:178",
@@ -9913,7 +12244,8 @@
         "lemma":"saṃvara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:179",
@@ -9956,7 +12288,8 @@
         "lemma":"kalpay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:180",
@@ -9989,7 +12322,8 @@
         "lemma":"kāmapañcaka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:181",
@@ -10032,7 +12366,8 @@
         "lemma":"vivarjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:182",
@@ -10069,6 +12404,17 @@
         "unsandhied":"viśramet",
         "lemma":"viśram",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ālikāli",
+        "lemma":"ālikālin",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -10108,7 +12454,8 @@
         "lemma":"candramaṇdala",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:184",
@@ -10151,7 +12498,8 @@
         "lemma":"pada",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:185",
@@ -10194,7 +12542,8 @@
         "lemma":"vajrin",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:186",
@@ -10242,7 +12591,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:187",
@@ -10285,7 +12635,8 @@
         "lemma":"lakṣay",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:188",
@@ -10338,14 +12689,16 @@
         "lemma":"dhāraṇī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:189",
     "original":"[19] khaṭvāṅgadevatāmūrtiḥ prajñāḍamarukadhvaniḥ |",
     "analyzed":"         ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:190",
@@ -10388,7 +12741,8 @@
         "lemma":"vac",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:191",
@@ -10426,7 +12780,8 @@
         "lemma":"nirmā",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:192",
@@ -10463,6 +12818,17 @@
         "unsandhied":"darśitam",
         "lemma":"darśay",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vārāhī",
+        "lemma":"vārāhī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -10512,7 +12878,8 @@
         "lemma":"śūnyatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:194",
@@ -10560,7 +12927,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:195",
@@ -10603,7 +12971,8 @@
         "lemma":"darśay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:196",
@@ -10616,7 +12985,8 @@
         "lemma":"p",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:197",
@@ -10669,6 +13039,17 @@
         "lemma":"yoginī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"heruka",
+        "lemma":"heruka",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -10712,7 +13093,8 @@
         "lemma":"patākin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:199",
@@ -10750,7 +13132,8 @@
         "lemma":"upahāra",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:200",
@@ -10793,7 +13176,8 @@
         "lemma":"pada",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:201",
@@ -10836,7 +13220,8 @@
         "lemma":"dvaya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:202",
@@ -10884,7 +13269,8 @@
         "lemma":"nveṣin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Lūyīpāda_Cakrasaṃvarābhisamaya_Sakurai:203",
@@ -10932,6 +13318,17 @@
         "lemma":"antara",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"lūyībhiḥ",
+        "lemma":"lūyī",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -10974,6 +13371,17 @@
         "unsandhied":"samuddeśitaḥ",
         "lemma":"samuddeśay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"raudra-āḍambara-saṃvara-abhisamayaḥ",
+        "lemma":"raudra āḍambara saṃvara abhisamaya",
+        "type":"TEXT",
+        "words":[
+          0,
+          4
+        ]
       }
     ]
   },
@@ -11027,6 +13435,26 @@
         "unsandhied":"samāptaḥ",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"lūyī",
+        "lemma":"lūyī",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śrī-cakra-saṃvara-abhisamayaḥ",
+        "lemma":"śrī cakra saṃvara abhisamaya",
+        "type":"TEXT",
+        "words":[
+          4,
+          8
+        ]
       }
     ]
   }

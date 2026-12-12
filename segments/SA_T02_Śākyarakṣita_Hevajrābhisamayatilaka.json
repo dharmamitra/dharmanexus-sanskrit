@@ -4,7 +4,8 @@
     "original":"HSS 8 from NSUG Xc 14\/39",
     "analyzed":"ro-0 fl-1 fl-2 ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:1",
@@ -72,7 +73,8 @@
         "lemma":"po",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:2",
@@ -99,6 +101,17 @@
         "unsandhied":"hevajrāya",
         "lemma":"hevajra",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hevajrāya",
+        "lemma":"hevajra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -153,7 +166,8 @@
         "lemma":"madhya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:4",
@@ -211,7 +225,8 @@
         "lemma":"kara",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:5",
@@ -243,6 +258,17 @@
         "unsandhied":"piṅgakeśaḥ",
         "lemma":"piṅgakeśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"piṅgakeśaḥ",
+        "lemma":"piṅgakeśa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -301,6 +327,17 @@
         "unsandhied":"mauliḥ",
         "lemma":"mauli",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-aṅka-mauliḥ",
+        "lemma":"vajra aṅka mauli",
+        "type":"DEITY",
+        "words":[
+          7,
+          10
+        ]
       }
     ]
   },
@@ -385,7 +422,8 @@
         "lemma":"mukha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:8",
@@ -453,7 +491,8 @@
         "lemma":"yogin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:9",
@@ -516,7 +555,8 @@
         "lemma":"kṛ",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:10",
@@ -574,7 +614,8 @@
         "lemma":"avalokay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:11",
@@ -702,6 +743,17 @@
         "lemma":"vand",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"trailokya-ākṣepa-vīram",
+        "lemma":"trailokya ākṣepa vīra",
+        "type":"DEITY",
+        "words":[
+          10,
+          13
+        ]
+      }
     ]
   },
   {
@@ -765,7 +817,8 @@
         "lemma":"pūjā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:13",
@@ -832,6 +885,17 @@
         "unsandhied":"pūjā",
         "lemma":"pūjā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaurī",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -965,6 +1029,44 @@
         "unsandhied":"bhaiṣajya-",
         "lemma":"bhaiṣajya",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaurī",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"caurī",
+        "lemma":"caurī",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vetālī",
+        "lemma":"vetālī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"ghasmaryaḥ",
+        "lemma":"ghasmarī",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -1124,6 +1226,44 @@
         "lemma":"vyākhyā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pukkasī-īśa-varyaḥ",
+        "lemma":"pukkasī īśa varī",
+        "type":"DEITY",
+        "words":[
+          3,
+          6
+        ]
+      },
+      {
+        "text":"bala-rasa",
+        "lemma":"bala rasa",
+        "type":"DEITY",
+        "words":[
+          12,
+          14
+        ]
+      },
+      {
+        "text":"pukkasī",
+        "lemma":"pukkasī",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      },
+      {
+        "text":"hastā",
+        "lemma":"hasta",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -1162,6 +1302,17 @@
         "lemma":"vāday",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍālī",
+        "lemma":"caṇḍālī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1194,6 +1345,17 @@
         "unsandhied":"pūjā",
         "lemma":"pūjā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaurī",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -1232,6 +1394,17 @@
         "unsandhied":"vyākhyātam",
         "lemma":"vyākhyā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍālyā",
+        "lemma":"caṇḍālī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1376,6 +1549,17 @@
         "lemma":"ntarbhū",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nairātmayā",
+        "lemma":"nairātmā",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -1463,6 +1647,17 @@
         "unsandhied":"dṛśyate",
         "lemma":"dṛś",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nairātmya",
+        "lemma":"nairātmya",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1607,6 +1802,17 @@
         "lemma":"anurāga",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nairātmyayā",
+        "lemma":"nairātmya",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -1750,7 +1956,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:23",
@@ -1898,6 +2105,17 @@
         "lemma":"gam",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"heruka-vajram",
+        "lemma":"heruka vajra",
+        "type":"DEITY",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1991,7 +2209,8 @@
         "lemma":"utpāday",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:25",
@@ -2034,7 +2253,8 @@
         "lemma":"vajrayāna",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:26",
@@ -2081,6 +2301,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hevajra",
+        "lemma":"hevajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -2230,7 +2461,8 @@
         "lemma":"uddharaṇa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:28",
@@ -2358,7 +2590,8 @@
         "lemma":"dvaya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:29",
@@ -2426,7 +2659,8 @@
         "lemma":"adhimuc",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:30",
@@ -2559,7 +2793,8 @@
         "lemma":"nāda",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:31",
@@ -2602,7 +2837,8 @@
         "lemma":"prajñāpāramitā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:32",
@@ -2675,7 +2911,8 @@
         "lemma":"utthā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:33",
@@ -2813,7 +3050,8 @@
         "lemma":"sphṛ",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:34",
@@ -2886,7 +3124,8 @@
         "lemma":"vid",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:35",
@@ -3034,6 +3273,17 @@
         "lemma":"yoni",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajradhara",
+        "lemma":"vajradhara",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -3167,7 +3417,8 @@
         "lemma":"upari",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:37",
@@ -3320,7 +3571,8 @@
         "lemma":"dvaya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:38",
@@ -3418,7 +3670,8 @@
         "lemma":"vicintay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:39",
@@ -3556,7 +3809,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:40",
@@ -3579,14 +3833,16 @@
         "lemma":"krudh",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:41",
     "original":"advayajñānaviśuddhyā ekavaktraṃ |",
     "analyzed":"         ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:42",
@@ -3614,7 +3870,8 @@
         "lemma":"ānana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:43",
@@ -3652,7 +3909,8 @@
         "lemma":"bhīṣaṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:44",
@@ -3690,7 +3948,8 @@
         "lemma":"aṭṭahāsa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:45",
@@ -3773,7 +4032,8 @@
         "lemma":"raktanetra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:46",
@@ -3851,7 +4111,8 @@
         "lemma":"kaścit",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:47",
@@ -3914,7 +4175,8 @@
         "lemma":"kaścana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:48",
@@ -3962,7 +4224,8 @@
         "lemma":"taṭa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:49",
@@ -3995,7 +4258,8 @@
         "lemma":"bhuja",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:50",
@@ -4038,14 +4302,16 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:51",
     "original":"pañcajñānasamarasībhāvaviśuddhyā nīlapañcaśūkavajradharaṃ",
     "analyzed":"             ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:52",
@@ -4153,7 +4419,8 @@
         "lemma":"dhara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:53",
@@ -4186,14 +4453,16 @@
         "lemma":"caraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:54",
     "original":"viśvasarojasuptaśavahṛtsūrye traidhātukanirālambasūcanaśuddhyā",
     "analyzed":"                 ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:55",
@@ -4291,7 +4560,8 @@
         "lemma":"stha",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:56",
@@ -4339,7 +4609,8 @@
         "lemma":"śuddhi",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:57",
@@ -4387,7 +4658,8 @@
         "lemma":"bhaṅga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:58",
@@ -4465,7 +4737,8 @@
         "lemma":"śarīra",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:59",
@@ -4572,6 +4845,53 @@
         "unsandhied":"dharam",
         "lemma":"dhara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"akṣobhya",
+        "lemma":"akṣobhya",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"amita-ābha",
+        "lemma":"amita ābha",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"ratna-saṃbhava",
+        "lemma":"ratna sambhava",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
+      },
+      {
+        "text":"vairocana",
+        "lemma":"vairocana",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"amogha-siddhi",
+        "lemma":"amogha siddhi",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
       }
     ]
   },
@@ -4686,7 +5006,8 @@
         "lemma":"anya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:61",
@@ -4729,7 +5050,8 @@
         "lemma":"upavītin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:62",
@@ -4772,7 +5094,8 @@
         "lemma":"paridhāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:63",
@@ -4790,7 +5113,8 @@
         "lemma":"below",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:64",
@@ -4883,7 +5207,8 @@
         "lemma":"bhṛ",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:65",
@@ -4961,7 +5286,8 @@
         "lemma":"mālin",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:66",
@@ -5093,6 +5419,17 @@
         "unsandhied":"yogena",
         "lemma":"yoga",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nairātmyayā",
+        "lemma":"nairātmya",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
       }
     ]
   },
@@ -5227,7 +5564,8 @@
         "lemma":"bībhatsa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:68",
@@ -5360,7 +5698,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:69",
@@ -5472,6 +5811,35 @@
         "unsandhied":"catuṣṭayam",
         "lemma":"catuṣṭaya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pukkasī",
+        "lemma":"pukkasī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śabarī",
+        "lemma":"śabarī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"caṇḍālī",
+        "lemma":"caṇḍālī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -5626,7 +5994,8 @@
         "lemma":"karttikā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:71",
@@ -5719,7 +6088,8 @@
         "lemma":"saṃtoṣay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:72",
@@ -5807,7 +6177,8 @@
         "lemma":"anunāthay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:73",
@@ -5849,6 +6220,17 @@
         "unsandhied":"mahaḥ",
         "lemma":"maha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bodhi-vajreṇa",
+        "lemma":"bodhi vajra",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -5903,7 +6285,8 @@
         "lemma":"mad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:75",
@@ -5941,7 +6324,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:76",
@@ -5973,6 +6357,17 @@
         "unsandhied":"ākāraiḥ",
         "lemma":"ākāra",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"heruka",
+        "lemma":"heruka",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -6007,7 +6402,8 @@
         "lemma":"namaskṛ",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:78",
@@ -6050,7 +6446,8 @@
         "lemma":"sambhava",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:79",
@@ -6093,7 +6490,8 @@
         "lemma":"hūm",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:80",
@@ -6191,7 +6589,8 @@
         "lemma":"abhiṣic",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:81",
@@ -6324,6 +6723,17 @@
         "lemma":"samādhi",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rūpa-vajra",
+        "lemma":"rūpa vajra",
+        "type":"DEITY",
+        "words":[
+          10,
+          12
+        ]
+      }
     ]
   },
   {
@@ -6422,7 +6832,8 @@
         "lemma":"abhiṣṭhā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:83",
@@ -6680,7 +7091,8 @@
         "lemma":"ser",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:84",
@@ -6893,6 +7305,17 @@
         "lemma":"moo",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rdo",
+        "lemma":"rdo",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -7081,7 +7504,8 @@
         "lemma":"yang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:86",
@@ -7334,7 +7758,8 @@
         "lemma":"pas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:87",
@@ -7502,7 +7927,8 @@
         "lemma":"so",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:88",
@@ -7760,7 +8186,8 @@
         "lemma":"sngo",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:89",
@@ -7938,7 +8365,8 @@
         "lemma":"han",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:90",
@@ -8051,7 +8479,8 @@
         "lemma":"pai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:91",
@@ -8304,7 +8733,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:92",
@@ -8552,7 +8982,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:93",
@@ -8730,7 +9161,8 @@
         "lemma":"to",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:94",
@@ -8968,7 +9400,8 @@
         "lemma":"gos",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:95",
@@ -9201,7 +9634,8 @@
         "lemma":"brnyes",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:96",
@@ -9449,6 +9883,17 @@
         "lemma":"bha",
         "tag":"C"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mi",
+        "lemma":"mi",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -9587,7 +10032,8 @@
         "lemma":"dmar",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:98",
@@ -9840,7 +10286,8 @@
         "lemma":"su",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:99",
@@ -10038,7 +10485,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:100",
@@ -10291,7 +10739,8 @@
         "lemma":"cad",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:101",
@@ -10554,7 +11003,8 @@
         "lemma":"ha",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:102",
@@ -10767,7 +11217,8 @@
         "lemma":"ste",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:103",
@@ -11010,7 +11461,8 @@
         "lemma":"nas",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:104",
@@ -11058,7 +11510,8 @@
         "lemma":"byao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:105",
@@ -11266,7 +11719,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:106",
@@ -11349,7 +11803,8 @@
         "lemma":"su",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:107",
@@ -11542,7 +11997,8 @@
         "lemma":"mthar",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:108",
@@ -11620,7 +12076,8 @@
         "lemma":"na",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:109",
@@ -11898,7 +12355,8 @@
         "lemma":"yig",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:110",
@@ -12145,6 +12603,17 @@
         "unsandhied":"par",
         "lemma":"par",
         "tag":"_"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"snang",
+        "lemma":"snang",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
       }
     ]
   },
@@ -12414,6 +12883,17 @@
         "lemma":"od",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rdo rje",
+        "lemma":"rdo rje",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -12667,7 +13147,8 @@
         "lemma":"bzhin",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:113",
@@ -12940,7 +13421,8 @@
         "lemma":"ni",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:114",
@@ -13193,7 +13675,8 @@
         "lemma":"lor",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:115",
@@ -13441,7 +13924,8 @@
         "lemma":"mad",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:116",
@@ -13684,7 +14168,8 @@
         "lemma":"bcom",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:117",
@@ -13932,7 +14417,8 @@
         "lemma":"bar",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:118",
@@ -14115,7 +14601,8 @@
         "lemma":"te",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:119",
@@ -14358,7 +14845,8 @@
         "lemma":"thams",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:120",
@@ -14636,7 +15124,8 @@
         "lemma":"te",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:121",
@@ -14724,7 +15213,8 @@
         "lemma":"byao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:122",
@@ -14972,7 +15462,8 @@
         "lemma":"yad",
         "tag":"P"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:123",
@@ -15215,6 +15706,17 @@
         "lemma":"rjei",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gnas rje",
+        "lemma":"rdo rje",
+        "type":"DEITY",
+        "words":[
+          9,
+          11
+        ]
+      }
     ]
   },
   {
@@ -15368,7 +15870,8 @@
         "lemma":"sprul",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:125",
@@ -15501,7 +16004,8 @@
         "lemma":"byed",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:126",
@@ -15744,7 +16248,8 @@
         "lemma":"byor",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:127",
@@ -15877,7 +16382,8 @@
         "lemma":"byao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:128",
@@ -16115,7 +16621,8 @@
         "lemma":"nyin",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:129",
@@ -16413,7 +16920,8 @@
         "lemma":"su",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:130",
@@ -16656,7 +17164,8 @@
         "lemma":"sangs",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:131",
@@ -16909,7 +17418,8 @@
         "lemma":"can",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:132",
@@ -17177,6 +17687,17 @@
         "lemma":"lhan",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rab",
+        "lemma":"rab",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -17425,7 +17946,8 @@
         "lemma":"so",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:134",
@@ -17683,7 +18205,8 @@
         "lemma":"dkyil",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:135",
@@ -17856,7 +18379,8 @@
         "lemma":"na",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:136",
@@ -18099,7 +18623,8 @@
         "lemma":"bas",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:137",
@@ -18222,7 +18747,8 @@
         "lemma":"bar",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:138",
@@ -18345,7 +18871,8 @@
         "lemma":"du",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:139",
@@ -18423,7 +18950,8 @@
         "lemma":"",
         "tag":"l"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:140",
@@ -18656,7 +19184,8 @@
         "lemma":"yig",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:141",
@@ -18914,7 +19443,8 @@
         "lemma":"bcom",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:142",
@@ -19142,7 +19672,8 @@
         "lemma":"bsgom",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:143",
@@ -19385,7 +19916,8 @@
         "lemma":"rnams",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:144",
@@ -19433,7 +19965,8 @@
         "lemma":"",
         "tag":"ba"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:145",
@@ -19651,7 +20184,8 @@
         "lemma":"ma",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:146",
@@ -19879,7 +20413,8 @@
         "lemma":"dang",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:147",
@@ -20097,7 +20632,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:148",
@@ -20325,7 +20861,8 @@
         "lemma":"nas",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:149",
@@ -20503,7 +21040,8 @@
         "lemma":"te",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:150",
@@ -20751,7 +21289,8 @@
         "lemma":"spangs",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:151",
@@ -20819,7 +21358,8 @@
         "lemma":"das",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:152",
@@ -21036,6 +21576,17 @@
         "unsandhied":"byao",
         "lemma":"byao",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sems dpa",
+        "lemma":"sems dpa",
+        "type":"DEITY",
+        "words":[
+          35,
+          37
+        ]
       }
     ]
   },
@@ -21270,6 +21821,17 @@
         "lemma":"bya",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sad de bzhengs",
+        "lemma":"sad de bzhengs",
+        "type":"DEITY",
+        "words":[
+          37,
+          40
+        ]
+      }
     ]
   },
   {
@@ -21348,7 +21910,8 @@
         "lemma":"",
         "tag":"d"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:155",
@@ -21591,7 +22154,8 @@
         "lemma":"te",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:156",
@@ -21824,7 +22388,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:157",
@@ -21967,7 +22532,8 @@
         "lemma":"nas",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:158",
@@ -22170,7 +22736,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:159",
@@ -22463,7 +23030,8 @@
         "lemma":"ai",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:160",
@@ -22591,7 +23159,8 @@
         "lemma":"so",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:161",
@@ -22849,7 +23418,8 @@
         "lemma":"nypa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:162",
@@ -22922,7 +23492,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:163",
@@ -23100,7 +23671,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:164",
@@ -23228,7 +23800,8 @@
         "lemma":"te",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:165",
@@ -23436,7 +24009,8 @@
         "lemma":"myos",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:166",
@@ -23689,7 +24263,8 @@
         "lemma":"dang",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:167",
@@ -23937,7 +24512,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:168",
@@ -24150,7 +24726,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:169",
@@ -24388,7 +24965,8 @@
         "lemma":"byas",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:170",
@@ -24636,7 +25214,8 @@
         "lemma":"gang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:171",
@@ -24874,7 +25453,8 @@
         "lemma":"cha",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:172",
@@ -24962,7 +25542,8 @@
         "lemma":"pa",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:173",
@@ -25190,7 +25771,8 @@
         "lemma":"gnyis",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:174",
@@ -25443,7 +26025,8 @@
         "lemma":"das",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:175",
@@ -25601,7 +26184,8 @@
         "lemma":"so",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:176",
@@ -25839,7 +26423,8 @@
         "lemma":"ba",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:177",
@@ -26072,7 +26657,8 @@
         "lemma":"hri",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:178",
@@ -26300,7 +26886,8 @@
         "lemma":"mdog",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:179",
@@ -26368,7 +26955,8 @@
         "lemma":"bzhi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:180",
@@ -26586,7 +27174,8 @@
         "lemma":"rang",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:181",
@@ -26834,7 +27423,8 @@
         "lemma":"kyi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:182",
@@ -26997,7 +27587,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:183",
@@ -27175,7 +27766,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:184",
@@ -27418,7 +28010,8 @@
         "lemma":"ma",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:185",
@@ -27656,7 +28249,8 @@
         "lemma":"dang",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:186",
@@ -27844,7 +28438,8 @@
         "lemma":"las",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:187",
@@ -28072,7 +28667,8 @@
         "lemma":"brjod",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:188",
@@ -28150,7 +28746,8 @@
         "lemma":"pai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:189",
@@ -28378,7 +28975,8 @@
         "lemma":"pa",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:190",
@@ -28626,7 +29224,8 @@
         "lemma":"pas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:191",
@@ -28874,7 +29473,8 @@
         "lemma":"thams",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:192",
@@ -28942,7 +29542,8 @@
         "lemma":"joms",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:193",
@@ -29000,7 +29601,8 @@
         "lemma":"od",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:194",
@@ -29238,7 +29840,8 @@
         "lemma":"chub",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:195",
@@ -29361,7 +29964,8 @@
         "lemma":"",
         "tag":"bai"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:196",
@@ -29614,7 +30218,8 @@
         "lemma":"du",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:197",
@@ -29862,7 +30467,8 @@
         "lemma":"do",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:198",
@@ -29990,7 +30596,8 @@
         "lemma":"pai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:199",
@@ -30258,7 +30865,8 @@
         "lemma":"sogs",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:200",
@@ -30501,7 +31109,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:201",
@@ -30674,7 +31283,8 @@
         "lemma":"gyi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:202",
@@ -30862,7 +31472,8 @@
         "lemma":"te",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:203",
@@ -31105,7 +31716,8 @@
         "lemma":"gcags",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:204",
@@ -31343,7 +31955,8 @@
         "lemma":"ci",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:205",
@@ -31386,7 +31999,8 @@
         "lemma":"pa",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:206",
@@ -31619,7 +32233,8 @@
         "lemma":"rjei",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:207",
@@ -31867,7 +32482,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:208",
@@ -32095,7 +32711,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:209",
@@ -32333,7 +32950,8 @@
         "lemma":"gsungs",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:210",
@@ -32566,7 +33184,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:211",
@@ -32619,7 +33238,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:212",
@@ -32842,7 +33462,8 @@
         "lemma":"byin",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:213",
@@ -33080,7 +33701,8 @@
         "lemma":"par",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:214",
@@ -33318,7 +33940,8 @@
         "lemma":"kyis",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:215",
@@ -33481,7 +34104,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:216",
@@ -33729,6 +34353,17 @@
         "lemma":"no",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mi bskyod",
+        "lemma":"mi bskyod",
+        "type":"DEITY",
+        "words":[
+          33,
+          35
+        ]
+      }
     ]
   },
   {
@@ -33972,6 +34607,17 @@
         "lemma":"ba",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mi bskyod",
+        "lemma":"mi bskyod",
+        "type":"DEITY",
+        "words":[
+          41,
+          43
+        ]
+      }
     ]
   },
   {
@@ -34010,7 +34656,8 @@
         "lemma":"ldan",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:219",
@@ -34243,7 +34890,8 @@
         "lemma":"khor",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:220",
@@ -34476,7 +35124,8 @@
         "lemma":"so",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:221",
@@ -34549,7 +35198,8 @@
         "lemma":"dei",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:222",
@@ -34777,7 +35427,8 @@
         "lemma":"bya",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:223",
@@ -34970,7 +35621,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:224",
@@ -35147,6 +35799,17 @@
         "unsandhied":"ser",
         "lemma":"ser",
         "tag":"_"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rje",
+        "lemma":"rje",
+        "type":"DEITY",
+        "words":[
+          31,
+          32
+        ]
       }
     ]
   },
@@ -35401,7 +36064,8 @@
         "lemma":"dang",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:226",
@@ -35639,7 +36303,8 @@
         "lemma":"nas",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:227",
@@ -35872,7 +36537,8 @@
         "lemma":"dos",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:228",
@@ -36095,7 +36761,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:229",
@@ -36338,7 +37005,8 @@
         "lemma":"ni",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:230",
@@ -36361,7 +37029,8 @@
         "lemma":"",
         "tag":"sa"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:231",
@@ -36429,7 +37098,8 @@
         "lemma":"",
         "tag":"par"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:232",
@@ -36467,7 +37137,8 @@
         "lemma":"",
         "tag":"d"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:233",
@@ -36685,7 +37356,8 @@
         "lemma":"ha",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:234",
@@ -36913,7 +37585,8 @@
         "lemma":"te",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:235",
@@ -37096,7 +37769,8 @@
         "lemma":"sva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:236",
@@ -37269,7 +37943,8 @@
         "lemma":"te",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:237",
@@ -37397,7 +38072,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:238",
@@ -37615,7 +38291,8 @@
         "lemma":"ste",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:239",
@@ -37783,7 +38460,8 @@
         "lemma":"sreg",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:240",
@@ -38071,7 +38749,8 @@
         "lemma":"",
         "tag":"aoU"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:241",
@@ -38294,6 +38973,17 @@
         "lemma":"ha",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rdo rje",
+        "lemma":"rdo rje",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -38467,7 +39157,8 @@
         "lemma":"par",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:243",
@@ -38715,7 +39406,8 @@
         "lemma":"phyag",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:244",
@@ -38948,7 +39640,8 @@
         "lemma":"poi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:245",
@@ -39046,7 +39739,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:246",
@@ -39134,7 +39828,8 @@
         "lemma":"",
         "tag":"h"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:247",
@@ -39367,7 +40062,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:248",
@@ -39605,7 +40301,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:249",
@@ -39863,6 +40560,17 @@
         "lemma":"dag",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ra",
+        "lemma":"ra",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -39921,7 +40629,8 @@
         "lemma":"gyi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:251",
@@ -40144,7 +40853,8 @@
         "lemma":"brgya",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:252",
@@ -40197,7 +40907,8 @@
         "lemma":"ni",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:253",
@@ -40430,7 +41141,8 @@
         "lemma":"lao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:254",
@@ -40673,7 +41385,8 @@
         "lemma":"bartman",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:255",
@@ -40826,7 +41539,8 @@
         "lemma":"bandh",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:256",
@@ -41174,7 +41888,8 @@
         "lemma":"ha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:257",
@@ -41267,7 +41982,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:258",
@@ -41500,7 +42216,8 @@
         "lemma":"byung",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:259",
@@ -41748,7 +42465,8 @@
         "lemma":"can",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:260",
@@ -41996,7 +42714,8 @@
         "lemma":"padma",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:261",
@@ -42239,7 +42958,8 @@
         "lemma":"snang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:262",
@@ -42477,7 +43197,8 @@
         "lemma":"lcags",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:263",
@@ -42625,7 +43346,8 @@
         "lemma":"",
         "tag":"gshi"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:264",
@@ -42868,7 +43590,8 @@
         "lemma":"bzhi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:265",
@@ -43096,7 +43819,8 @@
         "lemma":"su",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:266",
@@ -43329,7 +44053,8 @@
         "lemma":"yang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:267",
@@ -43567,7 +44292,8 @@
         "lemma":"cing",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:268",
@@ -43625,7 +44351,8 @@
         "lemma":"de",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:269",
@@ -43868,7 +44595,8 @@
         "lemma":"par",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:270",
@@ -43946,7 +44674,8 @@
         "lemma":"pa",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:271",
@@ -44189,7 +44918,8 @@
         "lemma":"de",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:272",
@@ -44402,7 +45132,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:273",
@@ -44650,7 +45381,8 @@
         "lemma":"gis",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:274",
@@ -44958,7 +45690,8 @@
         "lemma":"ai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:275",
@@ -45191,7 +45924,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:276",
@@ -45294,7 +46028,8 @@
         "lemma":"mtha",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:277",
@@ -45552,6 +46287,17 @@
         "lemma":"tha",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bha",
+        "lemma":"bha",
+        "type":"DEITY",
+        "words":[
+          31,
+          32
+        ]
+      }
     ]
   },
   {
@@ -45800,7 +46546,8 @@
         "lemma":"rang",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:279",
@@ -46047,6 +46794,26 @@
         "unsandhied":"bar",
         "lemma":"bar",
         "tag":"_"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rdo rje",
+        "lemma":"rdu rje",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      },
+      {
+        "text":"rdo rje",
+        "lemma":"rdu rje",
+        "type":"DEITY",
+        "words":[
+          34,
+          36
+        ]
       }
     ]
   },
@@ -46316,7 +47083,8 @@
         "lemma":"ba",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:281",
@@ -46544,7 +47312,8 @@
         "lemma":"mthun",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:282",
@@ -46777,7 +47546,8 @@
         "lemma":"rdo",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:283",
@@ -46855,7 +47625,8 @@
         "lemma":"bya",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:284",
@@ -47088,7 +47859,8 @@
         "lemma":"ha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:285",
@@ -47321,7 +48093,8 @@
         "lemma":"bar",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:286",
@@ -47569,7 +48342,8 @@
         "lemma":"spyan",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:287",
@@ -47802,7 +48576,8 @@
         "lemma":"rnam",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:288",
@@ -48060,7 +48835,8 @@
         "lemma":"sbyin",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:289",
@@ -48263,7 +49039,8 @@
         "lemma":"rnams",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:290",
@@ -48411,7 +49188,8 @@
         "lemma":"kyi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:291",
@@ -48649,7 +49427,8 @@
         "lemma":"dang",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:292",
@@ -48697,7 +49476,8 @@
         "lemma":"",
         "tag":"da"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:293",
@@ -48935,7 +49715,8 @@
         "lemma":"aindra",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:294",
@@ -49143,7 +49924,8 @@
         "lemma":"te",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:295",
@@ -49391,7 +50173,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:296",
@@ -49639,7 +50422,8 @@
         "lemma":"pa",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:297",
@@ -49717,7 +50501,8 @@
         "lemma":"dbang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:298",
@@ -49780,7 +50565,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:299",
@@ -50033,7 +50819,8 @@
         "lemma":"pa",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:300",
@@ -50176,7 +50963,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:301",
@@ -50419,7 +51207,8 @@
         "lemma":"pai",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:302",
@@ -50667,6 +51456,17 @@
         "lemma":"rnams",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ta",
+        "lemma":"ta",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -50905,6 +51705,26 @@
         "lemma":"dzin",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"phreng",
+        "lemma":"phreng",
+        "type":"DEITY",
+        "words":[
+          33,
+          34
+        ]
+      },
+      {
+        "text":"phreng",
+        "lemma":"phreng",
+        "type":"DEITY",
+        "words":[
+          44,
+          45
+        ]
+      }
     ]
   },
   {
@@ -51137,6 +51957,26 @@
         "unsandhied":"joms-",
         "lemma":"joms",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"phreng",
+        "lemma":"phreng",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"phreng",
+        "lemma":"phreng",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -51381,7 +52221,8 @@
         "lemma":"can",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:306",
@@ -51559,7 +52400,8 @@
         "lemma":"bltao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:307",
@@ -51782,7 +52624,8 @@
         "lemma":"padma",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:308",
@@ -51810,7 +52653,8 @@
         "lemma":"",
         "tag":"da"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:309",
@@ -52048,7 +52892,8 @@
         "lemma":"sku",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:310",
@@ -52101,7 +52946,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:311",
@@ -52278,6 +53124,17 @@
         "unsandhied":"par",
         "lemma":"par",
         "tag":"_"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ma",
+        "lemma":"ma",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
       }
     ]
   },
@@ -52462,7 +53319,8 @@
         "lemma":"tad",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:313",
@@ -52700,7 +53558,8 @@
         "lemma":"ba",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:314",
@@ -52968,7 +53827,8 @@
         "lemma":"lakko",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:315",
@@ -52981,7 +53841,8 @@
         "lemma":"pi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:316",
@@ -53229,7 +54090,8 @@
         "lemma":"ddha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:317",
@@ -53467,7 +54329,8 @@
         "lemma":"ma",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:318",
@@ -53684,6 +54547,26 @@
         "unsandhied":"dang",
         "lemma":"dang",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"khang",
+        "lemma":"khang",
+        "type":"DEITY",
+        "words":[
+          32,
+          33
+        ]
+      },
+      {
+        "text":"che",
+        "lemma":"che",
+        "type":"DEITY",
+        "words":[
+          34,
+          35
+        ]
       }
     ]
   },
@@ -53958,7 +54841,8 @@
         "lemma":"pa",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:320",
@@ -54121,7 +55005,8 @@
         "lemma":"bar",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:321",
@@ -54154,7 +55039,8 @@
         "lemma":"na",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:322",
@@ -54357,7 +55243,8 @@
         "lemma":"buddha",
         "tag":"Case=Dative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:323",
@@ -54485,7 +55372,8 @@
         "lemma":"bhyas",
         "tag":"Case=Ablative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:324",
@@ -54728,7 +55616,8 @@
         "lemma":"buddha",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:325",
@@ -54856,7 +55745,8 @@
         "lemma":"tstshind",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:326",
@@ -55053,6 +55943,26 @@
         "unsandhied":"hum",
         "lemma":"hum",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sumbha",
+        "lemma":"sumbha",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
+      },
+      {
+        "text":"sumbha",
+        "lemma":"sumbha",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
       }
     ]
   },
@@ -55287,7 +56197,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:328",
@@ -55475,7 +56386,8 @@
         "lemma":"pao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:329",
@@ -55653,7 +56565,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:330",
@@ -55841,7 +56754,8 @@
         "lemma":"gao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:331",
@@ -56029,7 +56943,8 @@
         "lemma":"pai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:332",
@@ -56252,7 +57167,8 @@
         "lemma":"dang",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:333",
@@ -56485,7 +57401,8 @@
         "lemma":"rnams",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:334",
@@ -56728,7 +57645,8 @@
         "lemma":"lhag",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:335",
@@ -56956,7 +57874,8 @@
         "lemma":"stong",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:336",
@@ -57149,7 +58068,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:337",
@@ -57392,6 +58312,17 @@
         "lemma":"dos",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sems",
+        "lemma":"sems",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -57455,7 +58386,8 @@
         "lemma":"bzhin",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:339",
@@ -57673,7 +58605,8 @@
         "lemma":"bsgoms",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:340",
@@ -57731,7 +58664,8 @@
         "lemma":"",
         "tag":"s"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:341",
@@ -57984,7 +58918,8 @@
         "lemma":"sva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:342",
@@ -58127,7 +59062,8 @@
         "lemma":"las",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:343",
@@ -58165,7 +59101,8 @@
         "lemma":"ba",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:344",
@@ -58398,7 +59335,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:345",
@@ -58446,7 +59384,8 @@
         "lemma":"la",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:346",
@@ -58689,7 +59628,8 @@
         "lemma":"sna",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:347",
@@ -58937,7 +59877,8 @@
         "lemma":"su",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:348",
@@ -59185,7 +60126,8 @@
         "lemma":"rnams",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:349",
@@ -59398,7 +60340,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:350",
@@ -59636,7 +60579,8 @@
         "lemma":"ba",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:351",
@@ -59879,7 +60823,8 @@
         "lemma":"to",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:352",
@@ -59942,7 +60887,8 @@
         "lemma":"yi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:353",
@@ -60185,7 +61131,8 @@
         "lemma":"yin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:354",
@@ -60413,7 +61360,8 @@
         "lemma":"gang",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:355",
@@ -60596,7 +61544,8 @@
         "lemma":"las",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:356",
@@ -60829,7 +61778,8 @@
         "lemma":"skyob",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T02_Śākyarakṣita_Hevajrābhisamayatilaka:357",
@@ -61062,6 +62012,7 @@
         "lemma":"shing",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
