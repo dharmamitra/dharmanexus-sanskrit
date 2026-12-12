@@ -15,7 +15,8 @@
         "lemma":"f12v",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:1",
@@ -33,7 +34,8 @@
         "lemma":"khecarī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:2",
@@ -76,14 +78,16 @@
         "lemma":"ga",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:3",
     "original":"suṣumnagā smṛtā mūrcchā laṃvikāvācakā smṛtāḥ",
     "analyzed":"suṣumnagā smṛtā mūrcchā laṃvikā vācakā smṛtāḥ ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:4",
@@ -141,7 +145,8 @@
         "lemma":"krama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:5",
@@ -184,7 +189,8 @@
         "lemma":"bhū",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:6",
@@ -232,7 +238,8 @@
         "lemma":"kṣama",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:7",
@@ -280,7 +287,8 @@
         "lemma":"vicakṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:8",
@@ -323,14 +331,16 @@
         "lemma":"samucchid",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:9",
     "original":"dviniṣkaniṣkaniṣkārdhaṃ pathyānāgarasaiṃdhavān   4",
     "analyzed":"          ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:10",
@@ -373,7 +383,8 @@
         "lemma":"gharṣay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:11",
@@ -401,7 +412,8 @@
         "lemma":"śakticālanī",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:12",
@@ -414,7 +426,8 @@
         "lemma":"ācar",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:13",
@@ -452,7 +465,8 @@
         "lemma":"samucchid",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:14",
@@ -505,7 +519,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:15",
@@ -538,6 +553,17 @@
         "lemma":"bhāṣana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīnivāsasya",
+        "lemma":"śrīnivāsa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -565,6 +591,17 @@
         "unsandhied":"saṃpradāyaḥ",
         "lemma":"sampradāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"haṭhayoga",
+        "lemma":"haṭhayoga",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -609,7 +646,8 @@
         "lemma":"niḥsaraṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:18",
@@ -682,7 +720,8 @@
         "lemma":"atha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:19",
@@ -740,7 +779,8 @@
         "lemma":"dṛś",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:20",
@@ -793,7 +833,8 @@
         "lemma":"pratibhā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:21",
@@ -820,6 +861,17 @@
         "unsandhied":"tu",
         "lemma":"tu",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"parameśvara",
+        "lemma":"parameśvara",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -869,7 +921,8 @@
         "lemma":"nirmala",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:23",
@@ -897,7 +950,8 @@
         "lemma":"samucchid",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:24",
@@ -930,7 +984,8 @@
         "lemma":"laṃvikā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:25",
@@ -963,7 +1018,8 @@
         "lemma":"mad",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:26",
@@ -980,6 +1036,17 @@
         "unsandhied":"tu",
         "lemma":"tu",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dattātreyaḥ",
+        "lemma":"dattātreya",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1019,7 +1086,8 @@
         "lemma":"ga",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:28",
@@ -1057,7 +1125,8 @@
         "lemma":"khecarī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:29",
@@ -1115,7 +1184,8 @@
         "lemma":"tṛṣā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:30",
@@ -1168,7 +1238,8 @@
         "lemma":"khecarī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:31",
@@ -1216,7 +1287,8 @@
         "lemma":"karman",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:32",
@@ -1264,7 +1336,8 @@
         "lemma":"mudrā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:33",
@@ -1286,6 +1359,17 @@
         "unsandhied":"tu",
         "lemma":"tu",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"haṭhapradīpikā",
+        "lemma":"haṭhapradīpikā",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1330,7 +1414,8 @@
         "lemma":"tāvat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:35",
@@ -1378,7 +1463,8 @@
         "lemma":"siddhi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:36",
@@ -1421,7 +1507,8 @@
         "lemma":"yatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:37",
@@ -1459,7 +1546,8 @@
         "lemma":"mata",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:38",
@@ -1497,7 +1585,8 @@
         "lemma":"mad",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:39",
@@ -1540,7 +1629,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:40",
@@ -1583,7 +1673,8 @@
         "lemma":"saṃmā",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:41",
@@ -1626,7 +1717,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:42",
@@ -1679,7 +1771,8 @@
         "lemma":"anvita",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:43",
@@ -1727,7 +1820,8 @@
         "lemma":"kārin",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:44",
@@ -1740,7 +1834,8 @@
         "lemma":"vid",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:45",
@@ -1783,7 +1878,8 @@
         "lemma":"praveśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:46",
@@ -1816,7 +1912,8 @@
         "lemma":"khecarī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:47",
@@ -1859,7 +1956,8 @@
         "lemma":"muc",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:48",
@@ -1912,7 +2010,8 @@
         "lemma":"adas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:49",
@@ -1955,7 +2054,8 @@
         "lemma":"ṣṭadhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:50",
@@ -2003,7 +2103,8 @@
         "lemma":"jālavat",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:51",
@@ -2041,7 +2142,8 @@
         "lemma":"upama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:52",
@@ -2089,6 +2191,26 @@
         "lemma":"punar",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kāśaki",
+        "lemma":"kāśaki",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"takṣakena",
+        "lemma":"takṣaka",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2132,7 +2254,8 @@
         "lemma":"arh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:54",
@@ -2160,7 +2283,8 @@
         "lemma":"amṛta",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:55",
@@ -2178,7 +2302,8 @@
         "lemma":"pā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:56",
@@ -2226,7 +2351,8 @@
         "lemma":"jīv",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:57",
@@ -2274,7 +2400,8 @@
         "lemma":"syandin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:58",
@@ -2332,7 +2459,8 @@
         "lemma":"tulya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:59",
@@ -2345,7 +2473,8 @@
         "lemma":"tathā",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:60",
@@ -2393,7 +2522,8 @@
         "lemma":"man",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:61",
@@ -2431,7 +2561,8 @@
         "lemma":"vraj",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:62",
@@ -2464,7 +2595,8 @@
         "lemma":"siddhi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:63",
@@ -2492,7 +2624,8 @@
         "lemma":"khecarī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:64",
@@ -2530,7 +2663,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:65",
@@ -2568,7 +2702,8 @@
         "lemma":"mukha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:66",
@@ -2606,7 +2741,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:67",
@@ -2649,7 +2785,8 @@
         "lemma":"nāmaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:68",
@@ -2692,7 +2829,8 @@
         "lemma":"vodhay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:69",
@@ -2725,7 +2863,8 @@
         "lemma":"prakīrtay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, Tense=Past, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:70",
@@ -2773,7 +2912,8 @@
         "lemma":"tālu",
         "tag":"Case=Nominative, Gender=Neuter, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:71",
@@ -2816,7 +2956,8 @@
         "lemma":"nāśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:72",
@@ -2839,7 +2980,8 @@
         "lemma":"pā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP34_Śrīnivāsa_Haṭharatnāvalī-upadesha2:73",
@@ -2866,6 +3008,17 @@
         "unsandhied":"upadeśaḥ",
         "lemma":"upadeśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"haṭharatnāvalyām",
+        "lemma":"haṭharatnāvalī",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   }
