@@ -80,7 +80,8 @@
         "lemma":"t",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_Āgama_Āryamaitreyaparipṛcchānāmamahāyānasūtra_Vinītā_2010:1",
@@ -122,6 +123,17 @@
         "unsandhied":"avocat",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ānandaḥ",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -256,6 +268,17 @@
         "lemma":"dharma",
         "tag":"C"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maitreyaḥ",
+        "lemma":"maitreya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -274,7 +297,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_Āgama_Āryamaitreyaparipṛcchānāmamahāyānasūtra_Vinītā_2010:4",
@@ -292,7 +316,8 @@
         "lemma":"skip",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Past, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_Āgama_Āryamaitreyaparipṛcchānāmamahāyānasūtra_Vinītā_2010:5",
@@ -425,6 +450,35 @@
         "lemma":"tad",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"maitreyaḥ",
+        "lemma":"maitreya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -443,7 +497,8 @@
         "lemma":"bhagavant",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_Āgama_Āryamaitreyaparipṛcchānāmamahāyānasūtra_Vinītā_2010:7",
@@ -555,6 +610,26 @@
         "unsandhied":"samanvāgataḥ",
         "lemma":"samanvāgam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bhadraśuddhaḥ",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -684,6 +759,17 @@
         "lemma":"śamatha",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jyotivikrīḍītābhijñam",
+        "lemma":"jyotivikrīḍītābhijña",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -707,7 +793,8 @@
         "lemma":"samanvāgam",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_Āgama_Āryamaitreyaparipṛcchānāmamahāyānasūtra_Vinītā_2010:10",
@@ -810,7 +897,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_Āgama_Āryamaitreyaparipṛcchānāmamahāyānasūtra_Vinītā_2010:11",
@@ -963,6 +1051,26 @@
         "lemma":"ātman",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhadraśuddhaḥ",
+        "lemma":"bhadraśuddha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bhadraśuddhasya",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -1076,6 +1184,17 @@
         "lemma":"caraṇa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jyotivikrīḍitābhijñaḥ",
+        "lemma":"jyotivikrīḍitābhijña",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -1188,6 +1307,44 @@
         "unsandhied":"upasaṃkramya",
         "lemma":"upasaṃkram",
         "tag":"VerbForm=Conv"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"jyotivikrīḍitābhijñaḥ",
+        "lemma":"jyotivikrīḍitābhijña",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhadraśuddhasya",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"bhadraśuddhaḥ",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
       }
     ]
   },
@@ -1307,6 +1464,35 @@
         "lemma":"khalu",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"jyotivikrīḍitābhijñena",
+        "lemma":"jyotivikrīḍitābhijña",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"bhadraśuddhasya",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1414,6 +1600,17 @@
         "unsandhied":"bhaviṣyati",
         "lemma":"bhū",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhadraśuddhasya",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -1568,6 +1765,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -1640,6 +1848,26 @@
         "unsandhied":"lost",
         "lemma":"los",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhadraśuddhasya",
+        "lemma":"bhadraśuddha",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   }

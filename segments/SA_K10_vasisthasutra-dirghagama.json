@@ -25,6 +25,17 @@
         "lemma":"cārikā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kosaleṣu",
+        "lemma":"kosala",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -78,6 +89,35 @@
         "lemma":"vana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"manaḥsālām",
+        "lemma":"manaḥsālā",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"manassālāyām",
+        "lemma":"manaḥsālā",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śiṃśapā-vane",
+        "lemma":"śiṃśapā vana",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -125,6 +165,35 @@
         "unsandhied":"prativasataḥ",
         "lemma":"prativas",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Dual"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"manaḥsālāyām",
+        "lemma":"manaḥsālā",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vāsiṣṭha",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"bharadvājau",
+        "lemma":"bharadvāja",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -254,6 +323,17 @@
         "lemma":"sa",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vedānām",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -302,7 +382,8 @@
         "lemma":"vipratyanīkāvāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:5",
@@ -329,6 +410,17 @@
         "unsandhied":"āha",
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsiṣṭhaḥ",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -393,6 +485,17 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -426,6 +529,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pauṣkarasādinā",
+        "lemma":"pauṣkarasādin",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -458,6 +572,17 @@
         "unsandhied":"āha",
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bharadvājaḥ",
+        "lemma":"bharadvāja",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -572,6 +697,26 @@
         "lemma":"gelehr",
         "tag":"Tense=Past, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      },
+      {
+        "text":"tārākṣeṇa",
+        "lemma":"tārākṣa",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -640,6 +785,26 @@
         "lemma":"saṃjñapay",
         "tag":"VerbForm=Inf"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsiṣṭhaḥ",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"bhāradvājam",
+        "lemma":"bhāradvāja",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -678,7 +843,8 @@
         "lemma":"saṃjñapay",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:12",
@@ -791,6 +957,71 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsiṣṭhaḥ",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"gautamaḥ",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kausaleṣu",
+        "lemma":"kausala",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"manaḥsālām",
+        "lemma":"manaḥsālā",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"manaḥsālāyām",
+        "lemma":"manaḥsālā",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"śiṃśapā-vane",
+        "lemma":"śiṃśapā vana",
+        "type":"PLACE",
+        "words":[
+          14,
+          16
+        ]
+      },
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          17,
+          19
+        ]
+      }
     ]
   },
   {
@@ -869,6 +1100,26 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāradvājaḥ",
+        "lemma":"bhāradvāja",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"bhāradvājam",
+        "lemma":"bhāradvāja",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -897,7 +1148,8 @@
         "lemma":"jñā",
         "tag":"Tense=Present, Mood=Optative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:15",
@@ -990,6 +1242,53 @@
         "lemma":"vana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautamaḥ",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kausaleṣu",
+        "lemma":"kausala",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"manassālām",
+        "lemma":"manassālā",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"manaḥsālāyām",
+        "lemma":"manaḥsālā",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"śiṃśapā-vane",
+        "lemma":"śiṃśapā vana",
+        "type":"PLACE",
+        "words":[
+          15,
+          17
+        ]
+      }
     ]
   },
   {
@@ -1053,7 +1352,8 @@
         "lemma":"vāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:17",
@@ -1076,7 +1376,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:18",
@@ -1139,6 +1440,17 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1172,6 +1484,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pauṣkarasādinā",
+        "lemma":"pauṣkarasādin",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1200,7 +1523,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:21",
@@ -1263,6 +1587,17 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1295,6 +1630,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tārākṣeṇa",
+        "lemma":"tārākṣa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -1359,7 +1705,8 @@
         "lemma":"saṃjñapay",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:24",
@@ -1377,7 +1724,8 @@
         "lemma":"saṃjñapay",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:25",
@@ -1430,6 +1778,17 @@
         "lemma":"paripracch",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautamam",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -1458,6 +1817,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1485,6 +1855,17 @@
         "unsandhied":"niṣkramya",
         "lemma":"niṣkram",
         "tag":"VerbForm=Conv"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"manassālāyāḥ",
+        "lemma":"manassālā",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1569,7 +1950,8 @@
         "lemma":"niṣad",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:29",
@@ -1607,7 +1989,8 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:30",
@@ -1730,6 +2113,35 @@
         "lemma":"upādā",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vāsiṣṭha",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bharadvājau",
+        "lemma":"bharadvāja",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -1773,6 +2185,17 @@
         "lemma":"brāhmaṇa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1806,7 +2229,8 @@
         "lemma":"prāsādika",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:33",
@@ -1859,7 +2283,8 @@
         "lemma":"vipratyanīkāvāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:34",
@@ -1882,7 +2307,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:35",
@@ -1945,6 +2371,17 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1977,6 +2414,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pauṣkarasādinā",
+        "lemma":"pauṣkarasādin",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2011,6 +2459,17 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāradvājaḥ",
+        "lemma":"bhāradvāja",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -2044,6 +2503,17 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -2076,6 +2546,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tārākṣeṇa",
+        "lemma":"tārākṣa",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2140,6 +2621,17 @@
         "lemma":"saṃjñapay",
         "tag":"VerbForm=Inf"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāradvājam",
+        "lemma":"bhāradvāja",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -2173,7 +2665,8 @@
         "lemma":"saṃjñapay",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:42",
@@ -2226,6 +2719,17 @@
         "lemma":"paripracch",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautamam",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -2263,6 +2767,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2322,7 +2837,8 @@
         "lemma":"vāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:45",
@@ -2354,6 +2870,17 @@
         "unsandhied":"na",
         "lemma":"na",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2417,6 +2944,17 @@
         "unsandhied":"ākhyātā",
         "lemma":"ākhyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -2506,6 +3044,44 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmaloka",
+        "lemma":"brahmaloka",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"brahmaloka",
+        "lemma":"brahmaloka",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"brahmaloka",
+        "lemma":"brahmaloka",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"brahmaloka",
+        "lemma":"brahmaloka",
+        "type":"PLACE",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -2573,6 +3149,26 @@
         "unsandhied":"bhavanti",
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bho",
+        "lemma":"bho",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2687,7 +3283,8 @@
         "lemma":"tā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:50",
@@ -2760,6 +3357,17 @@
         "lemma":"ākhyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2818,6 +3426,35 @@
         "lemma":"gam",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"brahmaloka",
+        "lemma":"brahmaloka",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          6,
+          8
+        ]
+      }
     ]
   },
   {
@@ -2841,7 +3478,8 @@
         "lemma":"māṇava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:53",
@@ -2889,7 +3527,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:54",
@@ -2922,7 +3561,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:55",
@@ -2944,6 +3584,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3053,7 +3704,8 @@
         "lemma":"anubhāṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:57",
@@ -3121,6 +3773,98 @@
         "lemma":"bhṛgu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"aṣṭakaḥ",
+        "lemma":"aṣṭaka",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vāmakaḥ",
+        "lemma":"vāmaka",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vāmadevaḥ",
+        "lemma":"vāmadeva",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"viśvāmitraḥ",
+        "lemma":"viśvāmitra",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"jamadagniḥ",
+        "lemma":"jamadagni",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"aṅgirāḥ",
+        "lemma":"aṅgiras",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"bharadvājaḥ",
+        "lemma":"bharadvāja",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vaśiṣṭhaḥ",
+        "lemma":"vaśiṣṭha",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"kāśyapaḥ",
+        "lemma":"kāśyapa",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"bhṛguḥ",
+        "lemma":"bhṛgu",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -3154,7 +3898,8 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:59",
@@ -3187,7 +3932,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:60",
@@ -3209,6 +3955,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3268,7 +4025,8 @@
         "lemma":"astaṃgam",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:62",
@@ -3290,6 +4048,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3314,7 +4083,8 @@
         "lemma":"māṇava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:64",
@@ -3367,7 +4137,8 @@
         "lemma":"prajñāpay",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:65",
@@ -3389,6 +4160,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3473,7 +4255,8 @@
         "lemma":"gam",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:67",
@@ -3536,7 +4319,8 @@
         "lemma":"prajñāpay",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:68",
@@ -3574,6 +4358,17 @@
         "lemma":"upapaś",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-lokam",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          3,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3587,7 +4382,8 @@
         "lemma":"prajñāpay",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:70",
@@ -3615,7 +4411,8 @@
         "lemma":"vid",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:71",
@@ -3638,7 +4435,8 @@
         "lemma":"māṇava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:72",
@@ -3701,7 +4499,8 @@
         "lemma":"ākhyā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:73",
@@ -3723,6 +4522,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3762,7 +4572,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:75",
@@ -3835,7 +4646,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:76",
@@ -3863,7 +4675,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:77",
@@ -3906,7 +4719,8 @@
         "lemma":"kalyāṇa",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:78",
@@ -3949,7 +4763,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:79",
@@ -4007,7 +4822,8 @@
         "lemma":"pracch",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:80",
@@ -4030,7 +4846,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:81",
@@ -4058,7 +4875,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:82",
@@ -4126,7 +4944,8 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:83",
@@ -4159,7 +4978,8 @@
         "lemma":"prārthay",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:84",
@@ -4182,7 +5002,8 @@
         "lemma":"māṇava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:85",
@@ -4235,7 +5056,8 @@
         "lemma":"ākhyā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:86",
@@ -4257,6 +5079,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -4301,7 +5134,8 @@
         "lemma":"āstāṃgam",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:88",
@@ -4319,7 +5153,8 @@
         "lemma":"sabhāga",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:89",
@@ -4347,7 +5182,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:90",
@@ -4450,6 +5286,17 @@
         "lemma":"upapad",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          13,
+          15
+        ]
+      }
     ]
   },
   {
@@ -4473,7 +5320,8 @@
         "lemma":"tad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:92",
@@ -4505,6 +5353,17 @@
         "unsandhied":"apratipadam",
         "lemma":"apratipada",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautamaḥ",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -4574,7 +5433,8 @@
         "lemma":"mārga",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:94",
@@ -4622,7 +5482,8 @@
         "lemma":"pracch",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:95",
@@ -4645,7 +5506,8 @@
         "lemma":"māṇava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:96",
@@ -4743,7 +5605,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:97",
@@ -4765,6 +5628,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -4869,7 +5743,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:99",
@@ -4942,7 +5817,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:100",
@@ -4965,7 +5841,8 @@
         "lemma":"hetu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:101",
@@ -5028,7 +5905,8 @@
         "lemma":"apratipad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:102",
@@ -5070,6 +5948,17 @@
         "unsandhied":"pratipadam",
         "lemma":"pratipad",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautamaḥ",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -5129,6 +6018,26 @@
         "lemma":"da",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gautamaḥ",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"Gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -5162,7 +6071,8 @@
         "lemma":"sukha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:105",
@@ -5290,7 +6200,8 @@
         "lemma":"kalyāṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:106",
@@ -5388,7 +6299,8 @@
         "lemma":"vihṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:107",
@@ -5431,7 +6343,8 @@
         "lemma":"yāvat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:108",
@@ -5459,7 +6372,8 @@
         "lemma":"vihṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:109",
@@ -5482,7 +6396,8 @@
         "lemma":"māṇava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:110",
@@ -5540,7 +6455,8 @@
         "lemma":"citta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:111",
@@ -5568,7 +6484,8 @@
         "lemma":"āparigraha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:112",
@@ -5595,6 +6512,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5634,7 +6562,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:114",
@@ -5656,6 +6585,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -5695,7 +6635,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:116",
@@ -5722,6 +6663,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5750,6 +6702,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5784,7 +6747,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:119",
@@ -5806,6 +6770,17 @@
         "unsandhied":"gautama",
         "lemma":"gautama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -5830,7 +6805,8 @@
         "lemma":"parigraha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:121",
@@ -5853,7 +6829,8 @@
         "lemma":"saṃsyand",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:122",
@@ -5866,7 +6843,8 @@
         "lemma":"prajñāpay",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:123",
@@ -5889,7 +6867,8 @@
         "lemma":"vid",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:124",
@@ -5937,7 +6916,8 @@
         "lemma":"avyābādha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:125",
@@ -5975,7 +6955,8 @@
         "lemma":"citta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:126",
@@ -6018,7 +6999,8 @@
         "lemma":"sukhin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:127",
@@ -6056,7 +7038,8 @@
         "lemma":"vaśavartin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:128",
@@ -6074,7 +7057,8 @@
         "lemma":"saṃsyand",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:129",
@@ -6087,7 +7071,8 @@
         "lemma":"sami",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:130",
@@ -6110,7 +7095,8 @@
         "lemma":"vid",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:131",
@@ -6188,6 +7174,17 @@
         "lemma":"upapad",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma-loka",
+        "lemma":"brahman loka",
+        "type":"PLACE",
+        "words":[
+          9,
+          11
+        ]
+      }
     ]
   },
   {
@@ -6245,6 +7242,26 @@
         "unsandhied":"utpannam",
         "lemma":"utpad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsiṣṭha",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bharadvājayoḥ",
+        "lemma":"bharadvāja",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6364,7 +7381,8 @@
         "lemma":"prāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:134",
@@ -6402,7 +7420,8 @@
         "lemma":"kṛ",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:135",
@@ -6435,7 +7454,8 @@
         "lemma":"praṇam",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:136",
@@ -6458,7 +7478,8 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:137",
@@ -6496,7 +7517,8 @@
         "lemma":"bhāva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:138",
@@ -6529,7 +7551,8 @@
         "lemma":"brahmacarya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:139",
@@ -6597,6 +7620,26 @@
         "lemma":"bhāva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsiṣṭha",
+        "lemma":"vāsiṣṭha",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhāradvājau",
+        "lemma":"bhāradvāja",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -6615,7 +7658,8 @@
         "lemma":"uddāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_vasisthasutra-dirghagama:141",
@@ -6708,6 +7752,7 @@
         "lemma":"aparigraha",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

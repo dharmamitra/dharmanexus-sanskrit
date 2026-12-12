@@ -4,7 +4,8 @@
     "original":"Satyasūtra",
     "analyzed":"satyasūtra ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:1",
@@ -21,6 +22,17 @@
         "unsandhied":"nidānam",
         "lemma":"nidāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrāvastyāṁ",
+        "lemma":"śrāvastī",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -105,7 +117,8 @@
         "lemma":"jñāna",
         "tag":"Case=Dative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:3",
@@ -123,7 +136,8 @@
         "lemma":"catur",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:4",
@@ -201,7 +215,8 @@
         "lemma":"jñāna",
         "tag":"Case=Dative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:5",
@@ -304,7 +319,8 @@
         "lemma":"saṃprajanya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:6",
@@ -327,7 +343,8 @@
         "lemma":"kṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:7",
@@ -345,7 +362,8 @@
         "lemma":"catur",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:8",
@@ -413,7 +431,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_sf265_sc:9",
@@ -456,6 +475,17 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Past, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"satya-sūtraṁ",
+        "lemma":"satya sūtra",
+        "type":"TEXT",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -484,6 +514,7 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

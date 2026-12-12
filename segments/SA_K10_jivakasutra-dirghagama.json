@@ -35,6 +35,35 @@
         "lemma":"āmravaṇa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rājagṛhe",
+        "lemma":"rājagṛha",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"jīvakasya kumārabhṛtasya",
+        "lemma":"jīvaka kumārabhṛta",
+        "type":"PERSON",
+        "words":[
+          3,
+          5
+        ]
+      },
+      {
+        "text":"āmravaṇe",
+        "lemma":"āmravaṇa",
+        "type":"INSTITUTION",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -118,6 +147,17 @@
         "lemma":"niṣad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakaḥ kumāra-bhṛtaḥ",
+        "lemma":"jīvaka kumāra bhṛ",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
+      }
     ]
   },
   {
@@ -160,6 +200,17 @@
         "unsandhied":"avocat",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakaḥ kumārabhṛtaḥ",
+        "lemma":"jīvaka kumārabhṛta",
+        "type":"PERSON",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -239,6 +290,17 @@
         "lemma":"samudāhāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rājāmāgadhasya",
+        "lemma":"rājāmāgadha",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -292,7 +354,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:5",
@@ -330,7 +393,8 @@
         "lemma":"māṃsa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:6",
@@ -388,7 +452,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:7",
@@ -431,7 +496,8 @@
         "lemma":"māṃsa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:8",
@@ -459,7 +525,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:9",
@@ -497,7 +564,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:10",
@@ -545,7 +613,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:11",
@@ -568,7 +637,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:12",
@@ -591,7 +661,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:13",
@@ -624,7 +695,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:14",
@@ -652,7 +724,8 @@
         "lemma":"vyākṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:15",
@@ -680,7 +753,8 @@
         "lemma":"abhyācakṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:16",
@@ -698,7 +772,8 @@
         "lemma":"atisṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:17",
@@ -716,7 +791,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:18",
@@ -784,7 +860,8 @@
         "lemma":"dharma",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:19",
@@ -816,6 +893,17 @@
         "unsandhied":"āhuḥ",
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakaḥ",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -855,7 +943,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:21",
@@ -883,7 +972,8 @@
         "lemma":"vyākṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:22",
@@ -911,7 +1001,8 @@
         "lemma":"mad",
         "tag":"Case=Accusative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:23",
@@ -929,7 +1020,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:24",
@@ -967,7 +1059,8 @@
         "lemma":"vādin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:25",
@@ -990,7 +1083,8 @@
         "lemma":"vādin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:26",
@@ -1018,7 +1112,8 @@
         "lemma":"vyākṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:27",
@@ -1061,7 +1156,8 @@
         "lemma":"dharma",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:28",
@@ -1084,7 +1180,8 @@
         "lemma":"hetu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:29",
@@ -1107,7 +1204,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:30",
@@ -1165,6 +1263,17 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1183,7 +1292,8 @@
         "lemma":"tri",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:32",
@@ -1231,7 +1341,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:33",
@@ -1284,7 +1395,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:34",
@@ -1322,7 +1434,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:35",
@@ -1385,7 +1498,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:36",
@@ -1423,7 +1537,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:37",
@@ -1486,6 +1601,17 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -1544,6 +1670,17 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1562,7 +1699,8 @@
         "lemma":"tri",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:40",
@@ -1615,7 +1753,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:41",
@@ -1648,7 +1787,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:42",
@@ -1711,7 +1851,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:43",
@@ -1744,7 +1885,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:44",
@@ -1812,7 +1954,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:45",
@@ -1845,7 +1988,8 @@
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:46",
@@ -1902,6 +2046,17 @@
         "unsandhied":"vadāmi",
         "lemma":"vad",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1991,6 +2146,17 @@
         "lemma":"parikṛṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -2009,7 +2175,8 @@
         "lemma":"pañcan",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:49",
@@ -2112,6 +2279,17 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -2160,7 +2338,8 @@
         "lemma":"prāmodya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:51",
@@ -2228,7 +2407,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:52",
@@ -2261,7 +2441,8 @@
         "lemma":"pracch",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:53",
@@ -2289,7 +2470,8 @@
         "lemma":"kalpika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:54",
@@ -2352,7 +2534,8 @@
         "lemma":"parikṛṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:55",
@@ -2444,6 +2627,17 @@
         "unsandhied":"parikarṣati",
         "lemma":"parikṛṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -2573,7 +2767,8 @@
         "lemma":"prasū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:57",
@@ -2591,7 +2786,8 @@
         "lemma":"pañcan",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:58",
@@ -2699,6 +2895,17 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -2752,7 +2959,8 @@
         "lemma":"prāmodya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:60",
@@ -2830,7 +3038,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:61",
@@ -2863,7 +3072,8 @@
         "lemma":"ghātay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:62",
@@ -2896,7 +3106,8 @@
         "lemma":"pracch",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:63",
@@ -2924,7 +3135,8 @@
         "lemma":"kalpika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:64",
@@ -2942,7 +3154,8 @@
         "lemma":"anavadya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:65",
@@ -3005,7 +3218,8 @@
         "lemma":"parikṛṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:66",
@@ -3063,7 +3277,8 @@
         "lemma":"prasū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:67",
@@ -3101,6 +3316,17 @@
         "lemma":"yāvat",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvaka",
+        "lemma":"jīvaka",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -3119,7 +3345,8 @@
         "lemma":"skandha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:69",
@@ -3167,7 +3394,8 @@
         "lemma":"yāvat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:70",
@@ -3200,7 +3428,8 @@
         "lemma":"yāvat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:71",
@@ -3323,7 +3552,8 @@
         "lemma":"agra",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:72",
@@ -3371,7 +3601,8 @@
         "lemma":"nā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:73",
@@ -3454,7 +3685,8 @@
         "lemma":"citta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:74",
@@ -3492,7 +3724,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:75",
@@ -3525,7 +3758,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:76",
@@ -3543,7 +3777,8 @@
         "lemma":"bhadanta",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:77",
@@ -3576,7 +3811,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:78",
@@ -3594,7 +3830,8 @@
         "lemma":"bhadanta",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:79",
@@ -3622,7 +3859,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:80",
@@ -3640,7 +3878,8 @@
         "lemma":"paribhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:81",
@@ -3673,7 +3912,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:82",
@@ -3736,6 +3976,26 @@
         "lemma":"seine",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakaḥ kumārabhṛtaḥ",
+        "lemma":"jīvaka kumārabhṛt",
+        "type":"PERSON",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"Jīvaka kumārabhṛta",
+        "lemma":"Jīvaka kumārabhṛta",
+        "type":"PERSON",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -3769,7 +4029,8 @@
         "lemma":"praṇam",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:84",
@@ -3792,7 +4053,8 @@
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:85",
@@ -3845,7 +4107,8 @@
         "lemma":"saṃgha",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:86",
@@ -3877,6 +4140,17 @@
         "unsandhied":"tūṣṇīṃbhāvena",
         "lemma":"tūṣṇīṃbhāva",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakasya kumārabhṛtasya",
+        "lemma":"jīvaka kumārabhṛta",
+        "type":"PERSON",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -3926,6 +4200,17 @@
         "lemma":"vid",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakaḥ kumāra-bhṛtaḥ",
+        "lemma":"jīvaka kumāra bhṛt",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
+      }
     ]
   },
   {
@@ -3954,7 +4239,8 @@
         "lemma":"vand",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:89",
@@ -3977,7 +4263,8 @@
         "lemma":"prakram",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:90",
@@ -4065,6 +4352,17 @@
         "lemma":"āsana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jīvakaḥ kumāra-bhṛtaḥ",
+        "lemma":"jīvaka kumāra bhṛ",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
+      }
     ]
   },
   {
@@ -4093,7 +4391,8 @@
         "lemma":"pratiṣṭhāpay",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:92",
@@ -4141,7 +4440,8 @@
         "lemma":"bhakta",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:93",
@@ -4179,7 +4479,8 @@
         "lemma":"man",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:94",
@@ -4247,7 +4548,8 @@
         "lemma":"vara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K10_jivakasutra-dirghagama:95",
@@ -4305,6 +4607,7 @@
         "lemma":"prakram",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
