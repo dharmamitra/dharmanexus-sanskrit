@@ -75,6 +75,26 @@
         "lemma":"mohin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"puruṣottamaḥ",
+        "lemma":"puruṣottama",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vihageśvaraḥ",
+        "lemma":"vihageśvara",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -168,6 +188,26 @@
         "lemma":"bhagavant",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śrīḥ",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -196,7 +236,8 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_yamcatpu:3",
@@ -294,7 +335,8 @@
         "lemma":"svatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_yamcatpu:4",
@@ -322,7 +364,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_yamcatpu:5",
@@ -410,7 +453,8 @@
         "lemma":"vid",
         "tag":"Tense=Past, Mood=Jus, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_yamcatpu:6",
@@ -493,7 +537,8 @@
         "lemma":"udaya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_yamcatpu:7",
@@ -581,7 +626,8 @@
         "lemma":"karhicit",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_yamcatpu:8",
@@ -684,6 +730,17 @@
         "lemma":"adbhuta",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -767,6 +824,7 @@
         "lemma":"tvad",
         "tag":"Case=Genitive, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

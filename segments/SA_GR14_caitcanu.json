@@ -40,7 +40,8 @@
         "lemma":"text",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:1",
@@ -83,7 +84,8 @@
         "lemma":"accordingly",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:2",
@@ -116,7 +118,8 @@
         "lemma":"bracket",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:3",
@@ -134,7 +137,8 @@
         "lemma":"",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:4",
@@ -146,6 +150,17 @@
         "unsandhied":"Vrindavan",
         "lemma":"Vrindavan",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"Vrindavan",
+        "lemma":"Vrindavan",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -175,6 +190,17 @@
         "lemma":"candrāmṛta",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya-candrāmṛta",
+        "lemma":"caitanya candrāmṛta",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
+      }
     ]
   },
   {
@@ -182,7 +208,8 @@
     "original":"Bhakti Vilasa Tirtha. Mayapur,",
     "analyzed":"bhakti vilasa tirtha mayapur ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:7",
@@ -200,7 +227,8 @@
         "lemma":"edition",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:8",
@@ -258,7 +286,8 @@
         "lemma":"desideration",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:9",
@@ -311,7 +340,8 @@
         "lemma":"reading",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:10",
@@ -359,7 +389,8 @@
         "lemma":"ā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:11",
@@ -401,6 +432,17 @@
         "unsandhied":"rasayitum",
         "lemma":"rasay",
         "tag":"VerbForm=Inf"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vraja",
+        "lemma":"vraja",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -445,7 +487,8 @@
         "lemma":"lahari",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:13",
@@ -492,6 +535,17 @@
         "unsandhied":"prakaṭam",
         "lemma":"prakaṭa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dvīpa",
+        "lemma":"dvīpa",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -541,7 +595,8 @@
         "lemma":"svarūpa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:15",
@@ -604,6 +659,26 @@
         "lemma":"ramya",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīśa",
+        "lemma":"śrīśa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -662,7 +737,8 @@
         "lemma":"vidhā",
         "tag":"Tense=Past, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:17",
@@ -725,6 +801,17 @@
         "lemma":"vā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya-candraḥ",
+        "lemma":"caitanya candra",
+        "type":"PERSON",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -767,6 +854,17 @@
         "unsandhied":"gariṣṭhām",
         "lemma":"gariṣṭha",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -816,7 +914,8 @@
         "lemma":"sāra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:20",
@@ -869,7 +968,8 @@
         "lemma":"pūra",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:21",
@@ -922,7 +1022,8 @@
         "lemma":"raṅga",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:22",
@@ -975,7 +1076,8 @@
         "lemma":"adharma",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:23",
@@ -1038,7 +1140,8 @@
         "lemma":"as",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:24",
@@ -1091,7 +1194,8 @@
         "lemma":"pranṛt",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:25",
@@ -1139,7 +1243,8 @@
         "lemma":"īśa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:26",
@@ -1177,7 +1282,8 @@
         "lemma":"lahari",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:27",
@@ -1220,7 +1326,8 @@
         "lemma":"bhṛt",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:28",
@@ -1263,7 +1370,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:29",
@@ -1311,7 +1419,8 @@
         "lemma":"gati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:30",
@@ -1369,7 +1478,8 @@
         "lemma":"niyama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:31",
@@ -1427,7 +1537,8 @@
         "lemma":"uparati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:32",
@@ -1465,7 +1576,8 @@
         "lemma":"hṛdaya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:33",
@@ -1508,7 +1620,8 @@
         "lemma":"jana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:34",
@@ -1576,7 +1689,8 @@
         "lemma":"yoga",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:35",
@@ -1639,7 +1753,8 @@
         "lemma":"kaścit",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:36",
@@ -1702,6 +1817,17 @@
         "lemma":"tad",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"govinda",
+        "lemma":"govinda",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -1755,7 +1881,8 @@
         "lemma":"gaura",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:38",
@@ -1803,7 +1930,8 @@
         "lemma":"mati",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:39",
@@ -1856,7 +1984,8 @@
         "lemma":"yamin",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:40",
@@ -1904,7 +2033,8 @@
         "lemma":"paśu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:41",
@@ -1952,7 +2082,8 @@
         "lemma":"madhu",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:42",
@@ -2000,7 +2131,8 @@
         "lemma":"ḍoraka",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:43",
@@ -2052,6 +2184,26 @@
         "unsandhied":"japan",
         "lemma":"jap",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2106,7 +2258,8 @@
         "lemma":"gam",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:45",
@@ -2159,6 +2312,17 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2207,7 +2371,8 @@
         "lemma":"sambhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:47",
@@ -2260,6 +2425,17 @@
         "lemma":"ārjava",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"saramā-pateḥ",
+        "lemma":"saramā pati",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -2308,7 +2484,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:49",
@@ -2361,6 +2538,17 @@
         "lemma":"utsava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -2409,7 +2597,8 @@
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:51",
@@ -2462,7 +2651,8 @@
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:52",
@@ -2515,7 +2705,8 @@
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:53",
@@ -2572,6 +2763,17 @@
         "unsandhied":"koṭiḥ",
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -2631,7 +2833,8 @@
         "lemma":"mahiman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:55",
@@ -2678,6 +2881,17 @@
         "unsandhied":"praveśaḥ",
         "lemma":"praveśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛndāvana",
+        "lemma":"vṛndāvana",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2732,6 +2946,17 @@
         "lemma":"sīmā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhām",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -2775,7 +3000,8 @@
         "lemma":"āviṣkṛ",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:58",
@@ -2818,7 +3044,8 @@
         "lemma":"tviṣ",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:59",
@@ -2866,7 +3093,8 @@
         "lemma":"hāsin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:60",
@@ -2904,7 +3132,8 @@
         "lemma":"labh",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:61",
@@ -2932,7 +3161,8 @@
         "lemma":"pumartha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:62",
@@ -2960,7 +3190,8 @@
         "lemma":"maṅgala",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:63",
@@ -2992,6 +3223,17 @@
         "unsandhied":"te",
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3036,7 +3278,8 @@
         "lemma":"yugala",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:65",
@@ -3084,7 +3327,8 @@
         "lemma":"yuga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:66",
@@ -3122,7 +3366,8 @@
         "lemma":"ruci",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:67",
@@ -3165,7 +3410,8 @@
         "lemma":"praṇam",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:68",
@@ -3213,7 +3459,8 @@
         "lemma":"anta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:69",
@@ -3256,7 +3503,8 @@
         "lemma":"vikāra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:70",
@@ -3299,7 +3547,8 @@
         "lemma":"abhirāma",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:71",
@@ -3336,6 +3585,26 @@
         "unsandhied":"mādhavasya",
         "lemma":"mādhava",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhayā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"mādhavasya",
+        "lemma":"mādhava",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -3395,7 +3664,8 @@
         "lemma":"chaṭā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:73",
@@ -3443,6 +3713,35 @@
         "lemma":"saṃstu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"īśvara",
+        "lemma":"īśvara",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vidhi",
+        "lemma":"vidhi",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vyāsa",
+        "lemma":"vyāsa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -3486,7 +3785,8 @@
         "lemma":"mohin",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:75",
@@ -3529,7 +3829,8 @@
         "lemma":"nṛt",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:76",
@@ -3562,7 +3863,8 @@
         "lemma":"abhirāma",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:77",
@@ -3600,7 +3902,8 @@
         "lemma":"nāman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:78",
@@ -3638,7 +3941,8 @@
         "lemma":"dhāman",
         "tag":"Case=Vocative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:79",
@@ -3671,7 +3975,8 @@
         "lemma":"dhāman",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:80",
@@ -3708,6 +4013,17 @@
         "unsandhied":"sāgare",
         "lemma":"sāgara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -3762,7 +4078,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:82",
@@ -3799,6 +4116,17 @@
         "unsandhied":"murāreḥ",
         "lemma":"murāri",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"murāreḥ",
+        "lemma":"murāri",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -3843,7 +4171,8 @@
         "lemma":"bhadra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:84",
@@ -3886,7 +4215,8 @@
         "lemma":"sindhu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:85",
@@ -3928,6 +4258,17 @@
         "unsandhied":"namasyam",
         "lemma":"namasya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -3972,7 +4313,8 @@
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:87",
@@ -4015,7 +4357,8 @@
         "lemma":"utsava",
         "tag":"Case=Locative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:88",
@@ -4068,7 +4411,8 @@
         "lemma":"dharman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:89",
@@ -4121,7 +4465,8 @@
         "lemma":"vīrya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:90",
@@ -4159,7 +4504,8 @@
         "lemma":"sthairya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:91",
@@ -4207,7 +4553,8 @@
         "lemma":"daśā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:92",
@@ -4250,7 +4597,8 @@
         "lemma":"manas",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:93",
@@ -4292,6 +4640,17 @@
         "unsandhied":"vibhave",
         "lemma":"vibhava",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanye",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -4346,7 +4705,8 @@
         "lemma":"budha",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:95",
@@ -4399,7 +4759,8 @@
         "lemma":"tāpasa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:96",
@@ -4452,7 +4813,8 @@
         "lemma":"para",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:97",
@@ -4505,7 +4867,8 @@
         "lemma":"rasa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:98",
@@ -4558,7 +4921,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:99",
@@ -4621,7 +4985,8 @@
         "lemma":"śuka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:100",
@@ -4674,6 +5039,17 @@
         "lemma":"śauri",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śauriṇā",
+        "lemma":"śauri",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -4722,6 +5098,17 @@
         "lemma":"priya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -4760,7 +5147,8 @@
         "lemma":"āśā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:103",
@@ -4797,6 +5185,17 @@
         "unsandhied":"upāsāḥ",
         "lemma":"upāsā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -4841,7 +5240,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:105",
@@ -4873,6 +5273,17 @@
         "unsandhied":"karomi",
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya-candra",
+        "lemma":"caitanya candra",
+        "type":"PERSON",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -4917,6 +5328,17 @@
         "lemma":"hari",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -4950,7 +5372,8 @@
         "lemma":"mati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:108",
@@ -4997,6 +5420,26 @@
         "unsandhied":"āvalīm",
         "lemma":"āvali",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gokula",
+        "lemma":"gokula",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"uddāma",
+        "lemma":"uddāma",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -5051,7 +5494,8 @@
         "lemma":"mohana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:110",
@@ -5114,7 +5558,8 @@
         "lemma":"sambhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:111",
@@ -5171,6 +5616,17 @@
         "unsandhied":"tvayi",
         "lemma":"tvad",
         "tag":"Case=Locative, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -5245,7 +5701,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:113",
@@ -5298,7 +5755,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:114",
@@ -5346,7 +5804,8 @@
         "lemma":"vikrīḍ",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:115",
@@ -5388,6 +5847,17 @@
         "unsandhied":"nirmatsarāḥ",
         "lemma":"nirmatsara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaurasya",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -5432,6 +5902,17 @@
         "lemma":"āvali",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bharam",
+        "lemma":"bhara",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -5475,7 +5956,8 @@
         "lemma":"gātra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:118",
@@ -5527,6 +6009,26 @@
         "unsandhied":"jalpan",
         "lemma":"jalp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vraja",
+        "lemma":"vraja",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pati",
+        "lemma":"pati",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5581,6 +6083,17 @@
         "lemma":"bhakti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -5623,6 +6136,17 @@
         "unsandhied":"ravaḥ",
         "lemma":"rava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -5667,7 +6191,8 @@
         "lemma":"vyatikara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:122",
@@ -5710,7 +6235,8 @@
         "lemma":"padavī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:123",
@@ -5753,14 +6279,16 @@
         "lemma":"114",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:124",
     "original":"jāḍyaṃ karmasu kutracij japa-tapo-yogādikaṃ kutracid-",
     "analyzed":"jāḍyam karmasu kutracid japa tapaḥ yoga ādikam kutracid ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:125",
@@ -5807,6 +6335,17 @@
         "unsandhied":"kvacid",
         "lemma":"kvacid",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"govinda",
+        "lemma":"govinda",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -5871,6 +6410,17 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -5934,7 +6484,8 @@
         "lemma":"īkṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:128",
@@ -5992,7 +6543,8 @@
         "lemma":"katham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:129",
@@ -6035,7 +6587,8 @@
         "lemma":"katham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:130",
@@ -6082,6 +6635,17 @@
         "unsandhied":"vibhave",
         "lemma":"vibhava",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -6131,7 +6695,8 @@
         "lemma":"rabhasa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:132",
@@ -6174,7 +6739,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:133",
@@ -6222,7 +6788,8 @@
         "lemma":"akhila",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:134",
@@ -6270,7 +6837,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:135",
@@ -6307,6 +6875,17 @@
         "unsandhied":"avatarati",
         "lemma":"avatṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇe",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6350,6 +6929,17 @@
         "unsandhied":"padavīm",
         "lemma":"padavī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6399,7 +6989,8 @@
         "lemma":"vara",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:138",
@@ -6452,7 +7043,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:139",
@@ -6489,6 +7081,17 @@
         "unsandhied":"caraṇam",
         "lemma":"caraṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6543,7 +7146,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:141",
@@ -6596,7 +7200,8 @@
         "lemma":"sthiti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:142",
@@ -6649,7 +7254,8 @@
         "lemma":"vartman",
         "tag":"Case=Locative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:143",
@@ -6707,6 +7313,17 @@
         "lemma":"gocara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -6740,7 +7357,8 @@
         "lemma":"śṛṅga",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:145",
@@ -6788,6 +7406,17 @@
         "lemma":"yuga",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -6831,7 +7460,8 @@
         "lemma":"dṛś",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:147",
@@ -6879,6 +7509,17 @@
         "lemma":"manas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"anaṅgam",
+        "lemma":"anaṅga",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -6921,6 +7562,17 @@
         "unsandhied":"abhinayan",
         "lemma":"abhinī",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6975,6 +7627,44 @@
         "lemma":"rudita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -7018,7 +7708,8 @@
         "lemma":"caritu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:151",
@@ -7055,6 +7746,17 @@
         "unsandhied":"madhurimā",
         "lemma":"madhuriman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -7104,7 +7806,8 @@
         "lemma":"udyama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:153",
@@ -7146,6 +7849,17 @@
         "unsandhied":"āsvādinaḥ",
         "lemma":"āsvādin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -7190,7 +7904,8 @@
         "lemma":"prastu",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:155",
@@ -7243,6 +7958,17 @@
         "lemma":"param",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -7281,7 +8007,8 @@
         "lemma":"garvāyita",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:157",
@@ -7334,7 +8061,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:158",
@@ -7381,6 +8109,17 @@
         "unsandhied":"āśayāḥ",
         "lemma":"āśaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -7430,6 +8169,17 @@
         "lemma":"sādhāraṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -7478,7 +8228,8 @@
         "lemma":"duṣkarman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:161",
@@ -7536,7 +8287,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:162",
@@ -7579,7 +8331,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:163",
@@ -7637,6 +8390,17 @@
         "lemma":"stu",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -7675,7 +8439,8 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:165",
@@ -7733,7 +8498,8 @@
         "lemma":"jana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:166",
@@ -7746,7 +8512,8 @@
         "lemma":"avatṛ",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:167",
@@ -7784,7 +8551,8 @@
         "lemma":"vīci",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:168",
@@ -7857,7 +8625,8 @@
         "lemma":"varāka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:169",
@@ -7909,6 +8678,17 @@
         "unsandhied":"babhūva",
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -7968,7 +8748,8 @@
         "lemma":"mukha",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:171",
@@ -8021,7 +8802,8 @@
         "lemma":"yam",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:172",
@@ -8079,7 +8861,8 @@
         "lemma":"ādara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:173",
@@ -8126,6 +8909,17 @@
         "unsandhied":"kevalam",
         "lemma":"kevalam",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"harau",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -8180,6 +8974,26 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kāśī",
+        "lemma":"kāśi",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"gayām",
+        "lemma":"gayā",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -8223,7 +9037,8 @@
         "lemma":"prasaṅga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:176",
@@ -8275,6 +9090,17 @@
         "unsandhied":"bhītiḥ",
         "lemma":"bhīti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-raurave",
+        "lemma":"mahat raurava",
+        "type":"PLACE",
+        "words":[
+          4,
+          6
+        ]
       }
     ]
   },
@@ -8329,7 +9155,8 @@
         "lemma":"gaura",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:178",
@@ -8377,6 +9204,17 @@
         "lemma":"sphur",
         "tag":"Compound, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"madhurima",
+        "lemma":"madhuriman",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -8420,7 +9258,8 @@
         "lemma":"jagant",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:180",
@@ -8468,7 +9307,8 @@
         "lemma":"saṃmohin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:181",
@@ -8516,7 +9356,8 @@
         "lemma":"ruc",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:182",
@@ -8564,7 +9405,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:183",
@@ -8607,7 +9449,8 @@
         "lemma":"vip",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:184",
@@ -8655,7 +9498,8 @@
         "lemma":"tā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:185",
@@ -8708,6 +9552,17 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -8741,7 +9596,8 @@
         "lemma":"ghora",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:187",
@@ -8769,7 +9625,8 @@
         "lemma":"gāḍham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:188",
@@ -8802,7 +9659,8 @@
         "lemma":"kadarthita",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:189",
@@ -8850,6 +9708,17 @@
         "lemma":"bandhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -8893,7 +9762,8 @@
         "lemma":"ūṣara",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:191",
@@ -8936,7 +9806,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:192",
@@ -8974,7 +9845,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:193",
@@ -9012,7 +9884,8 @@
         "lemma":"śuc",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:194",
@@ -9060,7 +9933,8 @@
         "lemma":"dara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:195",
@@ -9103,14 +9977,16 @@
         "lemma":"amala",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:196",
     "original":"śacī-garbha-kṣīrābmbudhibhava udārādbhuta-kalaḥ",
     "analyzed":"                        ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:197",
@@ -9147,6 +10023,17 @@
         "unsandhied":"nabhasi",
         "lemma":"nabhas",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kalānāthaḥ",
+        "lemma":"kalānātha",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -9196,7 +10083,8 @@
         "lemma":"naraka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:199",
@@ -9249,7 +10137,8 @@
         "lemma":"lahari",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:200",
@@ -9302,7 +10191,8 @@
         "lemma":"padavī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:201",
@@ -9349,6 +10239,17 @@
         "unsandhied":"gatiṣu",
         "lemma":"gati",
         "tag":"Case=Locative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -9398,7 +10299,8 @@
         "lemma":"bhṛt",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:203",
@@ -9451,6 +10353,26 @@
         "lemma":"bhṛt",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -9499,7 +10421,8 @@
         "lemma":"iva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:205",
@@ -9541,6 +10464,17 @@
         "unsandhied":"mahimā",
         "lemma":"mahiman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -9595,6 +10529,35 @@
         "lemma":"api",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārada",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śaṅkara",
+        "lemma":"śaṃkara",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śrīḥ",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -9647,6 +10610,26 @@
         "unsandhied":"vṛṣṇayaḥ",
         "lemma":"vṛṣṇi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"halāyudhaḥ",
+        "lemma":"halāyudha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vṛṣṇayaḥ",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -9701,6 +10684,17 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vraja",
+        "lemma":"vraja",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -9743,6 +10737,17 @@
         "unsandhied":"bhuvi",
         "lemma":"bhū",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauracandre",
+        "lemma":"gauracandra",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -9787,7 +10792,8 @@
         "lemma":"bhāj",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:211",
@@ -9835,7 +10841,8 @@
         "lemma":"avatṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:212",
@@ -9878,7 +10885,8 @@
         "lemma":"lakṣmī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:213",
@@ -9921,6 +10929,17 @@
         "lemma":"gaura",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hema-gaure",
+        "lemma":"heman gaura",
+        "type":"PERSON",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -9959,7 +10978,8 @@
         "lemma":"prathana",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:215",
@@ -10006,6 +11026,17 @@
         "unsandhied":"kṛtiṣu",
         "lemma":"kṛtin",
         "tag":"Case=Locative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"govinda",
+        "lemma":"govinda",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -10060,7 +11091,8 @@
         "lemma":"i",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:217",
@@ -10113,6 +11145,17 @@
         "lemma":"paśu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaure",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -10151,7 +11194,8 @@
         "lemma":"nigad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:219",
@@ -10189,7 +11233,8 @@
         "lemma":"itaratas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:220",
@@ -10242,7 +11287,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:221",
@@ -10300,6 +11346,53 @@
         "lemma":"dhī",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrī",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"gaure",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -10307,7 +11400,8 @@
     "original":"rakṣo-daitya-kulaṃ hataṃ kiyad idaṃ yogādi-vartma-kriyā-",
     "analyzed":"rakṣaḥ daitya kulam hatam kiyat idam yoga ādi vartma kriyā ",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:223",
@@ -10360,7 +11454,8 @@
         "lemma":"kiyat",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:224",
@@ -10408,7 +11503,8 @@
         "lemma":"mahat",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:225",
@@ -10456,7 +11552,8 @@
         "lemma":"stu",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:226",
@@ -10509,7 +11606,8 @@
         "lemma":"dṛś",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:227",
@@ -10562,7 +11660,8 @@
         "lemma":"kaṭākṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:228",
@@ -10610,7 +11709,8 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:229",
@@ -10673,6 +11773,17 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu-māye",
+        "lemma":"viṣṇu māyā",
+        "type":"DEITY",
+        "words":[
+          7,
+          9
+        ]
+      }
     ]
   },
   {
@@ -10726,7 +11837,8 @@
         "lemma":"pañjara",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:231",
@@ -10773,6 +11885,17 @@
         "unsandhied":"saṅgamaḥ",
         "lemma":"saṃgama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -10832,6 +11955,17 @@
         "lemma":"lips",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vaikuṇṭha",
+        "lemma":"vaikuṇṭha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -10885,6 +12019,17 @@
         "lemma":"ras",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaurasya",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -10928,14 +12073,16 @@
         "lemma":"ākula",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:235",
     "original":"praphulla-kamalekṣaṇa-praṇaya-kātara-śrī-mukhaḥ \/",
     "analyzed":"                ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:236",
@@ -10977,6 +12124,17 @@
         "unsandhied":"uttara-",
         "lemma":"uttara",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -11021,7 +12179,8 @@
         "lemma":"unmada",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:238",
@@ -11048,6 +12207,17 @@
         "unsandhied":"viṣṇum",
         "lemma":"viṣṇu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -11076,6 +12246,17 @@
         "unsandhied":"vedān",
         "lemma":"veda",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vedān",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -11115,6 +12296,17 @@
         "lemma":"sevā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -11148,6 +12340,17 @@
         "lemma":"vid",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -11155,7 +12358,8 @@
     "original":"jñānādi-vartma-viruciṃ vraja-nātha-bhakti-",
     "analyzed":"            ",
     "folio":25,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:243",
@@ -11203,7 +12407,8 @@
         "lemma":"mil",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:244",
@@ -11246,7 +12451,8 @@
         "lemma":"niguh",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:245",
@@ -11293,6 +12499,26 @@
         "unsandhied":"asti",
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -11342,6 +12568,44 @@
         "lemma":"ādya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śuka",
+        "lemma":"śuka",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"uddhava",
+        "lemma":"uddhava",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"nārada",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -11380,7 +12644,8 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:248",
@@ -11418,7 +12683,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:249",
@@ -11456,7 +12722,8 @@
         "lemma":"kaṭākṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:250",
@@ -11494,7 +12761,8 @@
         "lemma":"manāk",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:251",
@@ -11542,7 +12810,8 @@
         "lemma":"saraṇi",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:252",
@@ -11590,7 +12859,8 @@
         "lemma":"madhura",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:253",
@@ -11627,6 +12897,17 @@
         "unsandhied":"kṛpayā",
         "lemma":"kṛpā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -11671,7 +12952,8 @@
         "lemma":"aṭanikā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:255",
@@ -11714,7 +12996,8 @@
         "lemma":"re",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:256",
@@ -11757,7 +13040,8 @@
         "lemma":"kapaṭa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:257",
@@ -11805,7 +13089,8 @@
         "lemma":"taṭa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:258",
@@ -11853,7 +13138,8 @@
         "lemma":"prakāṇḍa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:259",
@@ -11906,7 +13192,8 @@
         "lemma":"akṣa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:260",
@@ -11969,6 +13256,26 @@
         "lemma":"nāda",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -12022,7 +13329,8 @@
         "lemma":"candra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:262",
@@ -12060,7 +13368,8 @@
         "lemma":"chaṭā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:263",
@@ -12108,14 +13417,16 @@
         "lemma":"nabhas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:264",
     "original":"sarvāṅgaḥ pavanoccalac-cala-dala-prāya-prakampaṃ dadhan",
     "analyzed":"sarva aṅgaḥ pavana uccalat cala dala prāya prakampam dadhan ",
     "folio":27,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:265",
@@ -12168,6 +13479,17 @@
         "lemma":"śubh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -12216,7 +13538,8 @@
         "lemma":"adbhuta",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:267",
@@ -12269,6 +13592,26 @@
         "lemma":"ātman",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śaure",
+        "lemma":"śauri",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"gaure",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -12297,7 +13640,8 @@
         "lemma":"vigraha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:269",
@@ -12330,7 +13674,8 @@
         "lemma":"sundara",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:270",
@@ -12363,7 +13708,8 @@
         "lemma":"prada",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:271",
@@ -12396,7 +13742,8 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:272",
@@ -12434,7 +13781,8 @@
         "lemma":"nija",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:273",
@@ -12482,7 +13830,8 @@
         "lemma":"nirvāsana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:274",
@@ -12525,7 +13874,8 @@
         "lemma":"caya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:275",
@@ -12577,6 +13927,17 @@
         "unsandhied":"(29",
         "lemma":"29",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śacī-sutam",
+        "lemma":"śacī suta",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -12631,7 +13992,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:277",
@@ -12679,7 +14041,8 @@
         "lemma":"camatkārin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:278",
@@ -12726,6 +14089,17 @@
         "unsandhied":"viśveśvaram",
         "lemma":"viśveśvara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viśveśvaram",
+        "lemma":"viśveśvara",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -12785,6 +14159,17 @@
         "lemma":"vinā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -12838,14 +14223,16 @@
         "lemma":"kadācid",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:281",
     "original":"niḥśeṣa-prāṇi-tāpa-traya-haraṇa-mahā-prema-pīyūṣa-varṣī \/",
     "analyzed":"               ",
     "folio":29,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:282",
@@ -12903,7 +14290,8 @@
         "lemma":"rāśi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:283",
@@ -12961,6 +14349,17 @@
         "lemma":"candra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -13004,7 +14403,8 @@
         "lemma":"gā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:285",
@@ -13047,7 +14447,8 @@
         "lemma":"samācchāday",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:286",
@@ -13100,7 +14501,8 @@
         "lemma":"nija",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:287",
@@ -13143,6 +14545,17 @@
         "lemma":"bhū",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauracandre",
+        "lemma":"gauracandra",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -13150,14 +14563,16 @@
     "original":"matta-keśari-kiśora-vikramaḥ",
     "analyzed":"          ",
     "folio":29,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:289",
     "original":"prema-sindhu-jagad-āplavodyamaḥ \/",
     "analyzed":"            ",
     "folio":29,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:290",
@@ -13175,7 +14590,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:291",
@@ -13202,6 +14618,17 @@
         "unsandhied":"candramāḥ",
         "lemma":"candramas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura-candramāḥ",
+        "lemma":"gaura candramas",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -13236,7 +14663,8 @@
         "lemma":"payas",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:293",
@@ -13284,7 +14712,8 @@
         "lemma":"vapus",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:294",
@@ -13327,7 +14756,8 @@
         "lemma":"suṣamā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:295",
@@ -13369,6 +14799,26 @@
         "unsandhied":"vasanam",
         "lemma":"vasana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"harim",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -13413,6 +14863,17 @@
         "lemma":"pāvana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kandarpāt",
+        "lemma":"kandarpa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -13456,7 +14917,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:298",
@@ -13504,7 +14966,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:299",
@@ -13562,6 +15025,17 @@
         "lemma":"dhā",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura-hariḥ",
+        "lemma":"gaura hari",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -13605,7 +15079,8 @@
         "lemma":"rasa",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:301",
@@ -13653,7 +15128,8 @@
         "lemma":"etad",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:302",
@@ -13701,7 +15177,8 @@
         "lemma":"vāsas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:303",
@@ -13749,7 +15226,8 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:304",
@@ -13782,7 +15260,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:305",
@@ -13825,7 +15304,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:306",
@@ -13863,7 +15343,8 @@
         "lemma":"eka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:307",
@@ -13896,7 +15377,8 @@
         "lemma":"dayālu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:308",
@@ -13944,6 +15426,17 @@
         "lemma":"anta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍu",
+        "lemma":"pāṇḍu",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -13987,7 +15480,8 @@
         "lemma":"jan",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:310",
@@ -14035,7 +15529,8 @@
         "lemma":"nāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:311",
@@ -14083,7 +15578,8 @@
         "lemma":"cakās",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:312",
@@ -14136,7 +15632,8 @@
         "lemma":"aho",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:313",
@@ -14183,6 +15680,17 @@
         "unsandhied":"āluṇṭhataḥ",
         "lemma":"āluṇṭh",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -14242,6 +15750,26 @@
         "lemma":"adbhuta",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -14290,7 +15818,8 @@
         "lemma":"87",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:316",
@@ -14333,7 +15862,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:317",
@@ -14376,7 +15906,8 @@
         "lemma":"ghaṭay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:318",
@@ -14419,7 +15950,8 @@
         "lemma":"samiti",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:319",
@@ -14462,7 +15994,8 @@
         "lemma":"avatṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:320",
@@ -14525,7 +16058,8 @@
         "lemma":"idam",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:321",
@@ -14583,14 +16117,16 @@
         "lemma":"vṛtti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:322",
     "original":"gambhīrodāra-bhāvojjvala-rasa-madhura-prema-bhakti-praveśaḥ",
     "analyzed":"                        ",
     "folio":33,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:323",
@@ -14643,7 +16179,8 @@
         "lemma":"avatṛ",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:324",
@@ -14685,6 +16222,17 @@
         "unsandhied":"abhūt",
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -14734,7 +16282,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:326",
@@ -14776,6 +16325,17 @@
         "unsandhied":"vidhiḥ",
         "lemma":"vidhi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -14825,7 +16385,8 @@
         "lemma":"madhura",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:328",
@@ -14893,6 +16454,17 @@
         "lemma":"ambudhi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauḍa",
+        "lemma":"gauḍa",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -14946,6 +16518,26 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"puruṣottamaḥ",
+        "lemma":"puruṣottama",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"madhupateḥ",
+        "lemma":"madhupati",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -14974,7 +16566,8 @@
         "lemma":"nirīkṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:331",
@@ -15027,7 +16620,8 @@
         "lemma":"vaibhava",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:332",
@@ -15075,7 +16669,8 @@
         "lemma":"adhika",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:333",
@@ -15123,7 +16718,8 @@
         "lemma":"atula",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:334",
@@ -15170,6 +16766,17 @@
         "unsandhied":"caraṇa-",
         "lemma":"caraṇa",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"madana-gopāla",
+        "lemma":"madana gopāla",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
       }
     ]
   },
@@ -15219,7 +16826,8 @@
         "lemma":"tā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:336",
@@ -15272,7 +16880,8 @@
         "lemma":"ākṛti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:337",
@@ -15310,7 +16919,8 @@
         "lemma":"thūthūtkṛti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:338",
@@ -15352,6 +16962,17 @@
         "unsandhied":"nārambhitā",
         "lemma":"nārambhita",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -15401,7 +17022,8 @@
         "lemma":"adas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:340",
@@ -15448,6 +17070,17 @@
         "unsandhied":"de",
         "lemma":"da",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaure",
+        "lemma":"śauri",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -15497,7 +17130,8 @@
         "lemma":"bhū",
         "tag":"Tense=Future, Mood=Indicative, Formation=peri, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:342",
@@ -15545,7 +17179,8 @@
         "lemma":"hṛd",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:343",
@@ -15592,6 +17227,17 @@
         "unsandhied":"udabhūt",
         "lemma":"udbhū",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -15641,7 +17287,8 @@
         "lemma":"paṅkilī",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:345",
@@ -15689,7 +17336,8 @@
         "lemma":"sthalī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:346",
@@ -15737,7 +17385,8 @@
         "lemma":"aṃśuka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:347",
@@ -15785,6 +17434,26 @@
         "lemma":"rati",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -15792,7 +17461,8 @@
     "original":"sāndrānandojjvala-nava-rasa-prema-pīyūṣa-sindhoḥ",
     "analyzed":"             ",
     "folio":35,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:349",
@@ -15820,7 +17490,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:350",
@@ -15873,6 +17544,17 @@
         "lemma":"yaṣṭi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -15921,7 +17603,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:352",
@@ -15953,6 +17636,17 @@
         "unsandhied":"aravinde",
         "lemma":"aravinda",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -15987,7 +17681,8 @@
         "lemma":"rāśi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:354",
@@ -16020,7 +17715,8 @@
         "lemma":"akasmāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:355",
@@ -16057,6 +17753,17 @@
         "unsandhied":"(88",
         "lemma":"88",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -16111,7 +17818,8 @@
         "lemma":"kaṅkaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:357",
@@ -16154,7 +17862,8 @@
         "lemma":"nūpura",
         "tag":"Case=Accusative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:358",
@@ -16197,7 +17906,8 @@
         "lemma":"sraga",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:359",
@@ -16245,7 +17955,8 @@
         "lemma":"nāman",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:360",
@@ -16278,7 +17989,8 @@
         "lemma":"kāma",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:361",
@@ -16311,7 +18023,8 @@
         "lemma":"kavalīkṛ",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:362",
@@ -16334,7 +18047,8 @@
         "lemma":"nirāśraya",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:363",
@@ -16372,7 +18086,8 @@
         "lemma":"avalamba",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:364",
@@ -16425,7 +18140,8 @@
         "lemma":"chaṭā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:365",
@@ -16468,7 +18184,8 @@
         "lemma":"chavi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:366",
@@ -16521,7 +18238,8 @@
         "lemma":"alpay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:367",
@@ -16574,7 +18292,8 @@
         "lemma":"dhā",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:368",
@@ -16617,7 +18336,8 @@
         "lemma":"mūrch",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:369",
@@ -16660,7 +18380,8 @@
         "lemma":"nṛt",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:370",
@@ -16703,7 +18424,8 @@
         "lemma":"rava",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:371",
@@ -16745,6 +18467,26 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -16799,7 +18541,8 @@
         "lemma":"atha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:373",
@@ -16847,7 +18590,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:374",
@@ -16895,7 +18639,8 @@
         "lemma":"aho",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:375",
@@ -16938,7 +18683,8 @@
         "lemma":"bhagavant",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:376",
@@ -16981,7 +18727,8 @@
         "lemma":"puṣpāy",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:377",
@@ -17024,7 +18771,8 @@
         "lemma":"daṃṣṭrāy",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:378",
@@ -17077,6 +18825,26 @@
         "lemma":"kīṭāy",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vidhi",
+        "lemma":"vidhi",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mahā-indra",
+        "lemma":"mahat indra",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -17125,6 +18893,17 @@
         "lemma":"stu",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -17168,7 +18947,8 @@
         "lemma":"dṛś",
         "tag":"Case=Genitive, Gender=Feminine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:381",
@@ -17211,7 +18991,8 @@
         "lemma":"prahasana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:382",
@@ -17254,7 +19035,8 @@
         "lemma":"tanu",
         "tag":"Case=Accusative, Gender=Feminine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:383",
@@ -17297,6 +19079,17 @@
         "lemma":"kapaṭa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"harim",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -17329,6 +19122,17 @@
         "unsandhied":"aravinde",
         "lemma":"aravinda",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -17363,7 +19167,8 @@
         "lemma":"īśa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:386",
@@ -17401,7 +19206,8 @@
         "lemma":"veśa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:387",
@@ -17434,7 +19240,8 @@
         "lemma":"cetas",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:388",
@@ -17487,7 +19294,8 @@
         "lemma":"nānāvidha",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:389",
@@ -17540,7 +19348,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:390",
@@ -17563,7 +19372,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:391",
@@ -17616,7 +19426,8 @@
         "lemma":"prārthay",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:392",
@@ -17659,7 +19470,8 @@
         "lemma":"projjvala",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:393",
@@ -17707,7 +19519,8 @@
         "lemma":"suparveḍita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:394",
@@ -17764,6 +19577,17 @@
         "unsandhied":"vaiṣṇavān",
         "lemma":"vaiṣṇava",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -17823,6 +19647,17 @@
         "lemma":"stu",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -17876,7 +19711,8 @@
         "lemma":"kaṇṭaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:397",
@@ -17934,7 +19770,8 @@
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:398",
@@ -17982,7 +19819,8 @@
         "lemma":"guhā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:399",
@@ -18040,7 +19878,8 @@
         "lemma":"pradīpa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:400",
@@ -18053,7 +19892,8 @@
         "lemma":"eva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:401",
@@ -18101,7 +19941,8 @@
         "lemma":"hṛt",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:402",
@@ -18154,7 +19995,8 @@
         "lemma":"dyuti",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:403",
@@ -18197,7 +20039,8 @@
         "lemma":"adbhuta",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:404",
@@ -18240,7 +20083,8 @@
         "lemma":"karuṇā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:405",
@@ -18283,7 +20127,8 @@
         "lemma":"prādurbhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:406",
@@ -18321,7 +20166,8 @@
         "lemma":"maya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:407",
@@ -18368,6 +20214,17 @@
         "unsandhied":"ramate",
         "lemma":"ram",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vaikuṇṭhāt",
+        "lemma":"vaikuṇṭha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -18417,7 +20274,8 @@
         "lemma":"sāra",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:409",
@@ -18465,7 +20323,8 @@
         "lemma":"mauli",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:410",
@@ -18508,7 +20367,8 @@
         "lemma":"līlā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:411",
@@ -18555,6 +20415,26 @@
         "unsandhied":"candraḥ",
         "lemma":"candra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"madhuripuḥ",
+        "lemma":"madhuripu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -18604,7 +20484,8 @@
         "lemma":"tārkika",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:413",
@@ -18651,6 +20532,17 @@
         "unsandhied":"tu",
         "lemma":"tu",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -18700,7 +20592,8 @@
         "lemma":"veṇī",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:415",
@@ -18743,14 +20636,16 @@
         "lemma":"nabhas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:416",
     "original":"candra-jyotir udāra-sundara-kaṭi-vyālola-śoṇāmbaraḥ",
     "analyzed":"                   ",
     "folio":42,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:417",
@@ -18798,7 +20693,8 @@
         "lemma":"nṛt",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:418",
@@ -18856,7 +20752,8 @@
         "lemma":"yaśas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:419",
@@ -18909,7 +20806,8 @@
         "lemma":"dhik",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:420",
@@ -18942,7 +20840,8 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:421",
@@ -18980,7 +20879,8 @@
         "lemma":"dhik",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:422",
@@ -19028,6 +20928,17 @@
         "lemma":"pati",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -19071,7 +20982,8 @@
         "lemma":"ās",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:424",
@@ -19124,7 +21036,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:425",
@@ -19177,7 +21090,8 @@
         "lemma":"uddhan",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:426",
@@ -19235,6 +21149,17 @@
         "lemma":"nṛt",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -19278,7 +21203,8 @@
         "lemma":"haṭha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:428",
@@ -19321,7 +21247,8 @@
         "lemma":"bala",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:429",
@@ -19364,7 +21291,8 @@
         "lemma":"aniśam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:430",
@@ -19412,7 +21340,8 @@
         "lemma":"chaṭā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:431",
@@ -19445,7 +21374,8 @@
         "lemma":"koṭi",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:432",
@@ -19478,7 +21408,8 @@
         "lemma":"koṭi",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:433",
@@ -19506,7 +21437,8 @@
         "lemma":"bhāj",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:434",
@@ -19544,7 +21476,8 @@
         "lemma":"lābha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:435",
@@ -19587,7 +21520,8 @@
         "lemma":"nidhi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:436",
@@ -19635,6 +21569,26 @@
         "lemma":"caraṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"īśa",
+        "lemma":"īśa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -19678,7 +21632,8 @@
         "lemma":"śaraṇa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:438",
@@ -19726,7 +21681,8 @@
         "lemma":"kṛtin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:439",
@@ -19763,6 +21719,17 @@
         "unsandhied":"uṭṭaṅkitam",
         "lemma":"uṭṭaṅkay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāgavatasya",
+        "lemma":"bhāgavata",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -19811,6 +21778,17 @@
         "unsandhied":"yat",
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vaiyāsakinā",
+        "lemma":"vaiyāsaki",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -19870,6 +21848,17 @@
         "lemma":"bhājana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -19917,6 +21906,17 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -19971,7 +21971,8 @@
         "lemma":"vīkṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:444",
@@ -20029,14 +22030,16 @@
         "lemma":"prabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:445",
     "original":"sadyo yaḥ śravaṇekṣaṇa-praṇamana-dhyānādinā durlabhaṃ",
     "analyzed":"sadyas yaḥ śravaṇa īkṣaṇa praṇamana dhyāna ādinā durlabham ",
     "folio":45,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:446",
@@ -20094,6 +22097,17 @@
         "lemma":"gati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gauraḥ",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -20141,6 +22155,17 @@
         "unsandhied":"lebhire",
         "lemma":"labh",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"uddhava",
+        "lemma":"uddhava",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -20200,6 +22225,26 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dāma",
+        "lemma":"dāman",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vraja",
+        "lemma":"vraja",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -20242,6 +22287,17 @@
         "unsandhied":"ambhonidhim",
         "lemma":"ambhonidhi",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rādhā",
+        "lemma":"rādhā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -20291,6 +22347,17 @@
         "lemma":"sampad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -20339,7 +22406,8 @@
         "lemma":"yukti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:452",
@@ -20397,7 +22465,8 @@
         "lemma":"jana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:453",
@@ -20445,7 +22514,8 @@
         "lemma":"punar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:454",
@@ -20503,6 +22573,17 @@
         "lemma":"nirdhāray",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hari",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -20551,7 +22632,8 @@
         "lemma":"saṃśaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:456",
@@ -20604,7 +22686,8 @@
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:457",
@@ -20651,6 +22734,17 @@
         "unsandhied":"varaiḥ",
         "lemma":"vara",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vaikuṇṭha",
+        "lemma":"vaikuṇṭha",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -20700,6 +22794,17 @@
         "lemma":"mukha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vakra-īśvara",
+        "lemma":"vakra īśvara",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -20748,7 +22853,8 @@
         "lemma":"vivaśin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:460",
@@ -20795,6 +22901,17 @@
         "unsandhied":"praṇayatu",
         "lemma":"praṇī",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauram",
+        "lemma":"gaura",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -20854,7 +22971,8 @@
         "lemma":"itas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:462",
@@ -20906,6 +23024,17 @@
         "unsandhied":"maṇḍale",
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -20975,7 +23104,8 @@
         "lemma":"āśrama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:464",
@@ -21043,14 +23173,16 @@
         "lemma":"47",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:465",
     "original":"viśvaṃ mahā-praṇaya-sīdhu-sudhā-rasaika-",
     "analyzed":"              ",
     "folio":47,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:466",
@@ -21083,14 +23215,16 @@
         "lemma":"nimajjay",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:467",
     "original":"gaurāṅga-candra-nakha-candra-maṇi-cchaṭāyāḥ",
     "analyzed":"              ",
     "folio":47,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:468",
@@ -21123,7 +23257,8 @@
         "lemma":"smṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:469",
@@ -21171,6 +23306,17 @@
         "lemma":"anubhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -21209,7 +23355,8 @@
         "lemma":"manoratha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:471",
@@ -21242,7 +23389,8 @@
         "lemma":"nipat",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:472",
@@ -21285,7 +23433,8 @@
         "lemma":"brū",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:473",
@@ -21323,7 +23472,8 @@
         "lemma":"dūrāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:474",
@@ -21360,6 +23510,35 @@
         "unsandhied":"anurāgam",
         "lemma":"anurāga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"aṅga",
+        "lemma":"aṅga",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"candra",
+        "lemma":"candra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -21404,7 +23583,8 @@
         "lemma":"durlabha",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:476",
@@ -21452,7 +23632,8 @@
         "lemma":"sura",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:477",
@@ -21510,7 +23691,8 @@
         "lemma":"vapus",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:478",
@@ -21562,6 +23744,17 @@
         "unsandhied":"mama",
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura-candrāt",
+        "lemma":"gaura candra",
+        "type":"PERSON",
+        "words":[
+          6,
+          8
+        ]
       }
     ]
   },
@@ -21616,7 +23809,8 @@
         "lemma":"durlabha",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:480",
@@ -21658,6 +23852,26 @@
         "unsandhied":"durlabhaḥ",
         "lemma":"durlabha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauracandra",
+        "lemma":"gauracandra",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vaikuṇṭhe",
+        "lemma":"vaikuṇṭha",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -21712,7 +23926,8 @@
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:482",
@@ -21780,6 +23995,17 @@
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hareḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -21833,7 +24059,8 @@
         "lemma":"alaṃkṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:484",
@@ -21886,7 +24113,8 @@
         "lemma":"utsava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:485",
@@ -21914,14 +24142,16 @@
         "lemma":"pūray",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:486",
     "original":"gauracandra-karuṇā-mahārṇavaḥ \/",
     "analyzed":"            ",
     "folio":49,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:487",
@@ -21959,7 +24189,8 @@
         "lemma":"mahat",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:488",
@@ -21992,7 +24223,8 @@
         "lemma":"adbhuta",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:489",
@@ -22030,7 +24262,8 @@
         "lemma":"varga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:490",
@@ -22073,7 +24306,8 @@
         "lemma":"rudh",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:491",
@@ -22121,7 +24355,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:492",
@@ -22164,6 +24399,17 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -22201,6 +24447,26 @@
         "unsandhied":"vṛndāvanam",
         "lemma":"vṛndāvana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tanayā",
+        "lemma":"tanayā",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vṛndāvanam",
+        "lemma":"vṛndāvana",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -22245,7 +24511,8 @@
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:495",
@@ -22288,7 +24555,8 @@
         "lemma":"vāsas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:496",
@@ -22336,7 +24604,8 @@
         "lemma":"gati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:497",
@@ -22394,7 +24663,8 @@
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:498",
@@ -22447,7 +24717,8 @@
         "lemma":"koṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:499",
@@ -22525,7 +24796,8 @@
         "lemma":"ās",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:500",
@@ -22573,6 +24845,17 @@
         "lemma":"bhāj",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanyacandra",
+        "lemma":"caitanyacandra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -22600,6 +24883,17 @@
         "unsandhied":"aravindam",
         "lemma":"aravinda",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -22634,7 +24928,8 @@
         "lemma":"pṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:503",
@@ -22662,7 +24957,8 @@
         "lemma":"vicitra",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:504",
@@ -22695,7 +24991,8 @@
         "lemma":"ādya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:505",
@@ -22723,7 +25020,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:506",
@@ -22746,7 +25044,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:507",
@@ -22768,6 +25067,17 @@
         "unsandhied":"ambhoja-",
         "lemma":"ambhoja",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -22797,7 +25107,8 @@
         "lemma":"kutas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:509",
@@ -22840,7 +25151,8 @@
         "lemma":"bhūmi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:510",
@@ -22873,7 +25185,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:511",
@@ -22916,7 +25229,8 @@
         "lemma":"bīja",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:512",
@@ -22948,6 +25262,17 @@
         "unsandhied":"karomi",
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauracandra",
+        "lemma":"gauracandra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -22992,7 +25317,8 @@
         "lemma":"vaibhava",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:514",
@@ -23050,6 +25376,17 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -23103,6 +25440,26 @@
         "lemma":"prabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"īśa",
+        "lemma":"īśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -23146,7 +25503,8 @@
         "lemma":"bhū",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:517",
@@ -23184,7 +25542,8 @@
         "lemma":"pracch",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:518",
@@ -23222,7 +25581,8 @@
         "lemma":"buddhi",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:519",
@@ -23255,7 +25615,8 @@
         "lemma":"bhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:520",
@@ -23292,6 +25653,26 @@
         "unsandhied":"prasīdatu",
         "lemma":"prasad",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaura",
+        "lemma":"gaura",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -23336,7 +25717,8 @@
         "lemma":"vai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:522",
@@ -23383,6 +25765,17 @@
         "unsandhied":"muhur",
         "lemma":"muhur",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"purandara",
+        "lemma":"puraṃdara",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -23437,6 +25830,17 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"advaita-candra",
+        "lemma":"advaita candra",
+        "type":"PERSON",
+        "words":[
+          6,
+          8
+        ]
+      }
     ]
   },
   {
@@ -23490,7 +25894,8 @@
         "lemma":"utsava",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:525",
@@ -23522,6 +25927,17 @@
         "unsandhied":"sāgare",
         "lemma":"sāgara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gauracandre",
+        "lemma":"gauracandra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -23571,7 +25987,8 @@
         "lemma":"sāgara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:527",
@@ -23609,7 +26026,8 @@
         "lemma":"sāgara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:528",
@@ -23657,7 +26075,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:529",
@@ -23694,6 +26113,17 @@
         "unsandhied":"saṃsevatām",
         "lemma":"saṃsev",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gītā-bhāgavatam",
+        "lemma":"gītā bhāgavata",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -23738,7 +26168,8 @@
         "lemma":"pratyaham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:531",
@@ -23786,7 +26217,8 @@
         "lemma":"bhūṣāṅkara",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:532",
@@ -23839,6 +26271,17 @@
         "lemma":"vinā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śacī-suta",
+        "lemma":"śacī suta",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
+      }
     ]
   },
   {
@@ -23882,7 +26325,8 @@
         "lemma":"prabhu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:534",
@@ -23935,6 +26379,17 @@
         "lemma":"kīṭaka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -23982,6 +26437,17 @@
         "unsandhied":"arthinaḥ",
         "lemma":"arthin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -24031,28 +26497,32 @@
         "lemma":"97",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:537",
     "original":"mādyat-koṭi-mṛgendra-huṅkṛti-ravas tigmāṃśu-koṭi-cchaviḥ",
     "analyzed":"mādyat koṭi mṛgendra huṅkṛti ravaḥ tigmāṃśu koṭi chaviḥ ",
     "folio":54,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:538",
     "original":"koṭīndūdbhava-śītalo gati-jita-pronmatta-koṭi-dvipaḥ \/",
     "analyzed":"                        ",
     "folio":54,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:539",
     "original":"nāmnā duṣkṛta-koṭi-niṣkṛti-karo brahmādi-koḍīśvaraḥ",
     "analyzed":"                        ",
     "folio":54,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:540",
@@ -24065,7 +26535,8 @@
         "lemma":"viji",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:541",
@@ -24113,7 +26584,8 @@
         "lemma":"pūrva",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:542",
@@ -24171,7 +26643,8 @@
         "lemma":"viśva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:543",
@@ -24209,7 +26682,8 @@
         "lemma":"vat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:544",
@@ -24262,7 +26736,8 @@
         "lemma":"vikāśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:545",
@@ -24300,7 +26775,8 @@
         "lemma":"prakāśa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:546",
@@ -24338,7 +26814,8 @@
         "lemma":"141",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:547",
@@ -24376,7 +26853,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:548",
@@ -24414,7 +26892,8 @@
         "lemma":"ced",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:549",
@@ -24452,7 +26931,8 @@
         "lemma":"vṛtti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:550",
@@ -24484,6 +26964,17 @@
         "unsandhied":"prayātu",
         "lemma":"prayā",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitanya",
+        "lemma":"caitanya",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -24523,7 +27014,8 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR14_caitcanu:552",
@@ -24561,6 +27053,7 @@
         "lemma":"uttama",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
