@@ -15,6 +15,17 @@
         "lemma":"upaniṣad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"skanda-upaniṣad",
+        "lemma":"skanda upaniṣad",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -98,7 +109,8 @@
         "lemma":"vijṛmbh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_skandopanisad:2",
@@ -206,7 +218,8 @@
         "lemma":"śānti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_skandopanisad:3",
@@ -289,6 +302,35 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"acyutaḥ",
+        "lemma":"acyuta",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"mahādeva",
+        "lemma":"mahādeva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -361,6 +403,17 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -455,7 +508,8 @@
         "lemma":"vinaś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_skandopanisad:6",
@@ -547,6 +601,35 @@
         "unsandhied":"mahāhariḥ",
         "lemma":"mahāhari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ucyutaḥ",
+        "lemma":"ucyuta",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"mahādevaḥ",
+        "lemma":"mahādeva",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"mahāhariḥ",
+        "lemma":"mahāhari",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
       }
     ]
   },
@@ -646,7 +729,8 @@
         "lemma":"saṃśaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_skandopanisad:8",
@@ -729,6 +813,35 @@
         "lemma":"taṇḍula",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -807,6 +920,26 @@
         "lemma":"sadāśiva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sadāśivaḥ",
+        "lemma":"sadāśiva",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"sadāśivaḥ",
+        "lemma":"sadāśiva",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -879,6 +1012,80 @@
         "unsandhied":"śivaḥ",
         "lemma":"śiva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivāya",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"viṣṇave",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śivasya",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -968,6 +1175,44 @@
         "lemma":"āyus",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -1050,6 +1295,35 @@
         "unsandhied":"śivaḥ",
         "lemma":"śiva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"keśavayoḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -1154,7 +1428,8 @@
         "lemma":"nigraha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_skandopanisad:14",
@@ -1272,7 +1547,8 @@
         "lemma":"āp",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_skandopanisad:15",
@@ -1405,6 +1681,44 @@
         "lemma":"vijñā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viriñci",
+        "lemma":"viriñci",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"nārāyaṇa",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"śaṅkara",
+        "lemma":"śaṃkara",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"nṛsiṃha",
+        "lemma":"nṛsiṃha",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -1467,6 +1781,17 @@
         "unsandhied":"ātatam",
         "lemma":"ātan",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -1581,6 +1906,17 @@
         "lemma":"upaniṣad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -1613,6 +1949,17 @@
         "unsandhied":"samāptā",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"skanda-upaniṣad",
+        "lemma":"skanda upaniṣad",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   }

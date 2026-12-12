@@ -4,7 +4,8 @@
     "original":"kalisantaraṇopaniṣat",
     "analyzed":"    ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:1",
@@ -42,7 +43,8 @@
         "lemma":"goṣpadāy",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:2",
@@ -89,6 +91,17 @@
         "unsandhied":"āśraye",
         "lemma":"āśri",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -193,7 +206,8 @@
         "lemma":"śānti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:4",
@@ -346,6 +360,53 @@
         "lemma":"kali",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"dvāpara",
+        "lemma":"dvāpara",
+        "type":"DATE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"nāradaḥ",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kalim",
+        "lemma":"kali",
+        "type":"DATE",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"brahmā",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -409,6 +470,26 @@
         "lemma":"hiraṇyagarbha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāradaḥ",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"hiraṇyagarbhaḥ",
+        "lemma":"hiraṇyagarbha",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -456,6 +537,80 @@
         "unsandhied":"hare",
         "lemma":"hari",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -505,6 +660,80 @@
         "lemma":"hari",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"hare",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -543,7 +772,8 @@
         "lemma":"nāśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:9",
@@ -586,7 +816,8 @@
         "lemma":"dṛś",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:10",
@@ -679,7 +910,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:11",
@@ -837,6 +1069,17 @@
         "lemma":"idam",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāradaḥ",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -915,7 +1158,8 @@
         "lemma":"upaniṣad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV05_ilx_ws_kalisantaranopanisat:13",
@@ -1018,6 +1262,7 @@
         "lemma":"śānti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
