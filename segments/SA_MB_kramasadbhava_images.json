@@ -20,6 +20,26 @@
         "lemma":"Dyczkowski",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kramasadbhaava",
+        "lemma":"kramasadbhaava",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"Dyczkowski",
+        "lemma":"Dyczkowski",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -33,14 +53,16 @@
         "lemma":"copyright",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_kramasadbhava_images:2",
     "original":"Manuscriptnumber: 1-76 \"Saivatantra 144",
     "analyzed":"manuscript number ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_kramasadbhava_images:3",
@@ -53,7 +75,8 @@
         "lemma":"number",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_kramasadbhava_images:4",
@@ -76,7 +99,8 @@
         "lemma":"leave",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_kramasadbhava_images:5",
@@ -89,14 +113,16 @@
         "lemma":"size",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_kramasadbhava_images:6",
     "original":"Script Nw",
     "analyzed":"script nw ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_kramasadbhava_images:7",
@@ -108,6 +134,17 @@
         "unsandhied":"paper",
         "lemma":"pā",
         "tag":"Tense=Present, Mood=Optative, Person=2, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"paper",
+        "lemma":"pā",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   }

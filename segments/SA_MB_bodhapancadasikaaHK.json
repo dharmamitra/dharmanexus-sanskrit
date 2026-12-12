@@ -4,7 +4,8 @@
     "original":"Muktabodha E-text in UTF-8",
     "analyzed":"muktabodha etext in utf",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:1",
@@ -207,7 +208,8 @@
         "lemma":"",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:2",
@@ -229,6 +231,17 @@
         "unsandhied":"bodhapañcadaśikā",
         "lemma":"bodhapañcadaśikā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bodhapañcadaśikā",
+        "lemma":"bodhapañcadaśikā",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -263,6 +276,26 @@
         "lemma":"harabhaṭṭaśāstrī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bodhapañcadaśikā",
+        "lemma":"bodhapañcadaśikā",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"harabhaṭṭaśāstrī",
+        "lemma":"harabhaṭṭaśāstrī",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -281,6 +314,17 @@
         "lemma":"abhinavagupta",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":": abhinavagupta",
+        "lemma":"abhinavagupta",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -288,7 +332,8 @@
     "original":"Editor : zadoo jagaddhar",
     "analyzed":"editoḥ jagat har ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:6",
@@ -316,7 +361,8 @@
         "lemma":"studies",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:7",
@@ -329,14 +375,16 @@
         "lemma":"add",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:8",
     "original":"Revision 0: Sept. 18, 2011",
     "analyzed":"revision ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:9",
@@ -404,7 +452,8 @@
         "lemma":"fl",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:10",
@@ -422,7 +471,8 @@
         "lemma":"year",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:11",
@@ -440,7 +490,8 @@
         "lemma":"citi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:12",
@@ -458,14 +509,16 @@
         "lemma":"country",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:13",
     "original":"śrībodhapañcadaśikā",
     "analyzed":"         ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:14",
@@ -503,6 +556,17 @@
         "lemma":"viracay",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"abhinavagupta",
+        "lemma":"abhinavagupta",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -525,6 +589,17 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇeśāya",
+        "lemma":"gaṇeśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -553,6 +628,17 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śāradā-ambāyai",
+        "lemma":"śāradā ambā",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -607,6 +693,17 @@
         "lemma":"śrīmat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -634,6 +731,26 @@
         "unsandhied":"ākhya",
         "lemma":"ākhyā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-māheśvaraḥ",
+        "lemma":"mahat māheśvara",
+        "type":"SCHOOL",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"abhinavagupta",
+        "lemma":"abhinavagupta",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -683,7 +800,8 @@
         "lemma":"avagāh",
         "tag":"Case=Locative, Gender=Neuter, Number=Plural, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:20",
@@ -716,7 +834,8 @@
         "lemma":"śiṣya",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:21",
@@ -749,7 +868,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:22",
@@ -791,6 +911,17 @@
         "unsandhied":"pañcadaśabhiḥ",
         "lemma":"pañcadaśan",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"trika",
+        "lemma":"trika",
+        "type":"SCHOOL",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -840,7 +971,8 @@
         "lemma":"ādau",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:24",
@@ -853,7 +985,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:25",
@@ -871,7 +1004,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:26",
@@ -944,7 +1078,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:27",
@@ -972,7 +1107,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:28",
@@ -1030,6 +1166,17 @@
         "lemma":"sva",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1073,7 +1220,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:30",
@@ -1136,7 +1284,8 @@
         "lemma":"nahi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:31",
@@ -1184,7 +1333,8 @@
         "lemma":"śruti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:32",
@@ -1222,7 +1372,8 @@
         "lemma":"tejas",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:33",
@@ -1280,7 +1431,8 @@
         "lemma":"rūpa",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:34",
@@ -1328,7 +1480,8 @@
         "lemma":"anuprāṇaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:35",
@@ -1386,7 +1539,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:36",
@@ -1434,7 +1588,8 @@
         "lemma":"upayā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:37",
@@ -1447,7 +1602,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:38",
@@ -1515,7 +1671,8 @@
         "lemma":"jan",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:39",
@@ -1573,7 +1730,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:40",
@@ -1626,7 +1784,8 @@
         "lemma":"rūpa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:41",
@@ -1674,7 +1833,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:42",
@@ -1727,7 +1887,8 @@
         "lemma":"katham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:43",
@@ -1770,7 +1931,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:44",
@@ -1838,7 +2000,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:45",
@@ -1866,7 +2029,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:46",
@@ -1934,7 +2098,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:47",
@@ -1987,7 +2152,8 @@
         "lemma":"mahas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:48",
@@ -2035,7 +2201,8 @@
         "lemma":"prakāś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:49",
@@ -2057,6 +2224,17 @@
         "unsandhied":"gītāsu",
         "lemma":"gītā",
         "tag":"Case=Locative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gītāsu",
+        "lemma":"gītā",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -2121,7 +2299,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:51",
@@ -2154,7 +2333,8 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:52",
@@ -2197,7 +2377,8 @@
         "lemma":"anyathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:53",
@@ -2250,6 +2431,17 @@
         "lemma":"asat",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khapuppa",
+        "lemma":"khapuppa",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2288,7 +2480,8 @@
         "lemma":"viśvatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:55",
@@ -2356,7 +2549,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:56",
@@ -2419,7 +2613,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:57",
@@ -2462,7 +2657,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:58",
@@ -2510,6 +2706,17 @@
         "lemma":"bhāva",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2533,7 +2740,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:60",
@@ -2586,7 +2794,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:61",
@@ -2624,7 +2833,8 @@
         "lemma":"maya",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:62",
@@ -2672,7 +2882,8 @@
         "lemma":"paramārtha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:63",
@@ -2714,6 +2925,17 @@
         "unsandhied":"antānām",
         "lemma":"anta",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2758,14 +2980,16 @@
         "lemma":"ubhaya",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:65",
     "original":"prāhyagrāhakarūpāṇāṃ sphurattātmānuttaraprakāśavapuḥ",
     "analyzed":"                  ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:66",
@@ -2783,7 +3007,8 @@
         "lemma":"anyathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:67",
@@ -2796,7 +3021,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:68",
@@ -2849,7 +3075,8 @@
         "lemma":"813",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:69",
@@ -2912,7 +3139,8 @@
         "lemma":"prakāś",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:70",
@@ -2960,7 +3188,8 @@
         "lemma":"svātantrya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:71",
@@ -3028,7 +3257,8 @@
         "lemma":"bhitti",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:72",
@@ -3081,7 +3311,8 @@
         "lemma":"vighaṭ",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:73",
@@ -3109,7 +3340,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:74",
@@ -3157,6 +3389,17 @@
         "lemma":"tva",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśvaraḥ",
+        "lemma":"maheśvara",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -3200,7 +3443,8 @@
         "lemma":"vat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:76",
@@ -3248,7 +3492,8 @@
         "lemma":"bhūmi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:77",
@@ -3286,7 +3531,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:78",
@@ -3308,6 +3554,17 @@
         "unsandhied":"īśvarapratyabhijñāyām",
         "lemma":"īśvarapratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"īśvarapratyabhijñāyām",
+        "lemma":"īśvarapratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3347,7 +3604,8 @@
         "lemma":"anurodha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:80",
@@ -3385,7 +3643,8 @@
         "lemma":"anubhū",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:81",
@@ -3398,7 +3657,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:82",
@@ -3451,7 +3711,8 @@
         "lemma":"svabhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:83",
@@ -3489,7 +3750,8 @@
         "lemma":"parisphuraṇa",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:84",
@@ -3547,7 +3809,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:85",
@@ -3610,7 +3873,8 @@
         "lemma":"maya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:86",
@@ -3643,7 +3907,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:87",
@@ -3706,7 +3971,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:88",
@@ -3718,6 +3984,17 @@
         "unsandhied":"maṅgalāyām",
         "lemma":"maṅgalā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maṅgalāyām",
+        "lemma":"maṅgalā",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3761,6 +4038,17 @@
         "unsandhied":"maheśvaraḥ",
         "lemma":"maheśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśvaraḥ",
+        "lemma":"maheśvara",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -3825,7 +4113,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:91",
@@ -3878,7 +4167,8 @@
         "lemma":"sthā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:92",
@@ -3916,7 +4206,8 @@
         "lemma":"viśeṣa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:93",
@@ -3938,6 +4229,17 @@
         "unsandhied":"īśvarapratyabhijñāyām",
         "lemma":"īśvarapratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"īśvarapratyabhijñāyām",
+        "lemma":"īśvarapratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -4007,7 +4309,8 @@
         "lemma":"iva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:95",
@@ -4035,7 +4338,8 @@
         "lemma":"prakāśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:96",
@@ -4048,7 +4352,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:97",
@@ -4111,6 +4416,17 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -4164,7 +4480,8 @@
         "lemma":"bhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:99",
@@ -4207,7 +4524,8 @@
         "lemma":"tadvat",
         "tag":"Case=Genitive, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:100",
@@ -4260,6 +4578,17 @@
         "lemma":"ātmabhāva",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -4283,7 +4612,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:102",
@@ -4326,7 +4656,8 @@
         "lemma":"vāñch",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:103",
@@ -4364,7 +4695,8 @@
         "lemma":"iva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:104",
@@ -4397,7 +4729,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:105",
@@ -4445,7 +4778,8 @@
         "lemma":"vilakṣaṇa",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:106",
@@ -4503,7 +4837,8 @@
         "lemma":"kadācid",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:107",
@@ -4566,7 +4901,8 @@
         "lemma":"sattā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:108",
@@ -4629,7 +4965,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:109",
@@ -4677,7 +5014,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:110",
@@ -4735,7 +5073,8 @@
         "lemma":"bheda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:111",
@@ -4768,7 +5107,8 @@
         "lemma":"iva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:112",
@@ -4821,7 +5161,8 @@
         "lemma":"śakti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:113",
@@ -4879,6 +5220,17 @@
         "lemma":"hi",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -4922,7 +5274,8 @@
         "lemma":"vināśa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:115",
@@ -4975,7 +5328,8 @@
         "lemma":"prasphur",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:116",
@@ -5017,6 +5371,17 @@
         "unsandhied":"abhinnā",
         "lemma":"abhinna",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -5081,7 +5446,8 @@
         "lemma":"āśaya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:118",
@@ -5123,6 +5489,17 @@
         "unsandhied":"nirdeśaḥ",
         "lemma":"nirdeśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivasūtreṣu",
+        "lemma":"śivasūtra",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -5172,7 +5549,8 @@
         "lemma":"anavarata",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:120",
@@ -5220,7 +5598,8 @@
         "lemma":"śakti",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:121",
@@ -5288,7 +5667,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:122",
@@ -5341,7 +5721,8 @@
         "lemma":"eka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:123",
@@ -5389,7 +5770,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:124",
@@ -5452,7 +5834,8 @@
         "lemma":"vivic",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, Tense=Present, VerbForm=Part, Voice=Passive"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:125",
@@ -5470,7 +5853,8 @@
         "lemma":"śakti",
         "tag":"Case=Locative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:126",
@@ -5483,7 +5867,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:127",
@@ -5501,7 +5886,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:128",
@@ -5569,7 +5955,8 @@
         "lemma":"1168",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:129",
@@ -5587,7 +5974,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:130",
@@ -5640,7 +6028,8 @@
         "lemma":"tena",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:131",
@@ -5683,7 +6072,8 @@
         "lemma":"vidhi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:132",
@@ -5741,7 +6131,8 @@
         "lemma":"paribhāṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:133",
@@ -5789,7 +6180,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:134",
@@ -5802,7 +6194,8 @@
         "lemma":"pratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:135",
@@ -5835,7 +6228,8 @@
         "lemma":"anyathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:136",
@@ -5883,7 +6277,8 @@
         "lemma":"upama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:137",
@@ -5936,7 +6331,8 @@
         "lemma":"bheda",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:138",
@@ -5954,7 +6350,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:139",
@@ -6007,7 +6404,8 @@
         "lemma":"uddiś",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:140",
@@ -6045,7 +6443,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:141",
@@ -6108,6 +6507,17 @@
         "lemma":"samagra",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavaḥ",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -6136,7 +6546,8 @@
         "lemma":"pratibimb",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:143",
@@ -6174,7 +6585,8 @@
         "lemma":"bhaṭṭāraka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:144",
@@ -6227,7 +6639,8 @@
         "lemma":"tā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:145",
@@ -6274,6 +6687,17 @@
         "unsandhied":"svarūpaḥ",
         "lemma":"svarūpa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavaḥ",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6333,6 +6757,17 @@
         "lemma":"śabda",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairava",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -6340,7 +6775,8 @@
     "original":"santatoccāraṇācchivaḥ || (vi0 bhai0 130)",
     "analyzed":"santata uccāraṇāt śivaḥ vi bhai ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:148",
@@ -6362,6 +6798,17 @@
         "unsandhied":"uktanītyā",
         "lemma":"uktanītī",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vijñānabhairava",
+        "lemma":"vijñānabhairava",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6410,6 +6857,17 @@
         "unsandhied":"vā",
         "lemma":"vā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairava",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6469,7 +6927,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:151",
@@ -6512,7 +6971,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:152",
@@ -6560,7 +7020,8 @@
         "lemma":"pāripūrṇya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:153",
@@ -6623,7 +7084,8 @@
         "lemma":"mahiman",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:154",
@@ -6686,6 +7148,17 @@
         "lemma":"vijṛmbhaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -6744,7 +7217,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:156",
@@ -6792,6 +7266,26 @@
         "lemma":"tantrāloka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairava",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"tantrāloke",
+        "lemma":"tantrāloka",
+        "type":"TEXT",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -6805,7 +7299,8 @@
         "lemma":"dṛś",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:158",
@@ -6818,7 +7313,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:159",
@@ -6871,7 +7367,8 @@
         "lemma":"punar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:160",
@@ -6929,7 +7426,8 @@
         "lemma":"punar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:161",
@@ -6982,7 +7480,8 @@
         "lemma":"vighaṭ",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:162",
@@ -7045,7 +7544,8 @@
         "lemma":"prāp",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:163",
@@ -7098,7 +7598,8 @@
         "lemma":"dyut",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:164",
@@ -7141,7 +7642,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:165",
@@ -7204,7 +7706,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:166",
@@ -7241,6 +7744,17 @@
         "unsandhied":"yaḥ",
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"triśiraḥśāstre",
+        "lemma":"triśiraḥśāstra",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -7305,7 +7819,8 @@
         "lemma":"ādi",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:168",
@@ -7343,7 +7858,8 @@
         "lemma":"samagra",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:169",
@@ -7401,7 +7917,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:170",
@@ -7434,7 +7951,8 @@
         "lemma":"sāpekṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:171",
@@ -7452,7 +7970,8 @@
         "lemma":"etad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:172",
@@ -7485,7 +8004,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:173",
@@ -7538,7 +8058,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:174",
@@ -7555,6 +8076,17 @@
         "unsandhied":"utpaladevaḥ",
         "lemma":"utpaladeva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"utpaladevaḥ",
+        "lemma":"utpaladeva",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -7609,7 +8141,8 @@
         "lemma":"tad",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:176",
@@ -7631,6 +8164,17 @@
         "unsandhied":"śūline",
         "lemma":"śūlin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śūline",
+        "lemma":"śūlin",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -7659,6 +8203,17 @@
         "unsandhied":"api",
         "lemma":"api",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaktisūtreṣu",
+        "lemma":"śaktisūtra",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -7703,7 +8258,8 @@
         "lemma":"2",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:179",
@@ -7731,7 +8287,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:180",
@@ -7784,7 +8341,8 @@
         "lemma":"racanā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:181",
@@ -7832,7 +8390,8 @@
         "lemma":"yoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:182",
@@ -7865,7 +8424,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:183",
@@ -7878,7 +8438,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:184",
@@ -7900,6 +8461,17 @@
         "unsandhied":"api",
         "lemma":"api",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aṇupratyabhijñāyām",
+        "lemma":"aṇupratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -7949,7 +8521,8 @@
         "lemma":"darśay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:186",
@@ -7987,7 +8560,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:187",
@@ -8030,7 +8604,8 @@
         "lemma":"katham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:188",
@@ -8072,6 +8647,17 @@
         "unsandhied":"āha",
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavasya",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -8136,7 +8722,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:190",
@@ -8184,7 +8771,8 @@
         "lemma":"adhika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:191",
@@ -8227,6 +8815,17 @@
         "lemma":"etad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairava",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -8255,7 +8854,8 @@
         "lemma":"ākhyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:193",
@@ -8318,7 +8918,8 @@
         "lemma":"abheda",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:194",
@@ -8361,7 +8962,8 @@
         "lemma":"sphur",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:195",
@@ -8419,7 +9021,8 @@
         "lemma":"viśva",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:196",
@@ -8467,7 +9070,8 @@
         "lemma":"vimarśana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:197",
@@ -8520,7 +9124,8 @@
         "lemma":"svātantrya",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:198",
@@ -8588,7 +9193,8 @@
         "lemma":"camatkṛti",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:199",
@@ -8641,7 +9247,8 @@
         "lemma":"pravṛt",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:200",
@@ -8669,7 +9276,8 @@
         "lemma":"āmarśana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:201",
@@ -8712,7 +9320,8 @@
         "lemma":"ape",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:202",
@@ -8765,7 +9374,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:203",
@@ -8777,6 +9387,17 @@
         "unsandhied":"pratyabhijñāyām",
         "lemma":"pratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pratyabhijñāyām",
+        "lemma":"pratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -8816,7 +9437,8 @@
         "lemma":"ātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:205",
@@ -8853,6 +9475,17 @@
         "unsandhied":"vyavahārayet",
         "lemma":"vyavahāray",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"īśa",
+        "lemma":"īśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -8922,7 +9555,8 @@
         "lemma":"yad",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:207",
@@ -8975,7 +9609,8 @@
         "lemma":"padārtha",
         "tag":"Case=Locative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:208",
@@ -9038,7 +9673,8 @@
         "lemma":"adhika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:209",
@@ -9081,7 +9717,8 @@
         "lemma":"abhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:210",
@@ -9128,6 +9765,17 @@
         "unsandhied":"adhikatayā",
         "lemma":"adhikatā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rudra",
+        "lemma":"rudra",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -9181,6 +9829,17 @@
         "unsandhied":"brahmadarśane",
         "lemma":"brahmadarśana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmadarśane",
+        "lemma":"brahmadarśana",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -9250,7 +9909,8 @@
         "lemma":"stha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:213",
@@ -9283,7 +9943,8 @@
         "lemma":"udara",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:214",
@@ -9296,7 +9957,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:215",
@@ -9344,7 +10006,8 @@
         "lemma":"evam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:216",
@@ -9397,7 +10060,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:217",
@@ -9430,7 +10094,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:218",
@@ -9493,7 +10158,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:219",
@@ -9546,7 +10212,8 @@
         "lemma":"vicitra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:220",
@@ -9579,7 +10246,8 @@
         "lemma":"vibhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:221",
@@ -9607,7 +10275,8 @@
         "lemma":"āruh",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:222",
@@ -9670,7 +10339,8 @@
         "lemma":"rūpa",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:223",
@@ -9728,7 +10398,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:224",
@@ -9766,7 +10437,8 @@
         "lemma":"avirata",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:225",
@@ -9819,7 +10491,8 @@
         "lemma":"udi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:226",
@@ -9867,7 +10540,8 @@
         "lemma":"utsuka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:227",
@@ -9905,7 +10579,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:228",
@@ -9953,7 +10628,8 @@
         "lemma":"sadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:229",
@@ -9986,7 +10662,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:230",
@@ -10004,7 +10681,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:231",
@@ -10047,7 +10725,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:232",
@@ -10085,7 +10764,8 @@
         "lemma":"aja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:233",
@@ -10133,7 +10813,8 @@
         "lemma":"parābhūmi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:234",
@@ -10181,7 +10862,8 @@
         "lemma":"ādi",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:235",
@@ -10224,7 +10906,8 @@
         "lemma":"paś",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:236",
@@ -10282,7 +10965,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:237",
@@ -10325,7 +11009,8 @@
         "lemma":"sūtraṇa",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:238",
@@ -10378,7 +11063,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:239",
@@ -10411,7 +11097,8 @@
         "lemma":"ābhās",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:240",
@@ -10464,7 +11151,8 @@
         "lemma":"bhā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:241",
@@ -10507,7 +11195,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:242",
@@ -10565,7 +11254,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:243",
@@ -10618,7 +11308,8 @@
         "lemma":"antareṇa",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:244",
@@ -10676,7 +11367,8 @@
         "lemma":"parijñā",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:245",
@@ -10734,7 +11426,8 @@
         "lemma":"ātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:246",
@@ -10792,7 +11485,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:247",
@@ -10805,7 +11499,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:248",
@@ -10868,7 +11563,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:249",
@@ -10926,7 +11622,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:250",
@@ -10964,7 +11661,8 @@
         "lemma":"tena",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:251",
@@ -11007,7 +11705,8 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:252",
@@ -11075,7 +11774,8 @@
         "lemma":"akrama",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:253",
@@ -11123,7 +11823,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:254",
@@ -11176,7 +11877,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:255",
@@ -11214,7 +11916,8 @@
         "lemma":"saṃhāra",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:256",
@@ -11272,7 +11975,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:257",
@@ -11320,7 +12024,8 @@
         "lemma":"māhātmya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:258",
@@ -11363,14 +12068,16 @@
         "lemma":"nikhila",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:259",
     "original":"prameyajātaṃ sṛṣṭikālyādyupārohaṇena prollāsayan paripāṭyā",
     "analyzed":"                                             ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:260",
@@ -11408,7 +12115,8 @@
         "lemma":"viśram",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:261",
@@ -11466,7 +12174,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:262",
@@ -11509,7 +12218,8 @@
         "lemma":"autsukya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:263",
@@ -11527,7 +12237,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:264",
@@ -11580,7 +12291,8 @@
         "lemma":"bhūmikā",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:265",
@@ -11638,6 +12350,26 @@
         "lemma":"api",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivasya",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kṣemarājaḥ",
+        "lemma":"kṣemarāja",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -11691,7 +12423,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:267",
@@ -11709,7 +12442,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:268",
@@ -11727,7 +12461,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:269",
@@ -11785,7 +12520,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:270",
@@ -11823,7 +12559,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:271",
@@ -11871,7 +12608,8 @@
         "lemma":"abhinna",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:272",
@@ -11909,7 +12647,8 @@
         "lemma":"ātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:273",
@@ -11951,6 +12690,17 @@
         "unsandhied":"sadāśive",
         "lemma":"sadāśiva",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sadāśive",
+        "lemma":"sadāśiva",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -11995,7 +12745,8 @@
         "lemma":"nyāya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:275",
@@ -12048,7 +12799,8 @@
         "lemma":"bheda",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:276",
@@ -12111,7 +12863,8 @@
         "lemma":"ātman",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:277",
@@ -12164,7 +12917,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:278",
@@ -12222,7 +12976,8 @@
         "lemma":"svācchandya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:279",
@@ -12255,7 +13010,8 @@
         "lemma":"antarbhū",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:280",
@@ -12298,7 +13054,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:281",
@@ -12311,7 +13068,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:282",
@@ -12349,7 +13107,8 @@
         "lemma":"aiśvarya",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:283",
@@ -12407,7 +13166,8 @@
         "lemma":"prasara",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:284",
@@ -12470,7 +13230,8 @@
         "lemma":"ātman",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:285",
@@ -12498,7 +13259,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:286",
@@ -12536,7 +13298,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:287",
@@ -12579,7 +13342,8 @@
         "lemma":"rūpaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:288",
@@ -12627,7 +13391,8 @@
         "lemma":"asāmarthya",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:289",
@@ -12685,7 +13450,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:290",
@@ -12723,6 +13489,17 @@
         "lemma":"pratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pratyabhijñāyāma",
+        "lemma":"pratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -12730,7 +13507,8 @@
     "original":"citiḥ pratyavamarśātmā parāvāksvarasoditā |",
     "analyzed":"                      ",
     "folio":30,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:292",
@@ -12768,7 +13546,8 @@
         "lemma":"paramātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:293",
@@ -12836,7 +13615,8 @@
         "lemma":"tā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:294",
@@ -12859,7 +13639,8 @@
         "lemma":"parameṣṭhin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:295",
@@ -12907,7 +13688,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:296",
@@ -12949,6 +13731,26 @@
         "unsandhied":"kārye",
         "lemma":"kārya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"viṣṇava",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -13008,7 +13810,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:298",
@@ -13056,7 +13859,8 @@
         "lemma":"maya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:299",
@@ -13098,6 +13902,17 @@
         "unsandhied":"pratyabhijñāyām",
         "lemma":"pratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pratyabhijñāyām",
+        "lemma":"pratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -13167,7 +13982,8 @@
         "lemma":"tad",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:301",
@@ -13195,7 +14011,8 @@
         "lemma":"vilakṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:302",
@@ -13228,7 +14045,8 @@
         "lemma":"bodha",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:303",
@@ -13291,7 +14109,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:304",
@@ -13349,7 +14168,8 @@
         "lemma":"āśaṅk",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:305",
@@ -13377,7 +14197,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:306",
@@ -13415,7 +14236,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:307",
@@ -13443,7 +14265,8 @@
         "lemma":"parimā",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:308",
@@ -13486,7 +14309,8 @@
         "lemma":"abhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:309",
@@ -13544,7 +14368,8 @@
         "lemma":"para",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:310",
@@ -13597,7 +14422,8 @@
         "lemma":"anupapatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:311",
@@ -13610,7 +14436,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:312",
@@ -13663,14 +14490,16 @@
         "lemma":"paricchid",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:313",
     "original":"pratiyogivyavacchedena aghaṭādvyavacchinno ghaṭa",
     "analyzed":"            ",
     "folio":32,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:314",
@@ -13733,7 +14562,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:315",
@@ -13801,7 +14631,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:316",
@@ -13854,7 +14685,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:317",
@@ -13902,7 +14734,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:318",
@@ -13955,7 +14788,8 @@
         "lemma":"tasmāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:319",
@@ -13998,7 +14832,8 @@
         "lemma":"prakāśa",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:320",
@@ -14031,7 +14866,8 @@
         "lemma":"bodhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:321",
@@ -14094,7 +14930,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:322",
@@ -14137,7 +14974,8 @@
         "lemma":"svabhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:323",
@@ -14190,7 +15028,8 @@
         "lemma":"vyatiric",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:324",
@@ -14228,7 +15067,8 @@
         "lemma":"kṛ",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular, Tense=Present, VerbForm=Part, Voice=Passive"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:325",
@@ -14296,7 +15136,8 @@
         "lemma":"i",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:326",
@@ -14324,7 +15165,8 @@
         "lemma":"velakṣaṇya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:327",
@@ -14347,7 +15189,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:328",
@@ -14405,7 +15248,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:329",
@@ -14433,7 +15277,8 @@
         "lemma":"nirodha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:330",
@@ -14486,7 +15331,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:331",
@@ -14544,7 +15390,8 @@
         "lemma":"bhās",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:332",
@@ -14597,7 +15444,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:333",
@@ -14625,7 +15473,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:334",
@@ -14683,7 +15532,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:335",
@@ -14736,7 +15586,8 @@
         "lemma":"ga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:336",
@@ -14774,7 +15625,8 @@
         "lemma":"saṃsthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:337",
@@ -14817,7 +15669,8 @@
         "lemma":"abhinna",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:338",
@@ -14865,7 +15718,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:339",
@@ -14898,6 +15752,17 @@
         "lemma":"ārabh",
         "tag":"VerbForm=Conv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivāt",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -14905,7 +15770,8 @@
     "original":"sakalāntapramātṛvargaparyantaṃ pāñcadaśyādibhedena",
     "analyzed":"                    ",
     "folio":35,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:341",
@@ -14968,7 +15834,8 @@
         "lemma":"āpad",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:342",
@@ -14981,7 +15848,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:343",
@@ -15034,7 +15902,8 @@
         "lemma":"ullas",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:344",
@@ -15082,7 +15951,8 @@
         "lemma":"sarva",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:345",
@@ -15135,6 +16005,17 @@
         "lemma":"kevalam",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"acyuta",
+        "lemma":"acyuta",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -15163,7 +16044,8 @@
         "lemma":"śakti",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:347",
@@ -15221,7 +16103,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:348",
@@ -15264,7 +16147,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:349",
@@ -15302,7 +16186,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:350",
@@ -15315,7 +16200,8 @@
         "lemma":"prati",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:351",
@@ -15363,7 +16249,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:352",
@@ -15411,7 +16298,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:353",
@@ -15444,14 +16332,16 @@
         "lemma":"parameśvara",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:354",
     "original":"pūrṇāhantāścamatkārasāraviśvamayatvādviśvagatāḥ",
     "analyzed":"                                        ",
     "folio":36,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:355",
@@ -15494,7 +16384,8 @@
         "lemma":"abhinna",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:356",
@@ -15541,6 +16432,17 @@
         "unsandhied":"aikyena",
         "lemma":"aikya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -15600,7 +16502,8 @@
         "lemma":"saṃsthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:358",
@@ -15647,6 +16550,26 @@
         "unsandhied":"kriyamāṇasya",
         "lemma":"kṛ",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular, Tense=Present, VerbForm=Part, Voice=Passive"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīkaṇṭha",
+        "lemma":"śrīkaṇṭha",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"aghora-bhaṭṭāraka",
+        "lemma":"aghora bhaṭṭāraka",
+        "type":"PERSON",
+        "words":[
+          4,
+          6
+        ]
       }
     ]
   },
@@ -15716,7 +16639,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:360",
@@ -15779,7 +16703,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:361",
@@ -15792,7 +16717,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:362",
@@ -15845,7 +16771,8 @@
         "lemma":"aṇu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:363",
@@ -15883,7 +16810,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:364",
@@ -15936,7 +16864,8 @@
         "lemma":"bhuvana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:365",
@@ -15984,7 +16913,8 @@
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:366",
@@ -16042,7 +16972,8 @@
         "lemma":"khalu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:367",
@@ -16070,7 +17001,8 @@
         "lemma":"vibhīṣaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:368",
@@ -16103,7 +17035,8 @@
         "lemma":"kṛtya",
         "tag":"Case=Locative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:369",
@@ -16166,7 +17099,8 @@
         "lemma":"parāmarśa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:370",
@@ -16229,7 +17163,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:371",
@@ -16267,7 +17202,8 @@
         "lemma":"vaicitrya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:372",
@@ -16290,7 +17226,8 @@
         "lemma":"parameśvara",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:373",
@@ -16353,7 +17290,8 @@
         "lemma":"paripāṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:374",
@@ -16411,7 +17349,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:375",
@@ -16449,7 +17388,8 @@
         "lemma":"eṃva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:376",
@@ -16507,7 +17447,8 @@
         "lemma":"gocara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:377",
@@ -16520,7 +17461,8 @@
         "lemma":"bhuvana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:378",
@@ -16568,7 +17510,8 @@
         "lemma":"saṃkhyā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:379",
@@ -16591,7 +17534,8 @@
         "lemma":"āmnā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:380",
@@ -16604,7 +17548,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:381",
@@ -16617,7 +17562,8 @@
         "lemma":"",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:382",
@@ -16665,7 +17611,8 @@
         "lemma":"bhuvana",
         "tag":"Case=Genitive, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:383",
@@ -16703,7 +17650,8 @@
         "lemma":"vistara",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:384",
@@ -16761,7 +17709,8 @@
         "lemma":"aṃśa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:385",
@@ -16799,7 +17748,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:386",
@@ -16842,7 +17792,8 @@
         "lemma":"upāsana",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:387",
@@ -16885,14 +17836,16 @@
         "lemma":"kāla",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:388",
     "original":"tadīyaiśvaryopabhogaparisamāptau tadūrdhvabhuvaneśapadaprāptiḥ",
     "analyzed":"tadīya aiśvarya upabhoga parisamāptau tad ūrdhva bhuvana īśa pada prāptiḥ ",
     "folio":39,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:389",
@@ -16935,7 +17888,8 @@
         "lemma":"anubhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:390",
@@ -16993,7 +17947,8 @@
         "lemma":"pāta",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:391",
@@ -17051,7 +18006,8 @@
         "lemma":"tad",
         "tag":"Case=Locative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:392",
@@ -17114,7 +18070,8 @@
         "lemma":"tatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:393",
@@ -17147,7 +18104,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:394",
@@ -17185,7 +18143,8 @@
         "lemma":"vaicitrya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:395",
@@ -17248,7 +18207,8 @@
         "lemma":"tatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:396",
@@ -17291,7 +18251,8 @@
         "lemma":"antarbhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:397",
@@ -17329,7 +18290,8 @@
         "lemma":"vyatiric",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:398",
@@ -17382,7 +18344,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:399",
@@ -17425,7 +18388,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:400",
@@ -17463,7 +18427,8 @@
         "lemma":"adas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:401",
@@ -17481,7 +18446,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:402",
@@ -17539,7 +18505,8 @@
         "lemma":"tā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:403",
@@ -17567,6 +18534,17 @@
         "lemma":"vapus",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavam",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -17585,7 +18563,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:405",
@@ -17648,7 +18627,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:406",
@@ -17671,7 +18651,8 @@
         "lemma":"nabhaḥkusumāy",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:407",
@@ -17689,7 +18670,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:408",
@@ -17702,7 +18684,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:409",
@@ -17720,7 +18703,8 @@
         "lemma":"etad",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:410",
@@ -17778,7 +18762,8 @@
         "lemma":"apar",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:411",
@@ -17821,7 +18806,8 @@
         "lemma":"prasṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:412",
@@ -17854,7 +18840,8 @@
         "lemma":"pratyabhijñāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:413",
@@ -17907,7 +18894,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:414",
@@ -17955,7 +18943,8 @@
         "lemma":"varṇay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:415",
@@ -17973,7 +18962,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:416",
@@ -18036,7 +19026,8 @@
         "lemma":"yatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:417",
@@ -18059,7 +19050,8 @@
         "lemma":"viśvavṛttika",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:418",
@@ -18081,6 +19073,17 @@
         "unsandhied":"paramārthasāre",
         "lemma":"paramārthasāra",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"paramārthasāre",
+        "lemma":"paramārthasāra",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -18125,6 +19128,17 @@
         "lemma":"devī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśasya",
+        "lemma":"maheśa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -18167,6 +19181,17 @@
         "unsandhied":"etat",
         "lemma":"etad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivasya",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -18221,7 +19246,8 @@
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:422",
@@ -18279,7 +19305,8 @@
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:423",
@@ -18327,7 +19354,8 @@
         "lemma":"vastu",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:424",
@@ -18370,7 +19398,8 @@
         "lemma":"viśeṣa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:425",
@@ -18418,7 +19447,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:426",
@@ -18466,7 +19496,8 @@
         "lemma":"ātman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:427",
@@ -18529,7 +19560,8 @@
         "lemma":"maya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:428",
@@ -18577,7 +19609,8 @@
         "lemma":"muc",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:429",
@@ -18650,7 +19683,8 @@
         "lemma":"vinā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:430",
@@ -18698,7 +19732,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:431",
@@ -18761,6 +19796,17 @@
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśvarasya",
+        "lemma":"maheśvara",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -18804,7 +19850,8 @@
         "lemma":"krameṇa",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:433",
@@ -18847,7 +19894,8 @@
         "lemma":"ajña",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:434",
@@ -18884,6 +19932,17 @@
         "unsandhied":"spande",
         "lemma":"spanda",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"spande",
+        "lemma":"spanda",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -18938,6 +19997,17 @@
         "lemma":"bandhayitṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivasya",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -18976,7 +20046,8 @@
         "lemma":"upapādaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:437",
@@ -18989,7 +20060,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:438",
@@ -19027,7 +20099,8 @@
         "lemma":"virati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:439",
@@ -19070,14 +20143,16 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:440",
     "original":"p. 15)",
     "analyzed":"p ",
     "folio":45,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:441",
@@ -19140,7 +20215,8 @@
         "lemma":"parameśa",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:442",
@@ -19163,7 +20239,8 @@
         "lemma":"upāgam",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:443",
@@ -19216,7 +20293,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:444",
@@ -19249,7 +20327,8 @@
         "lemma":"smṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:445",
@@ -19277,7 +20356,8 @@
         "lemma":"tapas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:446",
@@ -19315,7 +20395,8 @@
         "lemma":"tad",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:447",
@@ -19363,7 +20444,8 @@
         "lemma":"prakāśa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:448",
@@ -19396,7 +20478,8 @@
         "lemma":"upalabdhi",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:449",
@@ -19439,7 +20522,8 @@
         "lemma":"sampatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:450",
@@ -19472,7 +20556,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:451",
@@ -19530,7 +20615,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:452",
@@ -19578,7 +20664,8 @@
         "lemma":"udvibhāsayiṣu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:453",
@@ -19631,7 +20718,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:454",
@@ -19674,7 +20762,8 @@
         "lemma":"udveṣṭay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:455",
@@ -19727,7 +20816,8 @@
         "lemma":"pūrva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:456",
@@ -19775,7 +20865,8 @@
         "lemma":"bahudhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:457",
@@ -19823,7 +20914,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:458",
@@ -19856,7 +20948,8 @@
         "lemma":"hṛdaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:459",
@@ -19919,7 +21012,8 @@
         "lemma":"ātman",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:460",
@@ -19951,6 +21045,17 @@
         "unsandhied":"tantrāloke",
         "lemma":"tantrāloka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tantrāloke",
+        "lemma":"tantrāloka",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -19995,7 +21100,8 @@
         "lemma":"kathana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:462",
@@ -20028,7 +21134,8 @@
         "lemma":"sevana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:463",
@@ -20071,7 +21178,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:464",
@@ -20139,7 +21247,8 @@
         "lemma":"antara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:465",
@@ -20182,7 +21291,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:466",
@@ -20220,7 +21330,8 @@
         "lemma":"paunar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:467",
@@ -20262,6 +21373,17 @@
         "unsandhied":"tantrāloke",
         "lemma":"tantrāloka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tantrāloke",
+        "lemma":"tantrāloka",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -20326,6 +21448,17 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śivaḥ",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -20333,14 +21466,16 @@
     "original":"svaprakāśo bhāse viśvasvarūpakaḥ ||",
     "analyzed":"             ",
     "folio":47,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:470",
     "original":"p. 16)",
     "analyzed":"p ",
     "folio":48,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:471",
@@ -20388,7 +21523,8 @@
         "lemma":"vinā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:472",
@@ -20426,7 +21562,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:473",
@@ -20484,7 +21621,8 @@
         "lemma":"artha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:474",
@@ -20537,7 +21675,8 @@
         "lemma":"krama",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:475",
@@ -20610,7 +21749,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:476",
@@ -20653,7 +21793,8 @@
         "lemma":"vaicitrya",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:477",
@@ -20701,7 +21842,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:478",
@@ -20754,7 +21896,8 @@
         "lemma":"mala",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:479",
@@ -20787,7 +21930,8 @@
         "lemma":"prasāda",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:480",
@@ -20840,7 +21984,8 @@
         "lemma":"śāstra",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:481",
@@ -20878,7 +22023,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:482",
@@ -20931,7 +22077,8 @@
         "lemma":"abhiṣic",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:483",
@@ -20969,7 +22116,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:484",
@@ -21022,7 +22170,8 @@
         "lemma":"darśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:485",
@@ -21079,6 +22228,17 @@
         "unsandhied":"uktam",
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"trika",
+        "lemma":"trika",
+        "type":"SCHOOL",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -21138,7 +22298,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:487",
@@ -21186,7 +22347,8 @@
         "lemma":"bhāsay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:488",
@@ -21239,7 +22401,8 @@
         "lemma":"ādi",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:489",
@@ -21257,7 +22420,8 @@
         "lemma":"krama",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:490",
@@ -21320,7 +22484,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:491",
@@ -21363,7 +22528,8 @@
         "lemma":"sthūla",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:492",
@@ -21416,7 +22582,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:493",
@@ -21464,7 +22631,8 @@
         "lemma":"ittham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:494",
@@ -21497,14 +22665,16 @@
         "lemma":"parijñāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:495",
     "original":"viśvaparipūrṇāhaṃbhāvacamatkārollāsena",
     "analyzed":"              ",
     "folio":50,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:496",
@@ -21552,7 +22722,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:497",
@@ -21605,14 +22776,16 @@
         "lemma":"ācārya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:498",
     "original":"p. 17)",
     "analyzed":"p ",
     "folio":50,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:499",
@@ -21675,14 +22848,16 @@
         "lemma":"anyatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:500",
     "original":"ajñānagranthibhidā svaśaktyabhivyaktatā mokṣaḥ || (pa0sā0 60)",
     "analyzed":"           ",
     "folio":51,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:501",
@@ -21750,7 +22925,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:502",
@@ -21808,7 +22984,8 @@
         "lemma":"siddhi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:503",
@@ -21861,7 +23038,8 @@
         "lemma":"prabudh",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:504",
@@ -21924,7 +23102,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:505",
@@ -21967,6 +23146,17 @@
         "lemma":"avasthā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -21990,7 +23180,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:507",
@@ -22043,7 +23234,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:508",
@@ -22106,7 +23298,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:509",
@@ -22124,7 +23317,8 @@
         "lemma":"parameśvara",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:510",
@@ -22167,7 +23361,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:511",
@@ -22210,7 +23405,8 @@
         "lemma":"svarūpa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:512",
@@ -22263,7 +23459,8 @@
         "lemma":"yā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:513",
@@ -22321,7 +23518,8 @@
         "lemma":"yatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:514",
@@ -22374,6 +23572,17 @@
         "lemma":"maheśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maheśvaraḥ",
+        "lemma":"maheśvara",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -22381,7 +23590,8 @@
     "original":"viśvanāṭyakrīḍāpradarśanābhiprāyeṇa antarātmaraṅge",
     "analyzed":"                   ",
     "folio":52,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:516",
@@ -22434,7 +23644,8 @@
         "lemma":"vyañjay",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:517",
@@ -22477,7 +23688,8 @@
         "lemma":"sthāyibhāva",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:518",
@@ -22530,7 +23742,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:519",
@@ -22568,7 +23781,8 @@
         "lemma":"paramārtha",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:520",
@@ -22606,7 +23820,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:521",
@@ -22659,7 +23874,8 @@
         "lemma":"ullāsa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:522",
@@ -22701,6 +23917,17 @@
         "unsandhied":"cakreṇa",
         "lemma":"cakra",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aghora",
+        "lemma":"aghora",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -22745,7 +23972,8 @@
         "lemma":"pradarśay",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:524",
@@ -22808,7 +24036,8 @@
         "lemma":"bhagavant",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:525",
@@ -22866,7 +24095,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:526",
@@ -22924,7 +24154,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:527",
@@ -22972,7 +24203,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:528",
@@ -23030,7 +24262,8 @@
         "lemma":"kalanā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:529",
@@ -23073,7 +24306,8 @@
         "lemma":"pṛ",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:530",
@@ -23136,7 +24370,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:531",
@@ -23154,14 +24389,16 @@
         "lemma":"anavadya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:532",
     "original":"p. 18)",
     "analyzed":"p ",
     "folio":54,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:533",
@@ -23179,7 +24416,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:534",
@@ -23237,7 +24475,8 @@
         "lemma":"bandhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:535",
@@ -23285,7 +24524,8 @@
         "lemma":"kriyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:536",
@@ -23348,7 +24588,8 @@
         "lemma":"vihṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:537",
@@ -23371,7 +24612,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:538",
@@ -23384,7 +24626,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:539",
@@ -23427,14 +24670,16 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:540",
     "original":"samāśvāsadāyinīṃ pārameśvaryarasanirbharāṃ",
     "analyzed":"            ",
     "folio":55,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:541",
@@ -23467,7 +24712,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:542",
@@ -23520,6 +24766,17 @@
         "lemma":"bhairava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairavaḥ",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -23548,7 +24805,8 @@
         "lemma":"pariśīlay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:544",
@@ -23596,7 +24854,8 @@
         "lemma":"vartin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:545",
@@ -23624,7 +24883,8 @@
         "lemma":"svabhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:546",
@@ -23672,6 +24932,17 @@
         "lemma":"prakāśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva-prakāśaḥ",
+        "lemma":"śiva prakāśa",
+        "type":"TEXT",
+        "words":[
+          6,
+          8
+        ]
+      }
     ]
   },
   {
@@ -23715,7 +24986,8 @@
         "lemma":"ākāśa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:548",
@@ -23763,7 +25035,8 @@
         "lemma":"prathā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:549",
@@ -23816,6 +25089,17 @@
         "lemma":"hi",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhairava",
+        "lemma":"bhairava",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -23864,7 +25148,8 @@
         "lemma":"cakās",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:551",
@@ -23917,7 +25202,8 @@
         "lemma":"svātman",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:552",
@@ -23965,7 +25251,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:553",
@@ -23977,6 +25264,17 @@
         "unsandhied":"mīśvarapratyabhijñāyām",
         "lemma":"mīśvarapratyabhijñā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mīśvarapratyabhijñāyām",
+        "lemma":"mīśvarapratyabhijñā",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -24036,7 +25334,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:555",
@@ -24089,7 +25388,8 @@
         "lemma":"kriyāśakti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:556",
@@ -24147,7 +25447,8 @@
         "lemma":"tatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:557",
@@ -24194,6 +25495,17 @@
         "unsandhied":"śāli",
         "lemma":"śālin",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"matsyodarīmata",
+        "lemma":"matsyodarīmata",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -24248,7 +25560,8 @@
         "lemma":"bhās",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:559",
@@ -24266,7 +25579,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:560",
@@ -24279,7 +25593,8 @@
         "lemma":"para",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:561",
@@ -24327,7 +25642,8 @@
         "lemma":"sthiti",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:562",
@@ -24380,7 +25696,8 @@
         "lemma":"svabhāva",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:563",
@@ -24418,7 +25735,8 @@
         "lemma":"kṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:564",
@@ -24481,7 +25799,8 @@
         "lemma":"dhāman",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:565",
@@ -24529,7 +25848,8 @@
         "lemma":"idam",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:566",
@@ -24582,7 +25902,8 @@
         "lemma":"idam",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:567",
@@ -24625,7 +25946,8 @@
         "lemma":"uddhāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:568",
@@ -24683,6 +26005,17 @@
         "lemma":"mālinīvijaya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mālinīvijaye",
+        "lemma":"mālinīvijaya",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -24736,7 +26069,8 @@
         "lemma":"atī",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:570",
@@ -24764,7 +26098,8 @@
         "lemma":"iṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:571",
@@ -24777,7 +26112,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:572",
@@ -24830,7 +26166,8 @@
         "lemma":"saṃjñita",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:573",
@@ -24883,7 +26220,8 @@
         "lemma":"vac",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:574",
@@ -24896,7 +26234,8 @@
         "lemma":"hi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:575",
@@ -24934,7 +26273,8 @@
         "lemma":"visṛj",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:576",
@@ -24967,7 +26307,8 @@
         "lemma":"parābīja",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:577",
@@ -25015,7 +26356,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:578",
@@ -25063,7 +26405,8 @@
         "lemma":"kaṭākṣa",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:579",
@@ -25086,7 +26429,8 @@
         "lemma":"ācārya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:580",
@@ -25129,7 +26473,8 @@
         "lemma":"artha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:581",
@@ -25147,7 +26492,8 @@
         "lemma":"upasaṃhṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:582",
@@ -25195,6 +26541,26 @@
         "lemma":"abhinavagupta",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"su",
+        "lemma":"su",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"abhinavaguptena",
+        "lemma":"abhinavagupta",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -25218,7 +26584,8 @@
         "lemma":"vad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:584",
@@ -25245,6 +26612,17 @@
         "unsandhied":"samāptā",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bodha-pañcadaśikā",
+        "lemma":"bodha pañcadaśikā",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -25278,6 +26656,17 @@
         "unsandhied":"anyat",
         "lemma":"anya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sukumāra",
+        "lemma":"sukumāra",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -25321,6 +26710,17 @@
         "unsandhied":"sambodhanāya",
         "lemma":"sambodhana",
         "tag":"Case=Dative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bodha-pañcadaśikām",
+        "lemma":"bodha pañcadaśikā",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -25375,6 +26775,17 @@
         "lemma":"nāman",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"abhinavaguptaḥ",
+        "lemma":"abhinavagupta",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -25407,6 +26818,17 @@
         "unsandhied":"śāstrī",
         "lemma":"śāstrī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"harabhaṭṭa",
+        "lemma":"harabhaṭṭa",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -25451,6 +26873,26 @@
         "lemma":"ekādaśī",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhūnanda-nanda-vede abde",
+        "lemma":"bhūnanda nanda veda abda",
+        "type":"DATE",
+        "words":[
+          0,
+          4
+        ]
+      },
+      {
+        "text":"phālgunevadī ekādaśyām",
+        "lemma":"phālgunevadī ekādaśī",
+        "type":"DATE",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -25483,6 +26925,17 @@
         "unsandhied":"vyadhāt",
         "lemma":"vidhā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"haraḥ",
+        "lemma":"hara",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -25522,7 +26975,8 @@
         "lemma":"varya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:592",
@@ -25549,6 +27003,26 @@
         "unsandhied":"bodhapañcadaśikāyām",
         "lemma":"bodhapañcadaśikā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"abhinavagupta",
+        "lemma":"abhinavagupta",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bodhapañcadaśikāyām",
+        "lemma":"bodhapañcadaśikā",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -25583,6 +27057,17 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"harabhaṭṭa-śāstri",
+        "lemma":"harabhaṭṭa śāstrin",
+        "type":"PERSON",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -25606,7 +27091,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_bodhapancadasikaaHK:595",
@@ -25654,6 +27140,7 @@
         "lemma":"study",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

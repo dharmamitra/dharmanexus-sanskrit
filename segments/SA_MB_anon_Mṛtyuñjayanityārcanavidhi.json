@@ -4,7 +4,8 @@
     "original":"========================================================================",
     "analyzed":"",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:1",
@@ -17,7 +18,8 @@
         "lemma":"number",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:2",
@@ -45,6 +47,17 @@
         "lemma":"uddhṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"siddhilakṣmī-mantra",
+        "lemma":"siddhilakṣmī mantra",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -58,7 +71,8 @@
         "lemma":"manuscript",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:4",
@@ -71,7 +85,8 @@
         "lemma":"manual",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:5",
@@ -259,7 +274,8 @@
         "lemma":"floor",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:6",
@@ -277,14 +293,16 @@
         "lemma":"country",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:7",
     "original":"========================================================================",
     "analyzed":"",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:8",
@@ -306,6 +324,17 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇeśāya",
+        "lemma":"gaṇeśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -350,7 +379,8 @@
         "lemma":"maṅgala",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:10",
@@ -387,6 +417,26 @@
         "unsandhied":"bhaje",
         "lemma":"bhaj",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kallola-gaṅgām",
+        "lemma":"kallola gaṅgā",
+        "type":"PLACE",
+        "words":[
+          2,
+          4
+        ]
+      },
+      {
+        "text":"mṛtyuñjayam",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -461,6 +511,26 @@
         "lemma":"paddhati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇapati",
+        "lemma":"gaṇapati",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mṛtyuñjaya",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -474,7 +544,8 @@
         "lemma":"likh",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:13",
@@ -537,6 +608,17 @@
         "lemma":"saḥ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryāya",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -590,6 +672,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryaya",
+        "lemma":"sūryaya",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -633,7 +726,8 @@
         "lemma":"idam",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:16",
@@ -690,6 +784,35 @@
         "unsandhied":"devatā",
         "lemma":"devatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mṛtyuñjaya",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"kaholaḥ",
+        "lemma":"kahola",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mṛtyuñjayaḥ",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -749,6 +872,17 @@
         "lemma":"śiras",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaholaḥ",
+        "lemma":"kahola",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -787,7 +921,8 @@
         "lemma":"mukha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:19",
@@ -844,6 +979,17 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mṛtyuñjaya",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -908,7 +1054,8 @@
         "lemma":"vaṣaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:21",
@@ -966,7 +1113,8 @@
         "lemma":"evam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:22",
@@ -984,7 +1132,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:23",
@@ -1052,7 +1201,8 @@
         "lemma":"saṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:24",
@@ -1110,7 +1260,8 @@
         "lemma":"ātman",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:25",
@@ -1133,7 +1284,8 @@
         "lemma":"ubhyukṣaṇa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:26",
@@ -1185,6 +1337,26 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaktaye",
+        "lemma":"śakti",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"anantāya",
+        "lemma":"ananta",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -1249,7 +1421,8 @@
         "lemma":"pattra",
         "tag":"Case=Dative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:28",
@@ -1292,7 +1465,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:29",
@@ -1320,7 +1494,8 @@
         "lemma":"pūjana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:30",
@@ -1388,6 +1563,44 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāmāyai",
+        "lemma":"vāmā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"jyeṣṭhāyai",
+        "lemma":"jyeṣṭhā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"raudryai",
+        "lemma":"raudrī",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"kālyai",
+        "lemma":"kālī",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -1451,6 +1664,35 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kala-vikaraṇyai",
+        "lemma":"kala vikaraṇī",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"bala-vikaraṇyai",
+        "lemma":"bala vikaraṇī",
+        "type":"DEITY",
+        "words":[
+          5,
+          7
+        ]
+      },
+      {
+        "text":"balapramathinyai",
+        "lemma":"balapramathinī",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -1503,6 +1745,26 @@
         "unsandhied":"bhagavante",
         "lemma":"bhagavant",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sarvvabhūtadamanyai",
+        "lemma":"sarvabhūtadamanī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"manonmanyai",
+        "lemma":"manonmanī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -1557,6 +1819,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"anantāya",
+        "lemma":"ananta",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -1605,6 +1878,26 @@
         "lemma":"mantra",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇeśam",
+        "lemma":"gaṇeśa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"gaṇapati",
+        "lemma":"gaṇapati",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -1633,7 +1926,8 @@
         "lemma":"chandas",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:36",
@@ -1670,6 +1964,17 @@
         "unsandhied":"viniyogaḥ",
         "lemma":"viniyoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇapati",
+        "lemma":"gaṇapati",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1734,6 +2039,26 @@
         "lemma":"vighna",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇakāya",
+        "lemma":"gaṇaka",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vighnāya",
+        "lemma":"vighna",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -1792,7 +2117,8 @@
         "lemma":"śikhā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:39",
@@ -1855,7 +2181,8 @@
         "lemma":"evam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:40",
@@ -1918,6 +2245,17 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"tīvrāyai",
+        "lemma":"tīvrā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1970,6 +2308,53 @@
         "unsandhied":"ugrāyai",
         "lemma":"ugrā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jvālinyai",
+        "lemma":"jvālinī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"nandāyai",
+        "lemma":"nandā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bhogadāyai",
+        "lemma":"bhogadā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kāmarūpiṇyai",
+        "lemma":"kāmarūpiṇī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"ugrāyai",
+        "lemma":"ugrā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -2034,6 +2419,35 @@
         "lemma":"śakti",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"tejovatyai",
+        "lemma":"tejovatī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"satyāyai",
+        "lemma":"satyā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vighnanāśinyai",
+        "lemma":"vighnanāśinī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -2052,7 +2466,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:44",
@@ -2065,7 +2480,8 @@
         "lemma":"dhyāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:45",
@@ -2113,7 +2529,8 @@
         "lemma":"dhā",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:46",
@@ -2166,7 +2583,8 @@
         "lemma":"abhirāma",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:47",
@@ -2224,7 +2642,8 @@
         "lemma":"gaṇḍa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:48",
@@ -2276,6 +2695,17 @@
         "unsandhied":"aṅgarāgam",
         "lemma":"aṅgarāga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇapatim",
+        "lemma":"gaṇapati",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2335,6 +2765,17 @@
         "lemma":"gaṇapati",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇapataye",
+        "lemma":"gaṇapati",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -2382,6 +2823,26 @@
         "unsandhied":"ekadaṃṣṭrāya",
         "lemma":"ekadaṃṣṭra",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vaktratuṇḍāya",
+        "lemma":"vaktratuṇḍa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"ekadaṃṣṭrāya",
+        "lemma":"ekadaṃṣṭra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -2435,6 +2896,44 @@
         "unsandhied":"om",
         "lemma":"oṃ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahodarāya",
+        "lemma":"mahodara",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"gajānanāya",
+        "lemma":"gajānana",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"lambodarāya",
+        "lemma":"lambodara",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vikaṭāya",
+        "lemma":"vikaṭa",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -2494,6 +2993,17 @@
         "lemma":"japa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vighnarājāya",
+        "lemma":"vighnarāja",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -2512,7 +3022,8 @@
         "lemma":"stuti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:54",
@@ -2560,7 +3071,8 @@
         "lemma":"uttama",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:55",
@@ -2598,6 +3110,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṇādhipataye",
+        "lemma":"gaṇādhipati",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -2611,7 +3134,8 @@
         "lemma":"pūjay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:57",
@@ -2669,6 +3193,35 @@
         "lemma":"devatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sūryaya",
+        "lemma":"sūryaya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"manuḥ",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"sūryayaḥ",
+        "lemma":"sūryaya",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -2702,7 +3255,8 @@
         "lemma":"viniyoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:59",
@@ -2760,6 +3314,26 @@
         "lemma":"sūryaya",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"manave",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sūryayāya",
+        "lemma":"sūryaya",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -2778,7 +3352,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:61",
@@ -2836,7 +3411,8 @@
         "lemma":"vaṣaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:62",
@@ -2879,7 +3455,8 @@
         "lemma":"phaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:63",
@@ -2942,6 +3519,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dīptāyai",
+        "lemma":"dīp",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -2959,6 +3547,17 @@
         "unsandhied":"sūkṣmāyai",
         "lemma":"sūkṣmā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sūkṣmāyai",
+        "lemma":"sūkṣmā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -3018,6 +3617,44 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jayāyai",
+        "lemma":"jayā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhadrāyai",
+        "lemma":"bhadrā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vibhūtyai",
+        "lemma":"vibhūti",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vimalāyai",
+        "lemma":"vimalā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -3066,6 +3703,35 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"amoghāyai",
+        "lemma":"amoghā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vidyutāyai",
+        "lemma":"vidyutā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"sarvvatas",
+        "lemma":"sarvatas",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3109,6 +3775,35 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3122,7 +3817,8 @@
         "lemma":"dhyāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:69",
@@ -3165,7 +3861,8 @@
         "lemma":"sindhu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:70",
@@ -3197,6 +3894,17 @@
         "unsandhied":"bhajāmi",
         "lemma":"bhaj",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhānum",
+        "lemma":"bhānu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3241,7 +3949,8 @@
         "lemma":"abja",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:72",
@@ -3254,7 +3963,8 @@
         "lemma":"trinetra",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:73",
@@ -3302,7 +4012,8 @@
         "lemma":"añjali",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:74",
@@ -3355,7 +4066,8 @@
         "lemma":"pūjay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:75",
@@ -3407,6 +4119,35 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"somāya",
+        "lemma":"soma",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"aṅgārāya",
+        "lemma":"aṅgāra",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"budhāya",
+        "lemma":"budha",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -3461,6 +4202,44 @@
         "lemma":"keṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛhaspataye",
+        "lemma":"vṛhaspati",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śukrāya",
+        "lemma":"śukra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śanaiścarāya",
+        "lemma":"śanaiścara",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rāhave",
+        "lemma":"rāhu",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -3514,6 +4293,17 @@
         "lemma":"saḥ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ketave",
+        "lemma":"ketu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -3527,7 +4317,8 @@
         "lemma":"stuti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:79",
@@ -3585,6 +4376,17 @@
         "lemma":"hetu",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savitre",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -3638,6 +4440,53 @@
         "lemma":"ātman",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"trayī",
+        "lemma":"trayī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"mayāya",
+        "lemma":"maya",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"viriñci",
+        "lemma":"viriñcī",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"nārāyaṇa",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"śaṅkara",
+        "lemma":"śaṃkara",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -3660,6 +4509,17 @@
         "unsandhied":"pūjayet",
         "lemma":"pūjay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -3709,6 +4569,17 @@
         "lemma":"chandas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpatiḥ",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3746,6 +4617,17 @@
         "unsandhied":"viniyogaḥ",
         "lemma":"viniyoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3805,6 +4687,17 @@
         "lemma":"hṛd",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpati",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3832,6 +4725,17 @@
         "unsandhied":"nyāsaḥ",
         "lemma":"nyāsa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3886,7 +4790,8 @@
         "lemma":"vaṣaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:87",
@@ -3938,6 +4843,26 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevāyai",
+        "lemma":"vāsudevā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vāsudevāya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -4002,6 +4927,17 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ādhāra",
+        "lemma":"ādhāra",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -4059,6 +4995,53 @@
         "unsandhied":"yogāyai",
         "lemma":"yogā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vimalāyai",
+        "lemma":"vimalā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"utkarṣiṇyai",
+        "lemma":"utkarṣiṇī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"jñānāyai",
+        "lemma":"jñānā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kriyāyai",
+        "lemma":"kriyā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"yogāyai",
+        "lemma":"yogā",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -4118,6 +5101,44 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prahvyai",
+        "lemma":"prahvī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"satyāyai",
+        "lemma":"satyā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"īśānāyai",
+        "lemma":"īśānā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"anugrahāyai",
+        "lemma":"anugrahā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -4171,6 +5192,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevāya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -4184,7 +5216,8 @@
         "lemma":"dhyāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:93",
@@ -4221,6 +5254,17 @@
         "unsandhied":"gadā",
         "lemma":"gada",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"harim",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -4260,7 +5304,8 @@
         "lemma":"gam",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:95",
@@ -4293,7 +5338,8 @@
         "lemma":"dhara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:96",
@@ -4326,7 +5372,8 @@
         "lemma":"sadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:97",
@@ -4373,6 +5420,17 @@
         "unsandhied":"āvaraṇam",
         "lemma":"āvaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevāya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -4432,6 +5490,35 @@
         "lemma":"oṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevāya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"saṅkarṣaṇāya",
+        "lemma":"saṃkarṣaṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"pradyumnāya",
+        "lemma":"pradyumna",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -4489,6 +5576,53 @@
         "unsandhied":"om",
         "lemma":"oṃ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aniruddhāya",
+        "lemma":"aniruddha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śāntyai",
+        "lemma":"śānti",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"sarasvatyai",
+        "lemma":"sarasvatī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"śriyai",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"ratyai",
+        "lemma":"rati",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -4548,7 +5682,8 @@
         "lemma":"oṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:101",
@@ -4606,7 +5741,8 @@
         "lemma":"oṃ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:102",
@@ -4664,6 +5800,26 @@
         "lemma":"anta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"durggāyai",
+        "lemma":"durgā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"candrāya",
+        "lemma":"candra",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -4682,7 +5838,8 @@
         "lemma":"mūla",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:104",
@@ -4705,7 +5862,8 @@
         "lemma":"stuti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:105",
@@ -4732,6 +5890,17 @@
         "unsandhied":"viśvabhāvana",
         "lemma":"viśvabhāvana",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"puṇḍarīkākṣa",
+        "lemma":"puṇḍarīkākṣa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -4770,6 +5939,17 @@
         "unsandhied":"pūrvvaja",
         "lemma":"pūrvaja",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hṛṣīkeśa",
+        "lemma":"hṛṣīkeśa",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -4824,6 +6004,26 @@
         "lemma":"mantra",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"durggām",
+        "lemma":"durgā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"durggā",
+        "lemma":"durgā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -4872,6 +6072,26 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāradaḥ",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"durggā",
+        "lemma":"durgā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -4905,7 +6125,8 @@
         "lemma":"viniyoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:110",
@@ -4958,6 +6179,17 @@
         "lemma":"hṛd",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāradāya",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -4985,6 +6217,17 @@
         "unsandhied":"nyāsaḥ",
         "lemma":"nyāsa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīdurggāyai",
+        "lemma":"śrīdurggā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -5029,6 +6272,17 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"durggāyai",
+        "lemma":"durggā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -5071,6 +6325,17 @@
         "unsandhied":"svāhā",
         "lemma":"svāhā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"durggāyai",
+        "lemma":"durggā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5115,7 +6380,8 @@
         "lemma":"vaṣaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:115",
@@ -5158,7 +6424,8 @@
         "lemma":"hūm",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:116",
@@ -5201,7 +6468,8 @@
         "lemma":"vauṣaṭ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:117",
@@ -5229,7 +6497,8 @@
         "lemma":"durggā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:118",
@@ -5287,7 +6556,8 @@
         "lemma":"pīṭha",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:119",
@@ -5350,6 +6620,44 @@
         "lemma":"sūkṣmā",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prabhāyai",
+        "lemma":"prabhā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"māyāyai",
+        "lemma":"māyā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"jayāyai",
+        "lemma":"jayā",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"sūkṣmāyai",
+        "lemma":"sūkṣmā",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -5402,6 +6710,44 @@
         "unsandhied":"aḥ",
         "lemma":"aḥ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viśuddhāyai",
+        "lemma":"viśuddhā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"nandinyai",
+        "lemma":"nandinī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"suprabhāyai",
+        "lemma":"suprabhā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vijayāyai",
+        "lemma":"vijayā",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -5456,6 +6802,26 @@
         "lemma":"mahāsiṃha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sarvvasiddhāyai",
+        "lemma":"sarvasiddhā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"mahāsiṃhāya",
+        "lemma":"mahāsiṃha",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -5479,7 +6845,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:123",
@@ -5492,7 +6859,8 @@
         "lemma":"dhyāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:124",
@@ -5540,7 +6908,8 @@
         "lemma":"bhuja",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:125",
@@ -5593,7 +6962,8 @@
         "lemma":"śobhay",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:126",
@@ -5641,7 +7011,8 @@
         "lemma":"nūpura",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:127",
@@ -5689,6 +7060,17 @@
         "lemma":"kuṇḍala",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"durggā",
+        "lemma":"durgga",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -5727,7 +7109,8 @@
         "lemma":"pūjay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:129",
@@ -5774,6 +7157,17 @@
         "unsandhied":"āvaraṇam",
         "lemma":"āvaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"durggāyai",
+        "lemma":"durggā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5838,6 +7232,35 @@
         "lemma":"praṃ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jayāyai",
+        "lemma":"jayā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vijayāyai",
+        "lemma":"vijayā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kīrtyai",
+        "lemma":"kīrti",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -5885,6 +7308,26 @@
         "unsandhied":"śaṃ",
         "lemma":"śaṃ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śraddhāyai",
+        "lemma":"śraddhā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"medhāyai",
+        "lemma":"medhā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -5939,7 +7382,8 @@
         "lemma":"pāśa",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:133",
@@ -5997,7 +7441,8 @@
         "lemma":"anta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:134",
@@ -6015,7 +7460,8 @@
         "lemma":"mūla",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:135",
@@ -6028,7 +7474,8 @@
         "lemma":"stuti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:136",
@@ -6071,6 +7518,17 @@
         "lemma":"sādhaka",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śive",
+        "lemma":"śivā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -6108,6 +7566,35 @@
         "unsandhied":"stute",
         "lemma":"stu",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tryambike",
+        "lemma":"tryambikā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"gauri",
+        "lemma":"gaurī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"nārāyaṇi",
+        "lemma":"nārāyaṇī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -6147,14 +7634,16 @@
         "lemma":"dhyā",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:139",
     "original":"candrārkkā gnivilocanaṃ smitamukhaṃ padmadvayāntaṃ sthitaṃ",
     "analyzed":"candra arkkā agni vilocanam smita mukham padma dvaya antam sthitam ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:140",
@@ -6202,7 +7691,8 @@
         "lemma":"prabhā",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:141",
@@ -6260,7 +7750,8 @@
         "lemma":"jvala",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:142",
@@ -6297,6 +7788,26 @@
         "unsandhied":"bhavaye",
         "lemma":"bhavay",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"paśupatim",
+        "lemma":"paśupati",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"mṛtyuñjayam",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6351,7 +7862,8 @@
         "lemma":"ṣaḍaṅga",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:144",
@@ -6409,6 +7921,44 @@
         "lemma":"ekanetra",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"anantāya",
+        "lemma":"ananta",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"sūkṣmāya",
+        "lemma":"sūkṣma",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śivottamāya",
+        "lemma":"śivottama",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"ekanetrāya",
+        "lemma":"ekanetra",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -6461,6 +8011,44 @@
         "unsandhied":"om",
         "lemma":"oṃ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ekarudrāya",
+        "lemma":"ekarudra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"trimūrtaye",
+        "lemma":"trimūrti",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śrīkaṇṭhāya",
+        "lemma":"śrīkaṇṭha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śikhaṇḍine",
+        "lemma":"śikhaṇḍin",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -6515,6 +8103,53 @@
         "lemma":"gaṇeśa",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"umāyai",
+        "lemma":"umā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"caṇḍeśvarāya",
+        "lemma":"caṇḍeśvara",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"nandine",
+        "lemma":"nandin",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"mahākālāya",
+        "lemma":"mahākāla",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"gaṇeśāya",
+        "lemma":"gaṇeśa",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -6532,6 +8167,17 @@
         "unsandhied":"vṛṣabhāya",
         "lemma":"vṛṣabha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣabhāya",
+        "lemma":"vṛṣabha",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6585,6 +8231,35 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhṛṅgine",
+        "lemma":"bhṛṅgin",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"skandāya",
+        "lemma":"skanda",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"indra",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -6649,6 +8324,17 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra",
+        "lemma":"vajra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -6687,6 +8373,17 @@
         "lemma":"ārātrika",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mṛtyuñjayāya",
+        "lemma":"mṛtyuṃjaya",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -6720,7 +8417,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:152",
@@ -6758,6 +8456,17 @@
         "lemma":"siddhi",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śambho",
+        "lemma":"śambhu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -6781,7 +8490,8 @@
         "lemma":"stuti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:154",
@@ -6819,7 +8529,8 @@
         "lemma":"sadṛśa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:155",
@@ -6866,6 +8577,17 @@
         "unsandhied":"giraḥ",
         "lemma":"gir",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -6915,6 +8637,17 @@
         "lemma":"gṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śarvvaḥ",
+        "lemma":"śarva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -6957,6 +8690,17 @@
         "unsandhied":"parikaraḥ",
         "lemma":"parikara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hara",
+        "lemma":"hara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -7006,7 +8750,8 @@
         "lemma":"vidhā",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:159",
@@ -7029,7 +8774,8 @@
         "lemma":"śubha",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:160",
@@ -7077,6 +8823,26 @@
         "lemma":"pā",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevāya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"yudhiṣenaḥ",
+        "lemma":"yudhiṣena",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -7120,7 +8886,8 @@
         "lemma":"ātmaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_anon_Mṛtyuñjayanityārcanavidhi:162",
@@ -7158,6 +8925,7 @@
         "lemma":"pada",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

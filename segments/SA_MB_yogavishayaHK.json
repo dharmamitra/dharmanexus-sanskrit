@@ -4,7 +4,8 @@
     "original":"Muktabodha E-text in UTF-8",
     "analyzed":"muktabodha etext in utf",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:1",
@@ -207,7 +208,8 @@
         "lemma":"",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:2",
@@ -234,6 +236,17 @@
         "unsandhied":"viṣaya",
         "lemma":"viṣaya",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yoga-viṣaya",
+        "lemma":"yoga viṣaya",
+        "type":"TEXT",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -283,6 +296,26 @@
         "lemma":"matsyendrānātha",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaulajñānanirṇaya",
+        "lemma":"kaulajñānanirṇaya",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"matsyendrānātha",
+        "lemma":"matsyendrānātha",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -296,7 +329,8 @@
         "lemma":"authur",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:5",
@@ -319,6 +353,26 @@
         "lemma":"matsyendra",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"alternate",
+        "lemma":"alternata",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":": matsyendra",
+        "lemma":"matsyendra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -337,6 +391,17 @@
         "lemma":"nama",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"alternate name",
+        "lemma":"alternata nama",
+        "type":"PERSON",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -350,14 +415,16 @@
         "lemma":"editur",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:8",
     "original":"Description: The source of this e-text is Calcutta Sanskrit Series 3 - kaulajñānanirṇaya and some minor texts of the school of matsyendrānātha -  where it is bundled along with kaulajñānanirṇaya kulānandatantra, and jñānakārikā .",
     "analyzed":"description the source of this etext is calcutta sanskrit series kaula jñāna nirṇaya and some minor texts of the school of matsyendrānātha                                           ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:9",
@@ -400,7 +467,8 @@
         "lemma":"english",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:10",
@@ -418,14 +486,16 @@
         "lemma":"",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:11",
     "original":"Revision 0:  Sept. 17, 2008",
     "analyzed":"revision ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:12",
@@ -448,7 +518,8 @@
         "lemma":"",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:13",
@@ -466,7 +537,8 @@
         "lemma":"year",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:14",
@@ -484,7 +556,8 @@
         "lemma":"citi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:15",
@@ -502,7 +575,8 @@
         "lemma":"country",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:16",
@@ -560,7 +634,8 @@
         "lemma":"bāndhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:17",
@@ -598,7 +673,8 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:18",
@@ -641,7 +717,8 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:19",
@@ -684,7 +761,8 @@
         "lemma":"niścaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:20",
@@ -717,7 +795,8 @@
         "lemma":"vyavasthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:21",
@@ -760,7 +839,8 @@
         "lemma":"anvita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:22",
@@ -808,7 +888,8 @@
         "lemma":"kathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:23",
@@ -831,7 +912,8 @@
         "lemma":"kejāpūpīnavāsin",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:24",
@@ -874,7 +956,8 @@
         "lemma":"bodha",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:25",
@@ -912,7 +995,8 @@
         "lemma":"samāhita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:26",
@@ -970,7 +1054,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:27",
@@ -1008,7 +1093,8 @@
         "lemma":"prajan",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:28",
@@ -1051,6 +1137,26 @@
         "lemma":"īśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"umā",
+        "lemma":"umā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"ṣaṅkara",
+        "lemma":"ṣaṅkara",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1089,7 +1195,8 @@
         "lemma":"vibodhaka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:30",
@@ -1122,7 +1229,8 @@
         "lemma":"sanāhata",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:31",
@@ -1164,6 +1272,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaulāni",
+        "lemma":"kaula",
+        "type":"SCHOOL",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1208,7 +1327,8 @@
         "lemma":"liṅgaka",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:33",
@@ -1251,7 +1371,8 @@
         "lemma":"anāhata",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:34",
@@ -1294,7 +1415,8 @@
         "lemma":"mukha",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:35",
@@ -1327,7 +1449,8 @@
         "lemma":"nirañjana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:36",
@@ -1370,7 +1493,8 @@
         "lemma":"dakśiṇa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:37",
@@ -1408,7 +1532,8 @@
         "lemma":"rūpin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:38",
@@ -1446,7 +1571,8 @@
         "lemma":"lalāṭa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:39",
@@ -1499,7 +1625,8 @@
         "lemma":"catuṣka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:40",
@@ -1557,7 +1684,8 @@
         "lemma":"svara",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:41",
@@ -1620,7 +1748,8 @@
         "lemma":"nam",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:42",
@@ -1668,7 +1797,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:43",
@@ -1691,7 +1821,8 @@
         "lemma":"samudyam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:44",
@@ -1729,7 +1860,8 @@
         "lemma":"dhanaṃjaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:45",
@@ -1772,7 +1904,8 @@
         "lemma":"samanvita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:46",
@@ -1820,7 +1953,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:47",
@@ -1873,7 +2007,8 @@
         "lemma":"locana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:48",
@@ -1916,7 +2051,8 @@
         "lemma":"saṃsthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:49",
@@ -1959,7 +2095,8 @@
         "lemma":"nibodhay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:50",
@@ -1992,7 +2129,8 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:51",
@@ -2030,7 +2168,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:52",
@@ -2073,6 +2212,26 @@
         "lemma":"vac",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2100,6 +2259,17 @@
         "unsandhied":"param",
         "lemma":"para",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivam",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -2144,7 +2314,8 @@
         "lemma":"dṛḍham",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:55",
@@ -2187,7 +2358,8 @@
         "lemma":"gāmin",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:56",
@@ -2235,7 +2407,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:57",
@@ -2273,7 +2446,8 @@
         "lemma":"mukha",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:58",
@@ -2316,7 +2490,8 @@
         "lemma":"pravṛt",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:59",
@@ -2359,7 +2534,8 @@
         "lemma":"darśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:60",
@@ -2397,14 +2573,16 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:61",
     "original":"baṅkanāli kśayā śaurī kuṇdalī kundalāḥ smṛtāḥ || 22 ||",
     "analyzed":"           ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:62",
@@ -2442,7 +2620,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:63",
@@ -2480,7 +2659,8 @@
         "lemma":"bandhay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:64",
@@ -2523,7 +2703,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:65",
@@ -2560,6 +2741,17 @@
         "unsandhied":"varṣiṇī",
         "lemma":"varṣin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaṃkhinyā",
+        "lemma":"śaṃkhinī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2599,7 +2791,8 @@
         "lemma":"prakāśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:67",
@@ -2637,7 +2830,8 @@
         "lemma":"arcana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:68",
@@ -2680,7 +2874,8 @@
         "lemma":"bhakti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:69",
@@ -2717,6 +2912,17 @@
         "unsandhied":"śivam",
         "lemma":"śiva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivam",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2761,7 +2967,8 @@
         "lemma":"nirāmaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:71",
@@ -2794,7 +3001,8 @@
         "lemma":"nirañjana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:72",
@@ -2837,7 +3045,8 @@
         "lemma":"āśri",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:73",
@@ -2880,7 +3089,8 @@
         "lemma":"abhidhā",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:74",
@@ -2933,7 +3143,8 @@
         "lemma":"sarvadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:75",
@@ -2976,7 +3187,8 @@
         "lemma":"abhidhā",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:76",
@@ -3023,6 +3235,26 @@
         "unsandhied":"paścimam",
         "lemma":"paścima",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"matho",
+        "lemma":"mathu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śaṃkhinyām",
+        "lemma":"śaṃkhinī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3072,7 +3304,8 @@
         "lemma":"śiva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:78",
@@ -3110,7 +3343,8 @@
         "lemma":"vyavasthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Dual, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:79",
@@ -3153,7 +3387,8 @@
         "lemma":"prakāśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:80",
@@ -3196,7 +3431,8 @@
         "lemma":"abhipūray",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:81",
@@ -3229,7 +3465,8 @@
         "lemma":"bhuvanatraya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:82",
@@ -3272,7 +3509,8 @@
         "lemma":"samanvita",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:83",
@@ -3310,7 +3548,8 @@
         "lemma":"kathay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_MB_yogavishayaHK:84",
@@ -3352,6 +3591,26 @@
         "unsandhied":"sampūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"matsya-indra-nātha",
+        "lemma":"matsya indra nātha",
+        "type":"PERSON",
+        "words":[
+          1,
+          4
+        ]
+      },
+      {
+        "text":"bhaktisam",
+        "lemma":"bhaktisa",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -3401,6 +3660,7 @@
         "lemma":"study",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
