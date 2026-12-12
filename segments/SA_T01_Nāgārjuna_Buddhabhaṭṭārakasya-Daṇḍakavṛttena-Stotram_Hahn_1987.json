@@ -15,7 +15,8 @@
         "lemma":"ratnatraya",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:1",
@@ -173,7 +174,8 @@
         "lemma":"aśeṣa",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:2",
@@ -306,7 +308,8 @@
         "lemma":"nārī",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:3",
@@ -414,7 +417,8 @@
         "lemma":"janmin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:4",
@@ -557,7 +561,8 @@
         "lemma":"cāmīkara",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:5",
@@ -695,7 +700,8 @@
         "lemma":"saṃsañj",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:6",
@@ -833,7 +839,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:7",
@@ -961,7 +968,8 @@
         "lemma":"khyāpay",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:8",
@@ -1079,7 +1087,8 @@
         "lemma":"sūkta",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:9",
@@ -1167,7 +1176,8 @@
         "lemma":"sādhu",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:10",
@@ -1300,7 +1310,8 @@
         "lemma":"āvali",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:11",
@@ -1438,7 +1449,8 @@
         "lemma":"vettṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:12",
@@ -1586,7 +1598,8 @@
         "lemma":"kriyā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Nāgārjuna_Buddhabhaṭṭārakasya-Daṇḍakavṛttena-Stotram_Hahn_1987:13",
@@ -1629,6 +1642,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"buddha-bhaṭṭārakasya",
+        "lemma":"buddha bhaṭṭāraka",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"daṇdaka-vṛttena stotram",
+        "lemma":"daṇdaka vṛtta stotra",
+        "type":"TEXT",
+        "words":[
+          3,
+          6
+        ]
+      }
     ]
   },
   {
@@ -1661,6 +1694,26 @@
         "unsandhied":"likhitam",
         "lemma":"likh",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaṭacchubha-danta",
+        "lemma":"kaṭacchubha danta",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"maṅgalena",
+        "lemma":"maṅgala",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   }

@@ -20,6 +20,17 @@
         "lemma":"stotra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sapta-akṣara-stotram",
+        "lemma":"saptan akṣara stotra",
+        "type":"TEXT",
+        "words":[
+          0,
+          3
+        ]
+      }
     ]
   },
   {
@@ -58,6 +69,17 @@
         "lemma":"viṣṇu",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇave",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -91,7 +113,8 @@
         "lemma":"vidhāyin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:3",
@@ -124,14 +147,16 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:4",
     "original":"mokṣadātā kṛtamokṣo mokṣasaukhyapradāyakaḥ |",
     "analyzed":"             ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:5",
@@ -184,6 +209,17 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"meru",
+        "lemma":"meru",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -216,6 +252,17 @@
         "unsandhied":"mahātmane",
         "lemma":"mahātman",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kandarpa",
+        "lemma":"kandarpa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -260,7 +307,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:8",
@@ -293,7 +341,8 @@
         "lemma":"upapad",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:9",
@@ -341,7 +390,8 @@
         "lemma":"upās",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:10",
@@ -379,7 +429,8 @@
         "lemma":"dhārin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:11",
@@ -422,7 +473,8 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:12",
@@ -465,7 +517,8 @@
         "lemma":"prapālaka",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:13",
@@ -502,6 +555,44 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"locanā",
+        "lemma":"locanā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"māmakī",
+        "lemma":"māmakī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"tārā",
+        "lemma":"tārā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pāṇḍarābhyaḥ",
+        "lemma":"pāṇḍarā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -541,7 +632,8 @@
         "lemma":"hārin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:15",
@@ -589,6 +681,26 @@
         "lemma":"tvad",
         "tag":"Case=Dative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"amita-ābha",
+        "lemma":"amita ābha",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"kirīṭāya",
+        "lemma":"kirīṭa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -632,7 +744,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:17",
@@ -675,7 +788,8 @@
         "lemma":"samādhipa",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_n828u:18",
@@ -707,6 +821,17 @@
         "unsandhied":"samāptam",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"āryāvalokiteśvarasya saptākṣara-stotram",
+        "lemma":"āryāvalokiteśvara saptākṣara stotra",
+        "type":"TEXT",
+        "words":[
+          1,
+          4
+        ]
       }
     ]
   }

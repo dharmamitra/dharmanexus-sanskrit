@@ -280,7 +280,8 @@
         "lemma":"fl",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:1",
@@ -328,7 +329,8 @@
         "lemma":"there",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:2",
@@ -355,6 +357,17 @@
         "unsandhied":"and",
         "lemma":"and",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"Maṇika-śrī-jñāna",
+        "lemma":"Maṇika śrī jñāna",
+        "type":"TEXT",
+        "words":[
+          0,
+          3
+        ]
       }
     ]
   },
@@ -529,6 +542,17 @@
         "lemma":"tshal",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"da",
+        "lemma":"da",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -556,6 +580,26 @@
         "unsandhied":"samvarāya",
         "lemma":"saṃvara",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrī",
+        "lemma":"śrī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"cakra-samvarāya",
+        "lemma":"cakra saṃvara",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -689,6 +733,17 @@
         "unsandhied":"uttamāṅgam",
         "lemma":"uttamāṅga",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śarva",
+        "lemma":"śarva",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
       }
     ]
   },
@@ -828,7 +883,8 @@
         "lemma":"sanātha",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:7",
@@ -961,6 +1017,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -1013,6 +1080,17 @@
         "unsandhied":"name",
         "lemma":"nam",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-sattvam",
+        "lemma":"vajra sattva",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
       }
     ]
   },
@@ -1232,7 +1310,8 @@
         "lemma":"skrag",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:10",
@@ -1460,7 +1539,8 @@
         "lemma":"dril",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:11",
@@ -1563,7 +1643,8 @@
         "lemma":"",
         "tag":"teu"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:12",
@@ -1801,7 +1882,8 @@
         "lemma":"mgoi",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:13",
@@ -1839,7 +1921,8 @@
         "lemma":"tshal",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:14",
@@ -1987,6 +2070,35 @@
         "lemma":"cārin",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nīla-amikā",
+        "lemma":"nīla amikā",
+        "type":"DEITY",
+        "words":[
+          8,
+          10
+        ]
+      },
+      {
+        "text":"khaṇḍarohā",
+        "lemma":"khaṇḍarohā",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"manohāriṇī",
+        "lemma":"manohāriṇī",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -2124,6 +2236,35 @@
         "unsandhied":"saṃjāta-",
         "lemma":"saṃjan",
         "tag":"Compound, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mṛtyu",
+        "lemma":"mṛtyu",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"māra",
+        "lemma":"māra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"vajradevī",
+        "lemma":"vajradevī",
+        "type":"DEITY",
+        "words":[
+          22,
+          23
+        ]
       }
     ]
   },
@@ -2263,7 +2404,8 @@
         "lemma":"sarva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:17",
@@ -2511,7 +2653,8 @@
         "lemma":"dbang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:18",
@@ -2754,7 +2897,8 @@
         "lemma":"kun",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:19",
@@ -2782,7 +2926,8 @@
         "lemma":"",
         "tag":"r"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:20",
@@ -3005,7 +3150,8 @@
         "lemma":"tshim",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:21",
@@ -3083,7 +3229,8 @@
         "lemma":"dud",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:22",
@@ -3216,7 +3363,8 @@
         "lemma":"bhāsura",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:23",
@@ -3364,7 +3512,8 @@
         "lemma":"śūnyatā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:24",
@@ -3492,7 +3641,8 @@
         "lemma":"vīra",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:25",
@@ -3550,7 +3700,8 @@
         "lemma":"",
         "tag":"pa"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:26",
@@ -3768,7 +3919,8 @@
         "lemma":"legs",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:27",
@@ -4011,7 +4163,8 @@
         "lemma":"chen",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:28",
@@ -4234,7 +4387,8 @@
         "lemma":"chen",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:29",
@@ -4287,7 +4441,8 @@
         "lemma":"dud",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:30",
@@ -4425,7 +4580,8 @@
         "lemma":"picchila",
         "tag":"SLN"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:31",
@@ -4568,7 +4724,8 @@
         "lemma":"sphur",
         "tag":"Compound, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:32",
@@ -4700,6 +4857,17 @@
         "unsandhied":"ḍāka-",
         "lemma":"ḍāka",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajra-ḍāka",
+        "lemma":"vajra ḍāka",
+        "type":"DEITY",
+        "words":[
+          23,
+          25
+        ]
       }
     ]
   },
@@ -4939,7 +5107,8 @@
         "lemma":"mkha",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:34",
@@ -5182,6 +5351,17 @@
         "lemma":"pa",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hai",
+        "lemma":"hai",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -5275,7 +5455,8 @@
         "lemma":"pai",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:36",
@@ -5513,7 +5694,8 @@
         "lemma":"ni",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:37",
@@ -5571,7 +5753,8 @@
         "lemma":"gyu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:38",
@@ -5603,6 +5786,17 @@
         "unsandhied":"stuti",
         "lemma":"stuti",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cakra-saṃvara-daṇḍaka",
+        "lemma":"cakra saṃvara daṇḍaka",
+        "type":"DEITY",
+        "words":[
+          1,
+          4
+        ]
       }
     ]
   },
@@ -5757,7 +5951,8 @@
         "lemma":"rdzogs",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:40",
@@ -5874,6 +6069,17 @@
         "unsandhied":"phab",
         "lemma":"phab",
         "tag":"_"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dznya",
+        "lemma":"dznya",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -6123,7 +6329,8 @@
         "lemma":"la",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T01_Vajraḍākadaṇḍakastotra_CUL:42",
@@ -6151,6 +6358,7 @@
         "lemma":"do",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
