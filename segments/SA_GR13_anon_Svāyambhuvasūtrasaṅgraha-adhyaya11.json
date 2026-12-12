@@ -40,7 +40,8 @@
         "lemma":"bhaj",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:1",
@@ -83,7 +84,8 @@
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:2",
@@ -121,7 +123,8 @@
         "lemma":"anupadrava",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:3",
@@ -164,7 +167,8 @@
         "lemma":"anindita",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:4",
@@ -207,7 +211,8 @@
         "lemma":"vara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:5",
@@ -250,7 +255,8 @@
         "lemma":"śaṃs",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:6",
@@ -288,7 +294,8 @@
         "lemma":"parigraha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:7",
@@ -331,7 +338,8 @@
         "lemma":"karman",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:8",
@@ -373,6 +381,35 @@
         "unsandhied":"darśane",
         "lemma":"darśana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kārtikyām",
+        "lemma":"kārttikī",
+        "type":"DATE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vaiśākhyām",
+        "lemma":"vaiśākhī",
+        "type":"DATE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"svarbhānoḥ",
+        "lemma":"svarbhānu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -417,7 +454,8 @@
         "lemma":"yaj",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:10",
@@ -455,6 +493,53 @@
         "lemma":"giri",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahendre",
+        "lemma":"mahendra",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"malaye",
+        "lemma":"malaya",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sahye",
+        "lemma":"sahya",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śrīśaile",
+        "lemma":"śrīśaila",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"himavat",
+        "lemma":"himavant",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -482,6 +567,26 @@
         "unsandhied":"parvate",
         "lemma":"parvata",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vindhye",
+        "lemma":"vindhya",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"śuktimat",
+        "lemma":"śuktimant",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -526,6 +631,26 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṅgāyām",
+        "lemma":"gaṅgā",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"yamunāyām",
+        "lemma":"yamunā",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -558,6 +683,35 @@
         "unsandhied":"nidhau",
         "lemma":"nidhi",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sarasvatyām",
+        "lemma":"sarasvatī",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"dṛṣadvatyām",
+        "lemma":"dṛṣadvatī",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"godāvaryām",
+        "lemma":"godāvarī",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -597,6 +751,26 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"narmadā",
+        "lemma":"narmadā",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pañcanade",
+        "lemma":"pañcanada",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -634,6 +808,26 @@
         "unsandhied":"upakaṇṭhataḥ",
         "lemma":"upakaṇṭha",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tuṅga",
+        "lemma":"tuṅga",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bhadra",
+        "lemma":"bhadra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -673,7 +867,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:17",
@@ -711,7 +906,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:18",
@@ -749,7 +945,8 @@
         "lemma":"vivarjay",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:19",
@@ -782,7 +979,8 @@
         "lemma":"vālukā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:20",
@@ -825,7 +1023,8 @@
         "lemma":"vivarjay",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:21",
@@ -863,7 +1062,8 @@
         "lemma":"dṛḍha",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:22",
@@ -911,7 +1111,8 @@
         "lemma":"mahī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:23",
@@ -949,7 +1150,8 @@
         "lemma":"parīkṣ",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:24",
@@ -997,7 +1199,8 @@
         "lemma":"prada",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:25",
@@ -1050,7 +1253,8 @@
         "lemma":"vad",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:26",
@@ -1093,7 +1297,8 @@
         "lemma":"pūray",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:27",
@@ -1126,7 +1331,8 @@
         "lemma":"sev",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:28",
@@ -1164,7 +1370,8 @@
         "lemma":"pariśri",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:29",
@@ -1202,7 +1409,8 @@
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:30",
@@ -1245,7 +1453,8 @@
         "lemma":"caturdaśī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:31",
@@ -1288,7 +1497,8 @@
         "lemma":"karman",
         "tag":"Case=Locative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:32",
@@ -1351,7 +1561,8 @@
         "lemma":"smṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:33",
@@ -1404,7 +1615,8 @@
         "lemma":"karman",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:34",
@@ -1447,7 +1659,8 @@
         "lemma":"daivata",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:35",
@@ -1495,7 +1708,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:36",
@@ -1533,6 +1747,17 @@
         "lemma":"adhidaivata",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pūṣa",
+        "lemma":"pūṣan",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -1565,6 +1790,17 @@
         "unsandhied":"caturdaśa",
         "lemma":"caturdaśan",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -1604,7 +1840,8 @@
         "lemma":"parityaj",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:39",
@@ -1632,7 +1869,8 @@
         "lemma":"samāhita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:40",
@@ -1675,7 +1913,8 @@
         "lemma":"ambara",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:41",
@@ -1708,7 +1947,8 @@
         "lemma":"upaleyapay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:42",
@@ -1751,7 +1991,8 @@
         "lemma":"śuci",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:43",
@@ -1794,7 +2035,8 @@
         "lemma":"vigraha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:44",
@@ -1837,7 +2079,8 @@
         "lemma":"bhūṣay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:45",
@@ -1875,7 +2118,8 @@
         "lemma":"vyavasthā",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:46",
@@ -1907,6 +2151,17 @@
         "unsandhied":"pañcagavyena",
         "lemma":"pañcagavya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1946,7 +2201,8 @@
         "lemma":"vāri",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:48",
@@ -1988,6 +2244,17 @@
         "unsandhied":"yajet",
         "lemma":"yaj",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śivam",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2037,6 +2304,17 @@
         "lemma":"tu",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śiva",
+        "lemma":"śiva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -2080,7 +2358,8 @@
         "lemma":"samparigraha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:51",
@@ -2123,7 +2402,8 @@
         "lemma":"kāray",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GR13_anon_Svāyambhuvasūtrasaṅgraha-adhyaya11:52",
@@ -2170,6 +2450,17 @@
         "unsandhied":"ekādaśa",
         "lemma":"ekādaśan",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"svāyambhuvasūtrasaṅgrahe",
+        "lemma":"svāyambhuvasūtrasaṅgraha",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   }
