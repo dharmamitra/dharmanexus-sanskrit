@@ -140,7 +140,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:1",
@@ -273,7 +274,8 @@
         "lemma":"samarpay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:2",
@@ -291,7 +293,8 @@
         "lemma":"vajrapañjara",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:3",
@@ -549,7 +552,8 @@
         "lemma":"de",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:4",
@@ -787,7 +791,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:5",
@@ -910,7 +915,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:6",
@@ -1043,7 +1049,8 @@
         "lemma":"śūla",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:7",
@@ -1140,6 +1147,17 @@
         "unsandhied":"mantreṇa",
         "lemma":"mantra",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indra",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -1249,7 +1267,8 @@
         "lemma":"dang",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:9",
@@ -1482,7 +1501,8 @@
         "lemma":"rnams",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:10",
@@ -1715,7 +1735,8 @@
         "lemma":"ma",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:11",
@@ -1763,7 +1784,8 @@
         "lemma":"byo",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:12",
@@ -1836,6 +1858,35 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yama-anta-kṛt",
+        "lemma":"yama anta kṛt",
+        "type":"DEITY",
+        "words":[
+          2,
+          5
+        ]
+      },
+      {
+        "text":"indra",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"upendrān",
+        "lemma":"upendra",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1903,6 +1954,26 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prajñā-anta-kṛt",
+        "lemma":"prajñā anta kṛt",
+        "type":"DEITY",
+        "words":[
+          2,
+          5
+        ]
+      },
+      {
+        "text":"yamān",
+        "lemma":"yama",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -1972,6 +2043,26 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"padma-anta-kṛt",
+        "lemma":"padma anta kṛt",
+        "type":"DEITY",
+        "words":[
+          2,
+          5
+        ]
+      },
+      {
+        "text":"nāgān",
+        "lemma":"nāga",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -2040,6 +2131,26 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vighna-anta-kṛt",
+        "lemma":"vighna anta kṛt",
+        "type":"DEITY",
+        "words":[
+          2,
+          5
+        ]
+      },
+      {
+        "text":"kuverān",
+        "lemma":"kuvera",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -2097,6 +2208,26 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"acala",
+        "lemma":"acala",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"īśānān",
+        "lemma":"īśāna",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2156,6 +2287,26 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ṭakkirāja",
+        "lemma":"ṭakkirāja",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"agnīn",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2214,6 +2365,26 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nīladaṇḍa",
+        "lemma":"nīladaṇḍa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"nairṛtīn",
+        "lemma":"nairṛti",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2271,6 +2442,26 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābala",
+        "lemma":"mahābala",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vāyūn",
+        "lemma":"vāyu",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2345,6 +2536,44 @@
         "lemma":"phaṭ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"uṣṇīṣa-cakravartin",
+        "lemma":"uṣṇīṣa cakravartin",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      },
+      {
+        "text":"arka",
+        "lemma":"arka",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"candra",
+        "lemma":"candra",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"pitāmahān",
+        "lemma":"pitāmaha",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -2412,6 +2641,26 @@
         "unsandhied":"phaṭ",
         "lemma":"phaṭ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sumbha",
+        "lemma":"sumbha",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vemacitri",
+        "lemma":"vemacitrin",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2626,7 +2875,8 @@
         "lemma":"sarba",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:23",
@@ -2849,7 +3099,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:24",
@@ -3117,7 +3368,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:25",
@@ -3220,7 +3472,8 @@
         "lemma":"hum",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:26",
@@ -3347,6 +3600,17 @@
         "unsandhied":"paścima-",
         "lemma":"paścima",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"uṣṇīṣasya",
+        "lemma":"uṣṇīṣa",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
       }
     ]
   },
@@ -3581,7 +3845,8 @@
         "lemma":"bar",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:28",
@@ -3679,7 +3944,8 @@
         "lemma":"pūjay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:29",
@@ -3917,7 +4183,8 @@
         "lemma":"par",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:30",
@@ -4045,7 +4312,8 @@
         "lemma":"adhimuc",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:31",
@@ -4093,7 +4361,8 @@
         "lemma":"byao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:32",
@@ -4126,7 +4395,8 @@
         "lemma":"o",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T14_Jagaddarpaṇa_Kriyāsamuccaya-Vighnakīlana:33",
@@ -4159,6 +4429,7 @@
         "lemma":"gao",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
