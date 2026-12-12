@@ -60,6 +60,26 @@
         "lemma":"yudhiṣṭira",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaurava",
+        "lemma":"kaurava",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"yudhiṣṭiraḥ",
+        "lemma":"yudhiṣṭira",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -123,7 +143,8 @@
         "lemma":"prakṛ",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:2",
@@ -196,7 +217,8 @@
         "lemma":"bhū",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:3",
@@ -254,7 +276,8 @@
         "lemma":"samalaṃkṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:4",
@@ -337,7 +360,8 @@
         "lemma":"prabhā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:5",
@@ -415,7 +439,8 @@
         "lemma":"iṣ",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:6",
@@ -498,6 +523,17 @@
         "lemma":"anagha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍavāḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -570,6 +606,26 @@
         "unsandhied":"kṛtam",
         "lemma":"kṛ",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yudhiṣṭhiraḥ",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -649,6 +705,35 @@
         "lemma":"uta",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevam",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"rāmam",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"pāṇḍavaḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -711,6 +796,26 @@
         "unsandhied":"bhṛśam",
         "lemma":"bhṛśam",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīn",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"pāṇḍavāḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -775,6 +880,26 @@
         "lemma":"śārṅgadhanvan",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevasya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śārṅgadhanvanaḥ",
+        "lemma":"śārṅgadhanvan",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -837,6 +962,17 @@
         "unsandhied":"samupāviśan",
         "lemma":"samupaviś",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍavāḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -910,6 +1046,44 @@
         "unsandhied":"rathāḥ",
         "lemma":"ratha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"andhakāḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vṛṣṇibhiḥ",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vāsudevasya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"bhojāḥ",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -988,6 +1162,17 @@
         "unsandhied":"coditāḥ",
         "lemma":"coday",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -1077,6 +1262,35 @@
         "lemma":"tad",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"andhakāḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"bhojāḥ",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1150,6 +1364,53 @@
         "lemma":"āgam",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viśvāmitram",
+        "lemma":"viśvāmitra",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kaṇvam",
+        "lemma":"kaṇva",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"nāradam",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"sāraṇa",
+        "lemma":"sāraṇa",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"dvārakā",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -1217,6 +1478,17 @@
         "unsandhied":"nipīḍitāḥ",
         "lemma":"nipīḍay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sāmbam",
+        "lemma":"sāmba",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1290,6 +1562,17 @@
         "unsandhied":"janayiṣyati",
         "lemma":"janay",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"babhroḥ",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -1369,7 +1652,8 @@
         "lemma":"narādhipa",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:19",
@@ -1426,6 +1710,44 @@
         "unsandhied":"janayiṣyati",
         "lemma":"janay",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vāsudevasya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"sāmboyam",
+        "lemma":"sāmboya",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -1500,6 +1822,26 @@
         "lemma":"janārdana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"janārdanau",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -1567,6 +1909,26 @@
         "unsandhied":"vetsyati",
         "lemma":"vid",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"halāyudhaḥ",
+        "lemma":"halāyudha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kṛṣṇam",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -1656,7 +2018,8 @@
         "lemma":"yā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:23",
@@ -1739,6 +2102,26 @@
         "lemma":"tad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīn",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"madhusūdanaḥ",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -1816,6 +2199,26 @@
         "unsandhied":"prabhuḥ",
         "lemma":"prabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hṛṣīkeśaḥ",
+        "lemma":"hṛṣīkeśa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kṛtāntam",
+        "lemma":"kṛtānta",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -1930,6 +2333,35 @@
         "lemma":"niveday",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sāmbaḥ",
+        "lemma":"sāmba",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -2008,7 +2440,8 @@
         "lemma":"śāsana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:27",
@@ -2075,6 +2508,44 @@
         "unsandhied":"mahātmanaḥ",
         "lemma":"mahātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"āhukasya",
+        "lemma":"āhuka",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"janārdanasya",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"rāmasya",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"babhroḥ",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -2153,6 +2624,26 @@
         "unsandhied":"vāsibhiḥ",
         "lemma":"vāsin",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -2247,7 +2738,8 @@
         "lemma":"bāndhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:30",
@@ -2320,7 +2812,8 @@
         "lemma":"mahātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:31",
@@ -2443,6 +2936,44 @@
         "lemma":"udghoṣaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakāyām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"gāndhārī",
+        "lemma":"gāndhārī",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -2495,6 +3026,26 @@
         "unsandhied":"adhyāyaḥ",
         "lemma":"adhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -2553,6 +3104,26 @@
         "unsandhied":"nityaśas",
         "lemma":"nityaśas",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"andhakaiḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2627,6 +3198,17 @@
         "lemma":"kvacid",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -2694,6 +3276,26 @@
         "unsandhied":"romaharṣaṇāḥ",
         "lemma":"romaharṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -2808,6 +3410,17 @@
         "lemma":"hi",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -2870,6 +3483,26 @@
         "unsandhied":"bhārata",
         "lemma":"bhārata",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -2938,6 +3571,35 @@
         "unsandhied":"tathā",
         "lemma":"tathā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍarāḥ",
+        "lemma":"pāṇḍara",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"andhakānām",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -3016,6 +3678,17 @@
         "unsandhied":"api",
         "lemma":"api",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ajāḥ",
+        "lemma":"aja",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -3100,6 +3773,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇayaḥ",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3183,6 +3867,26 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"janārdanau",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -3235,6 +3939,17 @@
         "unsandhied":"pṛthak",
         "lemma":"pṛthak",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nīlalohita",
+        "lemma":"nīlalohita",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3299,7 +4014,8 @@
         "lemma":"parivāray",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:44",
@@ -3351,6 +4067,17 @@
         "unsandhied":"narādhipa",
         "lemma":"narādhipa",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -3420,7 +4147,8 @@
         "lemma":"kaścana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:46",
@@ -3498,7 +4226,8 @@
         "lemma":"kathaṃcana",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:47",
@@ -3560,6 +4289,26 @@
         "unsandhied":"svanāḥ",
         "lemma":"svana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3628,6 +4377,17 @@
         "unsandhied":"idam",
         "lemma":"idam",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hṛṣīkeśaḥ",
+        "lemma":"hṛṣīkeśa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -3712,6 +4472,26 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāhuṇā",
+        "lemma":"rāhu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"bhārate",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -3785,6 +4565,26 @@
         "lemma":"madhusūdana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"janārdanaḥ",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"madhusūdanaḥ",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -3852,6 +4652,17 @@
         "unsandhied":"samupasthitam",
         "lemma":"samupasthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gāndhārī",
+        "lemma":"gāndhārī",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -3925,6 +4736,17 @@
         "unsandhied":"dāruṇān",
         "lemma":"dāruṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yudhiṣṭhiraḥ",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -4004,6 +4826,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevaḥ",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -4076,6 +4909,17 @@
         "unsandhied":"ṛṣabhāḥ",
         "lemma":"ṛṣabha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"keśava",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -4215,6 +5059,53 @@
         "lemma":"pūrvaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakāyām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"prabhāsa-kṣetra",
+        "lemma":"prabhāsa kṣetra",
+        "type":"PLACE",
+        "words":[
+          15,
+          17
+        ]
+      }
     ]
   },
   {
@@ -4328,6 +5219,62 @@
         "lemma":"paraspara",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"maṇi",
+        "lemma":"maṇi",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"satyabhāmā",
+        "lemma":"satyabhāmā",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"sātyakinā",
+        "lemma":"sātyaki",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"kṛtavarmaṇaḥ",
+        "lemma":"kṛtavarman",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"kṛtavarma",
+        "lemma":"kṛtavarman",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"sātyaki",
+        "lemma":"sātyaki",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -4380,6 +5327,26 @@
         "unsandhied":"adhyāyaḥ",
         "lemma":"adhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -4449,6 +5416,17 @@
         "lemma":"paridhāv",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -4511,6 +5489,26 @@
         "unsandhied":"bhayānakāḥ",
         "lemma":"bhayānaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"andhakān",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -4585,7 +5583,8 @@
         "lemma":"bhayānaka",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:61",
@@ -4657,6 +5656,44 @@
         "unsandhied":"tadā",
         "lemma":"tadā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"agni",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vajranābham",
+        "lemma":"vajranābha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -4750,6 +5787,17 @@
         "unsandhied":"vāhāḥ",
         "lemma":"vāha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dārukasya",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -4859,6 +5907,26 @@
         "lemma":"yātrā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"janārdanābhyām",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -4932,7 +6000,8 @@
         "lemma":"āyā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:65",
@@ -5010,6 +6079,26 @@
         "lemma":"ṛṣabha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -5083,7 +6172,8 @@
         "lemma":"coday",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:67",
@@ -5166,7 +6256,8 @@
         "lemma":"tejas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:68",
@@ -5238,6 +6329,26 @@
         "unsandhied":"tadā",
         "lemma":"tadā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prabhāse",
+        "lemma":"prabhāsa",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"yādavāḥ",
+        "lemma":"yādava",
+        "type":"POLITY",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -5327,6 +6438,17 @@
         "lemma":"viśārada",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"uddhava",
+        "lemma":"uddhava",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -5394,6 +6516,26 @@
         "unsandhied":"hariḥ",
         "lemma":"hari",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"hariḥ",
+        "lemma":"hari",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -5473,6 +6615,35 @@
         "lemma":"rodas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"uddhavam",
+        "lemma":"uddhava",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -5551,7 +6722,8 @@
         "lemma":"samanvita",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:73",
@@ -5623,6 +6795,17 @@
         "unsandhied":"tejasām",
         "lemma":"tejas",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prabhāse",
+        "lemma":"prabhāsa",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -5697,6 +6880,53 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kṛtavarmaṇā",
+        "lemma":"kṛtavarman",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"yuyudhānaḥ",
+        "lemma":"yuyudhāna",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"gadaḥ",
+        "lemma":"gada",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"babhruḥ",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -5759,6 +6989,26 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yuyudhānaḥ",
+        "lemma":"yuyudhāna",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kṛtavarmāṇam",
+        "lemma":"kṛtavarman",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -5843,6 +7093,17 @@
         "lemma":"kṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hārdikya",
+        "lemma":"hārdikya",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -5910,6 +7171,35 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yuyudhānena",
+        "lemma":"yuyudhāna",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pradyumnaḥ",
+        "lemma":"pradyumna",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"hārdikyam",
+        "lemma":"hārdikya",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -5994,6 +7284,17 @@
         "lemma":"pāṇi",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"hārdikyaḥ",
+        "lemma":"hārdikya",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -6066,6 +7367,17 @@
         "unsandhied":"pātitaḥ",
         "lemma":"pātay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhūriśravāḥ",
+        "lemma":"bhūriśravas",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -6155,6 +7467,17 @@
         "lemma":"manyumat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavaḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -6227,6 +7550,35 @@
         "unsandhied":"madhusūdanam",
         "lemma":"madhusūdana",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"satrājitaḥ",
+        "lemma":"satrājit",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"sātyakiḥ",
+        "lemma":"sātyaki",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"madhusūdanam",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -6326,6 +7678,44 @@
         "lemma":"brū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavasya",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"satyabhāmā",
+        "lemma":"satyabhāmā",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"janārdanam",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"sātyakiḥ",
+        "lemma":"sātyaki",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -6388,6 +7778,35 @@
         "unsandhied":"dyute",
         "lemma":"dyuti",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"draupadeyānām",
+        "lemma":"draupadeya",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"dhṛṣṭadyumna",
+        "lemma":"dhṛṣṭadyumna",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śikhaṇḍinoḥ",
+        "lemma":"śikhaṇḍin",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -6452,6 +7871,26 @@
         "lemma":"kṛtavarman",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"droṇaputra",
+        "lemma":"droṇaputra",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"kṛtavarmaṇā",
+        "lemma":"kṛtavarman",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -6500,7 +7939,8 @@
         "lemma":"sumadhyamā",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:86",
@@ -6563,6 +8003,26 @@
         "lemma":"kṛtavarman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavasya",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kṛtavarmaṇaḥ",
+        "lemma":"kṛtavarman",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -6615,6 +8075,26 @@
         "unsandhied":"tadā",
         "lemma":"tadā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yuyudhānam",
+        "lemma":"yuyudhāna",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"hṛṣīkeśaḥ",
+        "lemma":"hṛṣīkeśa",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -6684,6 +8164,35 @@
         "lemma":"parivāray",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhoja",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"andhakāḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"śaineyam",
+        "lemma":"śaineya",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -6751,6 +8260,17 @@
         "unsandhied":"paryayam",
         "lemma":"paryaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"janārdanaḥ",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -6835,6 +8355,17 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yuyudhānam",
+        "lemma":"yuyudhāna",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -6897,6 +8428,35 @@
         "unsandhied":"sutam",
         "lemma":"suta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaineye",
+        "lemma":"śaineya",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"rukmiṇinandanaḥ",
+        "lemma":"rukmiṇinandana",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"śineḥ",
+        "lemma":"śini",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -7016,6 +8576,35 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhojaiḥ",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sātyakiḥ",
+        "lemma":"sātyaki",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"andhakaiḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -7089,6 +8678,35 @@
         "lemma":"keśava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śaineyam",
+        "lemma":"śaineya",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"yadunandanaḥ",
+        "lemma":"yadunandana",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"keśavaḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -7161,6 +8779,17 @@
         "unsandhied":"bhavan",
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -7239,6 +8868,53 @@
         "unsandhied":"coditāḥ",
         "lemma":"coday",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"loka",
+        "lemma":"loka",
+        "type":"POLITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"andhakāḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhojāḥ",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śinayaḥ",
+        "lemma":"śini",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vṛṣṇayaḥ",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -7323,7 +8999,8 @@
         "lemma":"vibhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:97",
@@ -7401,7 +9078,8 @@
         "lemma":"pārthiva",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:98",
@@ -7484,7 +9162,8 @@
         "lemma":"dṛḍha",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:99",
@@ -7551,6 +9230,17 @@
         "unsandhied":"parasparam",
         "lemma":"paraspara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -7630,6 +9320,26 @@
         "lemma":"kaścit",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kukura",
+        "lemma":"kukura",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"andhakāḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -7703,6 +9413,17 @@
         "lemma":"madhusūdana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"madhusūdanaḥ",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -7775,6 +9496,53 @@
         "unsandhied":"manyumān",
         "lemma":"manyumat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sāmbam",
+        "lemma":"sāmba",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"cārudeṣṇam",
+        "lemma":"cārudeṣṇa",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"mādhavaḥ",
+        "lemma":"mādhava",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"pradyumnam",
+        "lemma":"pradyumna",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"aniruddham",
+        "lemma":"aniruddha",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -7859,6 +9627,17 @@
         "lemma":"dhara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gadam",
+        "lemma":"gada",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -7937,6 +9716,35 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"babhruḥ",
+        "lemma":"babhru",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"dārukaḥ",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"dāśārham",
+        "lemma":"dāśārha",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -8009,6 +9817,26 @@
         "unsandhied":"saḥ",
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"acyuta",
+        "lemma":"acyuta",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rāmasya",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -8133,6 +9961,89 @@
         "lemma":"sarpa",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yādaveṣu",
+        "lemma":"yādava",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"babhru",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"dārukābhyām",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"balabhadram",
+        "lemma":"balabhadra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"pāṇḍavān",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"dāruka",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"balabhadreṇa",
+        "lemma":"balabhadra",
+        "type":"PERSON",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -8256,6 +10167,35 @@
         "lemma":"pūrvaka",
         "tag":"SAN"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -8308,6 +10248,26 @@
         "unsandhied":"udhyāyaḥ",
         "lemma":"udhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -8447,6 +10407,71 @@
         "lemma":"dāruka",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dārukaḥ",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"keśavaḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"babhruḥ",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rāmasya",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"rāmam",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      },
+      {
+        "text":"dārukam",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
+      }
     ]
   },
   {
@@ -8549,6 +10574,44 @@
         "unsandhied":"śāpāt",
         "lemma":"śāpa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kurūn",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"pārthāya",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"yadūnām",
+        "lemma":"yadu",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"ūrjunaḥ",
+        "lemma":"ūrjuna",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -8663,6 +10726,53 @@
         "lemma":"vākya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kurūn",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"dārukaḥ",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"dāruke",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"keśavaḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"babhrum",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -8776,6 +10886,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavena",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -8878,6 +10999,26 @@
         "unsandhied":"lubdhakasya",
         "lemma":"lubdhaka",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavasya",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"babhrum",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -8992,6 +11133,35 @@
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"babhrum",
+        "lemma":"babhru",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -9039,6 +11209,26 @@
         "unsandhied":"vākyam",
         "lemma":"vākya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dvāravatīm",
+        "lemma":"dvāravatī",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"janārdanaḥ",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -9117,6 +11307,26 @@
         "unsandhied":"samāgamiṣye",
         "lemma":"samāgam",
         "tag":"Tense=Future, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dhanañjayasya",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rāmaḥ",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -9276,6 +11486,44 @@
         "lemma":"vana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yadūnām",
+        "lemma":"yadu",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kuru",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"yadubhiḥ",
+        "lemma":"yadu",
+        "type":"POLITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"rāmeṇa",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          27,
+          28
+        ]
+      }
     ]
   },
   {
@@ -9384,6 +11632,17 @@
         "lemma":"tad",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇā",
+        "lemma":"kṛṣṇā",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -9487,6 +11746,26 @@
         "lemma":"agrya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavaḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"savyasācī",
+        "lemma":"savyasācin",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -9549,6 +11828,26 @@
         "unsandhied":"eva",
         "lemma":"eva",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavaḥ",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"rāmam",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -9698,7 +11997,8 @@
         "lemma":"ānana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:122",
@@ -9750,6 +12050,17 @@
         "unsandhied":"pratyagṛhṇāt",
         "lemma":"pratigrah",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sāgaraḥ",
+        "lemma":"sāgara",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -9848,6 +12159,98 @@
         "unsandhied":"puṇḍarīkaḥ",
         "lemma":"puṇḍarīka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kārkoṭakaḥ",
+        "lemma":"kārkoṭaka",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vāsukiḥ",
+        "lemma":"vāsuki",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"takṣakaḥ",
+        "lemma":"takṣaka",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"pṛthuśravāḥ",
+        "lemma":"pṛthuśravas",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"aruṇaḥ",
+        "lemma":"aruṇa",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"kuñjaraḥ",
+        "lemma":"kuñjara",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"miśrī",
+        "lemma":"miśrin",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"śaṅkhaḥ",
+        "lemma":"śaṅkha",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"kumudaḥ",
+        "lemma":"kumuda",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"puṇḍarīkaḥ",
+        "lemma":"puṇḍarīka",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
       }
     ]
   },
@@ -9982,6 +12385,98 @@
         "lemma":"deva",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dhṛtarāṣṭraḥ",
+        "lemma":"dhṛtarāṣṭra",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"hrādaḥ",
+        "lemma":"hrāda",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"krodhaḥ",
+        "lemma":"krodha",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śini-pṛṣṭhaḥ",
+        "lemma":"śini pṛṣṭha",
+        "type":"DEITY",
+        "words":[
+          6,
+          8
+        ]
+      },
+      {
+        "text":"niketuḥ",
+        "lemma":"niketu",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"cakramanda",
+        "lemma":"cakramanda",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"atiṣaṇḍau",
+        "lemma":"atiṣaṇḍa",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"vimukhaḥ",
+        "lemma":"vimukha",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"aśvadhiḥ",
+        "lemma":"aśvadhi",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      },
+      {
+        "text":"varuṇaḥ",
+        "lemma":"varuṇa",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -10034,6 +12529,17 @@
         "unsandhied":"sattvam",
         "lemma":"sattva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"saṅkarṣaṇam",
+        "lemma":"saṃkarṣaṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -10132,6 +12638,17 @@
         "unsandhied":"tejāḥ",
         "lemma":"tejas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevaḥ",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -10261,6 +12778,35 @@
         "lemma":"kṛṣṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gāndhāryā",
+        "lemma":"gāndhārī",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"durvāsasā",
+        "lemma":"durvāsas",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -10359,6 +12905,35 @@
         "lemma":"nitya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahmadevaḥ",
+        "lemma":"brahmadeva",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"govinda",
+        "lemma":"govinda",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"vāsudevaḥ",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -10456,6 +13031,35 @@
         "unsandhied":"sannirodham",
         "lemma":"saṃnirodha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"undhaka",
+        "lemma":"undhaka",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kuru",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -10574,6 +13178,17 @@
         "unsandhied":"vid",
         "lemma":"vid",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"durvāsa",
+        "lemma":"durvāsa",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -10723,6 +13338,26 @@
         "lemma":"vyadh",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"kṛṣṇam",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -10841,7 +13476,8 @@
         "lemma":"rūpa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:133",
@@ -10944,7 +13580,8 @@
         "lemma":"deha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:134",
@@ -11006,6 +13643,17 @@
         "unsandhied":"lakṣmyā",
         "lemma":"lakṣmī",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -11120,6 +13768,53 @@
         "lemma":"prajā",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsava",
+        "lemma":"vāsava",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"aśvinau",
+        "lemma":"aśvin",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"rudra",
+        "lemma":"rudra",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"ādityāḥ",
+        "lemma":"āditya",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"marutaḥ",
+        "lemma":"marut",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -11233,6 +13928,17 @@
         "lemma":"yoga",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇaḥ",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -11330,6 +14036,17 @@
         "unsandhied":"pūjyamānaḥ",
         "lemma":"pūjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part, Voice=Passive"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"madhusūdanaḥ",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -11438,6 +14155,17 @@
         "unsandhied":"abhyanandat",
         "lemma":"abhinand",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"puruhūtaḥ",
+        "lemma":"puruhūta",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
       }
     ]
   },
@@ -11552,6 +14280,26 @@
         "lemma":"tap",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śārṅgadhanvan",
+        "lemma":"śārṅgadhanvan",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kaṃsa",
+        "lemma":"kaṃsa",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -11665,7 +14413,8 @@
         "lemma":"mūrti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:141",
@@ -11788,6 +14537,17 @@
         "lemma":"rājan",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāṇī",
+        "lemma":"vāṇī",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -11896,7 +14656,8 @@
         "lemma":"deva",
         "tag":"Case=Vocative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:143",
@@ -12014,6 +14775,17 @@
         "lemma":"indra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -12117,6 +14889,80 @@
         "lemma":"gamana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dārukeṇa",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"hāstinapuram",
+        "lemma":"hāstinapura",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"pāṇḍaveṣu",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"yādava",
+        "lemma":"yādava",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"arjunena",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"dvārakām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"rukmiṇī",
+        "lemma":"rukmiṇī",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"vasudeva",
+        "lemma":"vasudeva",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -12169,6 +15015,26 @@
         "unsandhied":"udhyāyaḥ",
         "lemma":"udhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -12243,6 +15109,44 @@
         "lemma":"abhisaṃhṛ",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dārukaḥ",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kurūn",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pārtham",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vṛṣṇīn",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -12310,6 +15214,44 @@
         "unsandhied":"bhavan",
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vārṣṇeyān",
+        "lemma":"vārṣṇeya",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bhojān",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"janamejaya",
+        "lemma":"janamejaya",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"pāṇḍavāḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -12399,6 +15341,26 @@
         "lemma":"brū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ṛjunaḥ",
+        "lemma":"ṛjuna",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"keśavasya",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -12476,6 +15438,35 @@
         "unsandhied":"striyam",
         "lemma":"strī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"dārukeṇa",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"dvārakām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -12560,6 +15551,17 @@
         "lemma":"vikruś",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārtham",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -12632,6 +15634,26 @@
         "unsandhied":"āgatam",
         "lemma":"āgam",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudeva",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"arjunam",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -12710,6 +15732,35 @@
         "unsandhied":"aśakat",
         "lemma":"śak",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kauravyaḥ",
+        "lemma":"kauravya",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"ūrjunaḥ",
+        "lemma":"ūrjuna",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -12799,6 +15850,26 @@
         "lemma":"graha",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -12872,7 +15943,8 @@
         "lemma":"hrada",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:155",
@@ -12944,6 +16016,44 @@
         "unsandhied":"iva",
         "lemma":"iva",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"dvārakām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vaitaraṇīm",
+        "lemma":"vaitaraṇī",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -13017,6 +16127,26 @@
         "unsandhied":"yathā",
         "lemma":"yathā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunaḥ",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -13101,6 +16231,35 @@
         "lemma":"tala",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -13158,6 +16317,44 @@
         "unsandhied":"dhanañjayam",
         "lemma":"dhanaṃjaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sātrājitī",
+        "lemma":"sātrājitī",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"satyabhāmā",
+        "lemma":"satyabhāmā",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"rukmiṇī",
+        "lemma":"rukmiṇī",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"dhanañjayam",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -13222,7 +16419,8 @@
         "lemma":"upasthā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:160",
@@ -13299,6 +16497,26 @@
         "unsandhied":"āgamat",
         "lemma":"āgam",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"govindam",
+        "lemma":"govinda",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pāṇḍavaḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -13433,6 +16651,53 @@
         "lemma":"pūrvaka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vasudevena",
+        "lemma":"vasudeva",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"june",
+        "lemma":"juna",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"yādava",
+        "lemma":"yādava",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -13485,6 +16750,26 @@
         "unsandhied":"adhyāyaḥ",
         "lemma":"adhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -13548,6 +16833,26 @@
         "unsandhied":"nandanaḥ",
         "lemma":"nandana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mānakadundubhim",
+        "lemma":"mānakadundubhi",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kuru",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -13627,6 +16932,26 @@
         "lemma":"bhārata",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -13699,6 +17024,17 @@
         "unsandhied":"han",
         "lemma":"han",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ānakadundubhiḥ",
+        "lemma":"ānakadundubhi",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -13828,6 +17164,26 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunaḥ",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śaurim",
+        "lemma":"śauri",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -13916,6 +17272,26 @@
         "lemma":"durmanas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"urjuna",
+        "lemma":"urjuna",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"arjuna",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -13998,6 +17374,35 @@
         "unsandhied":"gatāḥ",
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"arjuna",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"vṛṣṇayaḥ",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -14082,6 +17487,35 @@
         "lemma":"yad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pradyumnaḥ",
+        "lemma":"pradyumna",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"yuyudhānaḥ",
+        "lemma":"yuyudhāna",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -14164,6 +17598,44 @@
         "unsandhied":"dhanañjaya",
         "lemma":"dhanaṃjaya",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kuru",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"dhanañjaya",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -14253,6 +17725,53 @@
         "lemma":"kāraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śaineyam",
+        "lemma":"śaineya",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"hārdikyam",
+        "lemma":"hārdikya",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"arjuna",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"akrūram",
+        "lemma":"akrūra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"raukmiṇeyam",
+        "lemma":"raukmiṇeya",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -14330,6 +17849,53 @@
         "unsandhied":"madhusūdanaḥ",
         "lemma":"madhusūdana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"keśinam",
+        "lemma":"keśin",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kaṃsam",
+        "lemma":"kaṃsa",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"caidyam",
+        "lemma":"caidya",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"madhusūdanaḥ",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
       }
     ]
   },
@@ -14409,6 +17975,62 @@
         "lemma":"pārthiva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ekalavyam",
+        "lemma":"ekalavya",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"kāliṅga",
+        "lemma":"kāliṅga",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"māgadhān",
+        "lemma":"māgadha",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"gāndhārān",
+        "lemma":"gāndhāra",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"kāśi",
+        "lemma":"kāśi",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"maru-bhūmau",
+        "lemma":"maru bhūmi",
+        "type":"PERSON",
+        "words":[
+          10,
+          12
+        ]
+      }
     ]
   },
   {
@@ -14476,6 +18098,17 @@
         "unsandhied":"madhusūdanaḥ",
         "lemma":"madhusūdana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"madhusūdanaḥ",
+        "lemma":"madhusūdana",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -14555,6 +18188,35 @@
         "lemma":"acyuta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāradaḥ",
+        "lemma":"nārada",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"govindam",
+        "lemma":"govinda",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"acyutam",
+        "lemma":"acyuta",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -14627,6 +18289,17 @@
         "unsandhied":"putrakaḥ",
         "lemma":"putraka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"adhokṣajaḥ",
+        "lemma":"adhokṣaja",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -14716,6 +18389,17 @@
         "lemma":"prabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gāndhāryāḥ",
+        "lemma":"gāndhārī",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -14794,6 +18478,17 @@
         "lemma":"tejas",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"aśvatthāmnā",
+        "lemma":"aśvatthāman",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -14852,7 +18547,8 @@
         "lemma":"tvad",
         "tag":"Case=Genitive, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:180",
@@ -14939,6 +18635,17 @@
         "unsandhied":"abravīt",
         "lemma":"brū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -15048,6 +18755,35 @@
         "lemma":"mahat",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bībhatsuḥ",
+        "lemma":"bībhatsu",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"dvāravatīm",
+        "lemma":"dvāravatī",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -15136,7 +18872,8 @@
         "lemma":"vicāraṇā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:183",
@@ -15229,6 +18966,35 @@
         "lemma":"mādhava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunam",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"phalgunam",
+        "lemma":"phalguna",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"mādhava",
+        "lemma":"mādhava",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -15302,6 +19068,26 @@
         "lemma":"aurdhvadehika",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍavaḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"bībhatsuḥ",
+        "lemma":"bībhatsu",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -15364,6 +19150,17 @@
         "unsandhied":"plāvayiṣyati",
         "lemma":"plāvay",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dhanañjaye",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -15448,6 +19245,17 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāmeṇa",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -15530,6 +19338,17 @@
         "unsandhied":"prabho",
         "lemma":"prabhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hṛṣīkeśaḥ",
+        "lemma":"hṛṣīkeśa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -15629,6 +19448,26 @@
         "lemma":"karśay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rāma",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"keśavau",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -15721,6 +19560,35 @@
         "unsandhied":"kuru",
         "lemma":"kṛ",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍava",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -15820,7 +19688,8 @@
         "lemma":"sūdana",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:191",
@@ -15952,6 +19821,44 @@
         "unsandhied":"yogena",
         "lemma":"yoga",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunena",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vasudeva",
+        "lemma":"vasudeva",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"dvārakāyāḥ",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"indraprastham",
+        "lemma":"indraprastha",
+        "type":"PLACE",
+        "words":[
+          17,
+          18
+        ]
       }
     ]
   },
@@ -16086,6 +19993,26 @@
         "lemma":"yādava",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajrārjuna",
+        "lemma":"vajrārjuna",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"arjunena",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -16144,6 +20071,26 @@
         "lemma":"gamana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rukmiṇī",
+        "lemma":"rukmiṇī",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"satyabhāmā",
+        "lemma":"satyabhāmā",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -16196,6 +20143,26 @@
         "unsandhied":"udhyāyaḥ",
         "lemma":"udhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -16264,6 +20231,26 @@
         "unsandhied":"ha",
         "lemma":"ha",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vasudevam",
+        "lemma":"vasudeva",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -16348,6 +20335,26 @@
         "lemma":"prabhu",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"madhubhiḥ",
+        "lemma":"madhu",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -16420,6 +20427,53 @@
         "unsandhied":"vayam",
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhīmasenaḥ",
+        "lemma":"bhīmasena",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"sahadevaḥ",
+        "lemma":"sahadeva",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"pāṇḍavaḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"nakulaḥ",
+        "lemma":"nakula",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"yājñasenī",
+        "lemma":"yājñasenī",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -16514,7 +20568,8 @@
         "lemma":"vara",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:199",
@@ -16627,6 +20682,44 @@
         "lemma":"dhanaṃjaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"indraprastham",
+        "lemma":"indraprastha",
+        "type":"PLACE",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"dārukam",
+        "lemma":"dāruka",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"dhanañjayaḥ",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          20,
+          21
+        ]
+      }
     ]
   },
   {
@@ -16669,6 +20762,17 @@
         "unsandhied":"ciram",
         "lemma":"ciram",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -16743,6 +20847,44 @@
         "lemma":"bhuja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"sudharmām",
+        "lemma":"sudharmā",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"yādavīm",
+        "lemma":"yādava",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"arjunaḥ",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -16816,7 +20958,8 @@
         "lemma":"upasthā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:203",
@@ -16894,6 +21037,17 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -16967,6 +21121,35 @@
         "lemma":"plāvay",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śakraprastham",
+        "lemma":"śakraprastha",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -17029,6 +21212,26 @@
         "unsandhied":"bhaviṣyati",
         "lemma":"bhū",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajraḥ",
+        "lemma":"vajra",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"śakraprasthe",
+        "lemma":"śakraprastha",
+        "type":"PLACE",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -17098,7 +21301,8 @@
         "lemma":"ciram",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:207",
@@ -17181,6 +21385,17 @@
         "lemma":"samutsuka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthena",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -17243,6 +21458,26 @@
         "unsandhied":"abhipariplutaḥ",
         "lemma":"abhipariplu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"keśavasya",
+        "lemma":"keśava",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -17317,6 +21552,26 @@
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śauriḥ",
+        "lemma":"śauri",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vasudevaḥ",
+        "lemma":"vasudeva",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -17384,6 +21639,17 @@
         "unsandhied":"yoṣitām",
         "lemma":"yoṣit",
         "tag":"Case=Genitive, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vasudevasya",
+        "lemma":"vasudeva",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -17453,7 +21719,8 @@
         "lemma":"strī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:212",
@@ -17525,6 +21792,44 @@
         "unsandhied":"varāḥ",
         "lemma":"vara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"devakī",
+        "lemma":"devakī",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhadrā",
+        "lemma":"bhadrā",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"madirā",
+        "lemma":"madirā",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"rohiṇī",
+        "lemma":"rohiṇī",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -17598,6 +21903,35 @@
         "unsandhied":"tadā",
         "lemma":"tadā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śaurim",
+        "lemma":"śauri",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -17677,6 +22011,17 @@
         "lemma":"ṛṣabha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakā",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -17745,7 +22090,8 @@
         "lemma":"samāyā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:216",
@@ -17828,7 +22174,8 @@
         "lemma":"sahasraśas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:217",
@@ -17901,7 +22248,8 @@
         "lemma":"prakṛ",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:218",
@@ -17979,6 +22327,26 @@
         "lemma":"ga",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śūra",
+        "lemma":"śūra",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"pati",
+        "lemma":"pati",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -18052,6 +22420,17 @@
         "lemma":"api",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍu",
+        "lemma":"pāṇḍu",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -18115,7 +22494,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:221",
@@ -18198,6 +22578,17 @@
         "lemma":"mahātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -18275,6 +22666,26 @@
         "unsandhied":"ṛṣabhāḥ",
         "lemma":"ṛṣabha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"phalgunaḥ",
+        "lemma":"phalguna",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"vṛṣṇayaḥ",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -18359,6 +22770,17 @@
         "lemma":"ha",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kauravyaḥ",
+        "lemma":"kauravya",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -18437,7 +22859,8 @@
         "lemma":"udbhava",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:225",
@@ -18515,7 +22938,8 @@
         "lemma":"upabṛṃhay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:226",
@@ -18577,6 +23001,26 @@
         "unsandhied":"kāribhiḥ",
         "lemma":"kārin",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rāmasya",
+        "lemma":"rāma",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vāsudevasya",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -18650,6 +23094,17 @@
         "unsandhied":"tvaraḥ",
         "lemma":"tvarā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍavaḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -18744,6 +23199,17 @@
         "lemma":"karśay",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -18816,6 +23282,44 @@
         "unsandhied":"ye",
         "lemma":"yad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍu",
+        "lemma":"pāṇḍu",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"dhanañjayam",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -18894,6 +23398,17 @@
         "unsandhied":"śāsanāt",
         "lemma":"śāsana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -18978,7 +23493,8 @@
         "lemma":"yā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:232",
@@ -19061,6 +23577,35 @@
         "lemma":"dhana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"pārtham",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -19128,6 +23673,35 @@
         "unsandhied":"dhīmataḥ",
         "lemma":"dhīmat",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudeva",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"vajram",
+        "lemma":"vajra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -19202,6 +23776,35 @@
         "lemma":"niryā",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhoja",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -19275,6 +23878,26 @@
         "lemma":"parapuraṃjaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -19347,6 +23970,17 @@
         "unsandhied":"tadā",
         "lemma":"tadā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakām",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -19426,7 +24060,8 @@
         "lemma":"sāgara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:238",
@@ -19499,6 +24134,17 @@
         "lemma":"brū",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakā",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -19566,6 +24212,26 @@
         "unsandhied":"dhanañjayaḥ",
         "lemma":"dhanaṃjaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"dhanañjayaḥ",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -19645,6 +24311,17 @@
         "lemma":"prabhu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pañcanadam",
+        "lemma":"pañcanada",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -19713,6 +24390,26 @@
         "lemma":"bhārata",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthena",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -19780,6 +24477,17 @@
         "unsandhied":"darśanāḥ",
         "lemma":"darśana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ābhīrāḥ",
+        "lemma":"ābhīra",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -19869,6 +24577,17 @@
         "lemma":"ojas",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ūrjunaḥ",
+        "lemma":"ūrjuna",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -19936,6 +24655,17 @@
         "unsandhied":"hāriṇaḥ",
         "lemma":"hārin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇīnām",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -20005,7 +24735,8 @@
         "lemma":"coday",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:246",
@@ -20077,6 +24808,26 @@
         "unsandhied":"iva",
         "lemma":"iva",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaunteyaḥ",
+        "lemma":"kaunteya",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"arjunaḥ",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -20156,7 +24907,8 @@
         "lemma":"mad",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:248",
@@ -20229,7 +24981,8 @@
         "lemma":"punar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:249",
@@ -20296,6 +25049,26 @@
         "unsandhied":"kathañcana",
         "lemma":"kathaṃcana",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ūrjunaḥ",
+        "lemma":"ūrjuna",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"gāṇḍīvam",
+        "lemma":"gāṇḍīva",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -20370,7 +25143,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:251",
@@ -20453,7 +25227,8 @@
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:252",
@@ -20536,6 +25311,17 @@
         "lemma":"dhana",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -20608,6 +25394,17 @@
         "unsandhied":"parirakṣaṇe",
         "lemma":"parirakṣaṇa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -20687,7 +25484,8 @@
         "lemma":"pradru",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:255",
@@ -20759,6 +25557,35 @@
         "unsandhied":"samāhitaḥ",
         "lemma":"samāhita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"dhanañjayaḥ",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -20838,7 +25665,8 @@
         "lemma":"bhojana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:257",
@@ -20911,6 +25739,17 @@
         "lemma":"ṛṣabha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bharata",
+        "lemma":"bharata",
+        "type":"POLITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -20978,6 +25817,17 @@
         "unsandhied":"bhavat",
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dhanañjayaḥ",
+        "lemma":"dhanaṃjaya",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -21087,7 +25937,8 @@
         "lemma":"vicintay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:260",
@@ -21144,6 +25995,17 @@
         "unsandhied":"avātarat",
         "lemma":"avatṛ",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kurukṣetram",
+        "lemma":"kurukṣetra",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -21203,6 +26065,26 @@
         "lemma":"samantataḥ",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"yudhiṣṭhirasya",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kauravyaḥ",
+        "lemma":"kauravya",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -21250,6 +26132,44 @@
         "unsandhied":"tam",
         "lemma":"tad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"hārdikya",
+        "lemma":"hārdikya",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mṛttikāvate",
+        "lemma":"mṛttikāvata",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"khāṇḍavāraṇye",
+        "lemma":"khāṇḍavāraṇya",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -21303,6 +26223,17 @@
         "unsandhied":"uttamaḥ",
         "lemma":"uttama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhoja",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -21387,6 +26318,26 @@
         "lemma":"niveśay",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇḍavaḥ",
+        "lemma":"pāṇḍava",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"śakraprasthe",
+        "lemma":"śakraprastha",
+        "type":"PLACE",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -21454,6 +26405,26 @@
         "unsandhied":"puraskṛtam",
         "lemma":"puraskṛ",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sarasvatyām",
+        "lemma":"sarasvatī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"sātyakinaḥ",
+        "lemma":"sātyaki",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -21527,6 +26498,44 @@
         "unsandhied":"pravavrajuḥ",
         "lemma":"pravraj",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indraprasthe",
+        "lemma":"indraprastha",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vajrasya",
+        "lemma":"vajra",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vajreṇa",
+        "lemma":"vajra",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"akrūra",
+        "lemma":"akrūra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -21606,6 +26615,53 @@
         "lemma":"jātavedas",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rukmiṇī",
+        "lemma":"rukmiṇī",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"gāndhārī",
+        "lemma":"gāndhārī",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śaibya",
+        "lemma":"śaibya",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"nāgrajitī",
+        "lemma":"nāgrajitī",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"jāmbavatī",
+        "lemma":"jāmbavatī",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -21678,6 +26734,26 @@
         "unsandhied":"niścayāḥ",
         "lemma":"niścaya",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"satyabhāmā",
+        "lemma":"satyabhāmā",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -21752,6 +26828,26 @@
         "lemma":"jaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dvārakā",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pārtham",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -21824,6 +26920,26 @@
         "unsandhied":"āśrame",
         "lemma":"āśrama",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇadvaipāyanam",
+        "lemma":"kṛṣṇadvaipāyana",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vyāsam",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -21953,6 +27069,98 @@
         "lemma":"dvārakā",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunena",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vyāsa",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"dvārakā",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"vyāsena",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"arjunam",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"yudhiṣṭhira",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"ūrjunena",
+        "lemma":"ūrjuna",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      },
+      {
+        "text":"hāstinapuram",
+        "lemma":"hāstinapura",
+        "type":"PLACE",
+        "words":[
+          20,
+          21
+        ]
+      },
+      {
+        "text":"yudhiṣṭhire",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          22,
+          23
+        ]
+      },
+      {
+        "text":"dvārakā",
+        "lemma":"dvārakā",
+        "type":"PLACE",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -22005,6 +27213,26 @@
         "unsandhied":"adhyāyaḥ",
         "lemma":"adhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -22078,6 +27306,26 @@
         "unsandhied":"sutam",
         "lemma":"suta",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunaḥ",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"satyavatī",
+        "lemma":"satyavatī",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -22166,6 +27414,17 @@
         "unsandhied":"tadā",
         "lemma":"tadā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"arjunaḥ",
+        "lemma":"arjuna",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -22260,7 +27519,8 @@
         "lemma":"muni",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:276",
@@ -22332,6 +27592,26 @@
         "unsandhied":"vacaḥ",
         "lemma":"vacas",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pārtham",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"vyāsaḥ",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -22411,7 +27691,8 @@
         "lemma":"tvad",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:278",
@@ -22534,6 +27815,35 @@
         "lemma":"puṃgava",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bharata",
+        "lemma":"bharata",
+        "type":"POLITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"kuru",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -22622,6 +27932,26 @@
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"rāmeṇa",
+        "lemma":"rāma",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -22690,7 +28020,8 @@
         "lemma":"upajan",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:281",
@@ -22763,7 +28094,8 @@
         "lemma":"ātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:282",
@@ -22835,6 +28167,35 @@
         "unsandhied":"romaharṣaṇaḥ",
         "lemma":"romaharṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"prabhāse",
+        "lemma":"prabhāsa",
+        "type":"PLACE",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"romaharṣaṇaḥ",
+        "lemma":"romaharṣaṇa",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -22919,6 +28280,35 @@
         "lemma":"yudh",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhoja",
+        "lemma":"bhoja",
+        "type":"POLITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"andhakāḥ",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -22987,6 +28377,17 @@
         "lemma":"paryaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"erakābhiḥ",
+        "lemma":"erakā",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -23050,7 +28451,8 @@
         "lemma":"paraspara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:286",
@@ -23122,6 +28524,26 @@
         "unsandhied":"mahātmanaḥ",
         "lemma":"mahātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yadūnām",
+        "lemma":"yadu",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"kṛṣṇasya",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -23206,6 +28628,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mandarasya",
+        "lemma":"mandara",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -23283,6 +28716,26 @@
         "unsandhied":"vinākṛtaḥ",
         "lemma":"vinākṛt",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sātvatām",
+        "lemma":"sātvant",
+        "type":"SCHOOL",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -23372,7 +28825,8 @@
         "lemma":"muhur",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:290",
@@ -23439,6 +28893,35 @@
         "unsandhied":"ālayaiḥ",
         "lemma":"ālaya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"ābhīraiḥ",
+        "lemma":"ābhīra",
+        "type":"POLITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"pañcanada",
+        "lemma":"pañcanada",
+        "type":"POLITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -23528,7 +29011,8 @@
         "lemma":"bhū",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:292",
@@ -23606,7 +29090,8 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:293",
@@ -23694,7 +29179,8 @@
         "lemma":"īkṣaṇa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:294",
@@ -23787,7 +29273,8 @@
         "lemma":"tad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:295",
@@ -23855,7 +29342,8 @@
         "lemma":"viśātay",
         "tag":"Tense=Imperativef, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:296",
@@ -23938,7 +29426,8 @@
         "lemma":"muni",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:297",
@@ -24005,6 +29494,35 @@
         "unsandhied":"utsahe",
         "lemma":"utsah",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"devakīnandanam",
+        "lemma":"devakīnandana",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vāsudevam",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"janārdanam",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -24084,6 +29602,17 @@
         "lemma":"paridhāv",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇam",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -24122,7 +29651,8 @@
         "lemma":"sattama",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:300",
@@ -24190,7 +29720,8 @@
         "lemma":"samupekṣ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:301",
@@ -24268,6 +29799,44 @@
         "lemma":"arh",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"brahma",
+        "lemma":"brahman",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"janārdanena",
+        "lemma":"janārdana",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -24340,6 +29909,17 @@
         "unsandhied":"vyapohitum",
         "lemma":"vyapoh",
         "tag":"VerbForm=Inf"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇena",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -24418,6 +29998,17 @@
         "unsandhied":"manīṣiṇām",
         "lemma":"manīṣin",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇaḥ",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -24502,6 +30093,26 @@
         "lemma":"kṣaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prabhāsa",
+        "lemma":"prabhāsa",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"aṣṭāvakreṇa",
+        "lemma":"aṣṭāvakra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -24569,6 +30180,17 @@
         "unsandhied":"caturbhujaḥ",
         "lemma":"caturbhuja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vāsudevaḥ",
+        "lemma":"vāsudeva",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -24643,7 +30265,8 @@
         "lemma":"uttama",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:307",
@@ -24725,6 +30348,17 @@
         "unsandhied":"bhuja",
         "lemma":"bhuja",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhīma",
+        "lemma":"bhīma",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -24814,6 +30448,17 @@
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kuru",
+        "lemma":"kuru",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -24887,6 +30532,17 @@
         "lemma":"viparyaya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -24959,6 +30615,17 @@
         "unsandhied":"yadṛcchayā",
         "lemma":"yadṛcchā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bharata",
+        "lemma":"bharata",
+        "type":"POLITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -25048,7 +30715,8 @@
         "lemma":"punar",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:312",
@@ -25121,7 +30789,8 @@
         "lemma":"bhū",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GE07_Mahabharata-SastriVavilla-MAHE_p16:313",
@@ -25204,6 +30873,17 @@
         "lemma":"dhruvam",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhārata",
+        "lemma":"bhārata",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -25266,6 +30946,35 @@
         "unsandhied":"nāgasāhvayam",
         "lemma":"nāgasāhvaya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vyāsasya",
+        "lemma":"vyāsa",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"pārthaḥ",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"nāgasāhvayam",
+        "lemma":"nāgasāhvaya",
+        "type":"PLACE",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -25339,6 +31048,35 @@
         "unsandhied":"prati",
         "lemma":"prati",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"yudhiṣṭhiram",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"vṛṣṇi",
+        "lemma":"vṛṣṇi",
+        "type":"POLITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"andhaka",
+        "lemma":"andhaka",
+        "type":"POLITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -25463,6 +31201,44 @@
         "lemma":"ādi",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"draupadyā",
+        "lemma":"draupadī",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"yudhiṣṭhireṇa",
+        "lemma":"yudhiṣṭhira",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"yuyutsau",
+        "lemma":"yuyutsu",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"parikṣitaḥ",
+        "lemma":"parikṣit",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -25525,6 +31301,35 @@
         "unsandhied":"samāptam",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhārate",
+        "lemma":"mahābhārata",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mausalaparvaṇi",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"mausalaparva",
+        "lemma":"mausalaparvan",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   }
