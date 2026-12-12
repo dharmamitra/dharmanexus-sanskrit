@@ -50,6 +50,26 @@
         "lemma":"viracay",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mīmāṃsā",
+        "lemma":"mīmāṃsā",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -62,6 +82,17 @@
         "unsandhied":"bhāṭṭatantrarahasyam",
         "lemma":"bhāṭṭatantrarahasya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāṭṭatantrarahasyam",
+        "lemma":"bhāṭṭatantrarahasya",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -81,7 +112,8 @@
         "lemma":"ācaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:3",
@@ -119,6 +151,17 @@
         "lemma":"avalambana",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"murārātim",
+        "lemma":"murārāti",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -152,6 +195,17 @@
         "lemma":"īś",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhaṭṭa-tantrasya",
+        "lemma":"bhaṭṭa tantra",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
+      }
     ]
   },
   {
@@ -175,7 +229,8 @@
         "lemma":"pratijñā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:6",
@@ -188,7 +243,8 @@
         "lemma":"sphuṭībhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:7",
@@ -220,6 +276,17 @@
         "unsandhied":"udyataḥ",
         "lemma":"udyam",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadevaḥ",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -364,6 +431,26 @@
         "lemma":"jan",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jaimininā",
+        "lemma":"jaimini",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"vaiśeṣika-tantre",
+        "lemma":"vaiśeṣika tantra",
+        "type":"TEXT",
+        "words":[
+          22,
+          24
+        ]
+      }
     ]
   },
   {
@@ -442,7 +529,8 @@
         "lemma":"vicāray",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:10",
@@ -470,7 +558,8 @@
         "lemma":"ākṣepa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:11",
@@ -558,7 +647,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:12",
@@ -646,7 +736,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:13",
@@ -784,7 +875,8 @@
         "lemma":"kīrtana",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:14",
@@ -812,14 +904,16 @@
         "lemma":"ced",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:15",
     "original":"pūrvoktākṣepanirāsamukhena dharmādharmayorlakṣaṇakathanam",
     "analyzed":"               ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:16",
@@ -962,6 +1056,17 @@
         "lemma":"aniṣṭa",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1035,6 +1140,17 @@
         "lemma":"tad",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1067,6 +1183,17 @@
         "unsandhied":"ādyam",
         "lemma":"ādya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1106,7 +1233,8 @@
         "lemma":"samādhāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:20",
@@ -1269,7 +1397,8 @@
         "lemma":"veda",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:21",
@@ -1352,7 +1481,8 @@
         "lemma":"varṇana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:22",
@@ -1525,7 +1655,8 @@
         "lemma":"hiṃs",
         "tag":"SP"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:23",
@@ -1548,7 +1679,8 @@
         "lemma":"āpatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:24",
@@ -1591,7 +1723,8 @@
         "lemma":"udāhṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:25",
@@ -1739,7 +1872,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:26",
@@ -1781,6 +1915,17 @@
         "unsandhied":"nirāsau",
         "lemma":"nirāsa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"saṃgraha",
+        "lemma":"saṃgraha",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -1940,7 +2085,8 @@
         "lemma":"rūpa",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:28",
@@ -2043,7 +2189,8 @@
         "lemma":"samanvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:29",
@@ -2185,6 +2332,17 @@
         "unsandhied":"na",
         "lemma":"na",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          20,
+          21
+        ]
       }
     ]
   },
@@ -2334,7 +2492,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:31",
@@ -2476,6 +2635,35 @@
         "unsandhied":"mokṣa-",
         "lemma":"mokṣa",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -2625,7 +2813,8 @@
         "lemma":"antara",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:33",
@@ -2783,7 +2972,8 @@
         "lemma":"lakṣaṇā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:34",
@@ -2901,6 +3091,26 @@
         "lemma":"upapatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"brahmamīmāṃsāyāḥ",
+        "lemma":"brahmamīmāṃsā",
+        "type":"TEXT",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -2994,6 +3204,17 @@
         "lemma":"tva",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          12,
+          13
+        ]
+      }
     ]
   },
   {
@@ -3077,7 +3298,8 @@
         "lemma":"svarūpa",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:37",
@@ -3235,7 +3457,8 @@
         "lemma":"are",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:38",
@@ -3383,7 +3606,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:39",
@@ -3451,6 +3675,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantra-rahasye",
+        "lemma":"bhāṭṭa tantra rahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          8
+        ]
+      }
     ]
   },
   {
@@ -3474,14 +3718,16 @@
         "lemma":"vāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:41",
     "original":"dharmalakṣaṇaghaṭakasādhanatvopapādanam",
     "analyzed":"           ",
     "folio":5,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:42",
@@ -3624,7 +3870,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:43",
@@ -3652,7 +3899,8 @@
         "lemma":"abhiprāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:44",
@@ -3795,7 +4043,8 @@
         "lemma":"prakāraka",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:45",
@@ -3948,7 +4197,8 @@
         "lemma":"sparśa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:46",
@@ -4046,7 +4296,8 @@
         "lemma":"bodha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:47",
@@ -4083,6 +4334,17 @@
         "unsandhied":"upādānam",
         "lemma":"upādāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tārkika",
+        "lemma":"tārkika",
+        "type":"SCHOOL",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -4247,7 +4509,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:49",
@@ -4300,7 +4563,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:50",
@@ -4393,7 +4657,8 @@
         "lemma":"antara",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:51",
@@ -4506,7 +4771,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:52",
@@ -4529,7 +4795,8 @@
         "lemma":"nirākaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:53",
@@ -4672,7 +4939,8 @@
         "lemma":"jñāna",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:54",
@@ -4805,7 +5073,8 @@
         "lemma":"liṅ",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:55",
@@ -4938,7 +5207,8 @@
         "lemma":"a",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:56",
@@ -4951,7 +5221,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:57",
@@ -5104,7 +5375,8 @@
         "lemma":"bhū",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:58",
@@ -5247,6 +5519,17 @@
         "lemma":"dhātvartha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -5345,7 +5628,8 @@
         "lemma":"artha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:60",
@@ -5418,7 +5702,8 @@
         "lemma":"grah",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:61",
@@ -5445,6 +5730,17 @@
         "unsandhied":"pradarśanam",
         "lemma":"pradarśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mīmāṃsaka",
+        "lemma":"mīmāṃsaka",
+        "type":"SCHOOL",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -5584,7 +5880,8 @@
         "lemma":"saṃsarga",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:63",
@@ -5732,7 +6029,8 @@
         "lemma":"āpatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:64",
@@ -5835,7 +6133,8 @@
         "lemma":"anupapanna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:65",
@@ -5998,7 +6297,8 @@
         "lemma":"niṣedha",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:66",
@@ -6101,14 +6401,16 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:67",
     "original":"balavadaniṣṭānanubandhitvasvarūpavicāraḥ",
     "analyzed":"             ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:68",
@@ -6256,7 +6558,8 @@
         "lemma":"ādi",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:69",
@@ -6389,7 +6692,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:70",
@@ -6537,7 +6841,8 @@
         "lemma":"vaśa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:71",
@@ -6565,7 +6870,8 @@
         "lemma":"pravṛtti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:72",
@@ -6708,14 +7014,16 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:73",
     "original":"tasya vidhyarthatvānabhyupagame'niṣṭāpādanatannirāsau",
     "analyzed":"             ",
     "folio":8,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:74",
@@ -6853,7 +7161,8 @@
         "lemma":"sādhanatva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:75",
@@ -6916,7 +7225,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:76",
@@ -7069,7 +7379,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, Tense=Future, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:77",
@@ -7212,7 +7523,8 @@
         "lemma":"anna",
         "tag":"SAN"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:78",
@@ -7335,7 +7647,8 @@
         "lemma":"upayoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:79",
@@ -7473,7 +7786,8 @@
         "lemma":"pravṛtti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:80",
@@ -7521,7 +7835,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:81",
@@ -7559,7 +7874,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:82",
@@ -7582,7 +7898,8 @@
         "lemma":"tva",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:83",
@@ -7740,7 +8057,8 @@
         "lemma":"vācyatva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:84",
@@ -7788,7 +8106,8 @@
         "lemma":"khaṇḍana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:85",
@@ -7936,7 +8255,8 @@
         "lemma":"iṣṭa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:86",
@@ -8039,7 +8359,8 @@
         "lemma":"uccārayitṛ",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:87",
@@ -8182,7 +8503,8 @@
         "lemma":"padāti",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:88",
@@ -8285,7 +8607,8 @@
         "lemma":"anāpatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:89",
@@ -8383,7 +8706,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:90",
@@ -8506,7 +8830,8 @@
         "lemma":"atas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:91",
@@ -8594,7 +8919,8 @@
         "lemma":"atra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:92",
@@ -8652,7 +8978,8 @@
         "lemma":"anumāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:93",
@@ -8685,7 +9012,8 @@
         "lemma":"kathana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:94",
@@ -8823,7 +9151,8 @@
         "lemma":"tādṛśa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:95",
@@ -8971,14 +9300,16 @@
         "lemma":"hetu",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:96",
     "original":"liṅādipadaśakyatāvacchedakavicāraḥ",
     "analyzed":"            ",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:97",
@@ -9086,7 +9417,8 @@
         "lemma":"tad",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:98",
@@ -9184,7 +9516,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:99",
@@ -9307,7 +9640,8 @@
         "lemma":"iṅagita",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:100",
@@ -9460,14 +9794,16 @@
         "lemma":"atas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:101",
     "original":"iṣṭasādhanatvasya vidhyarthatve'tiprasaktayaḥ",
     "analyzed":"iṣṭa sādhanatvasya vidhi artha tva iti prasaktayaḥ ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:102",
@@ -9605,6 +9941,17 @@
         "lemma":"anukūla",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -9703,14 +10050,16 @@
         "lemma":"vaiṣamya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:104",
     "original":"preraṇāvādimate'tiprasatterudbhāvanatadvāraṇe",
     "analyzed":"preraṇā vādi mata iti prasatteḥ udbhāvana tad vāraṇe ",
     "folio":11,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:105",
@@ -9847,6 +10196,35 @@
         "unsandhied":"preraṇā-",
         "lemma":"preraṇā",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitrasya",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          22,
+          23
+        ]
       }
     ]
   },
@@ -10001,6 +10379,17 @@
         "lemma":"hi",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -10149,7 +10538,8 @@
         "lemma":"sārvalokika",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:108",
@@ -10312,7 +10702,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:109",
@@ -10455,7 +10846,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:110",
@@ -10518,7 +10910,8 @@
         "lemma":"vāraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:111",
@@ -10631,7 +11024,8 @@
         "lemma":"vac",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:112",
@@ -10769,7 +11163,8 @@
         "lemma":"saṃsarga",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:113",
@@ -10927,7 +11322,8 @@
         "lemma":"tad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:114",
@@ -11035,7 +11431,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:115",
@@ -11118,7 +11515,8 @@
         "lemma":"mata",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:116",
@@ -11261,7 +11659,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:117",
@@ -11339,7 +11738,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:118",
@@ -11396,6 +11796,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇini",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -11519,6 +11930,17 @@
         "unsandhied":"preraṇam",
         "lemma":"preraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇin",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -11678,7 +12100,8 @@
         "lemma":"agraha",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:121",
@@ -11810,6 +12233,26 @@
         "unsandhied":"pāṇini",
         "lemma":"pāṇini",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇini",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇini",
+        "type":"PERSON",
+        "words":[
+          24,
+          25
+        ]
       }
     ]
   },
@@ -11944,7 +12387,8 @@
         "lemma":"sādhanatva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:123",
@@ -12087,7 +12531,8 @@
         "lemma":"rūpa",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:124",
@@ -12225,6 +12670,17 @@
         "lemma":"iva",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vedam",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -12333,6 +12789,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vede",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -12381,7 +12848,8 @@
         "lemma":"budh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:127",
@@ -12403,6 +12871,26 @@
         "unsandhied":"matam",
         "lemma":"mata",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maṇḍana",
+        "lemma":"maṇḍana",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pārthasārathyoḥ",
+        "lemma":"pārthasārathi",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -12541,6 +13029,17 @@
         "unsandhied":"pravartanā-",
         "lemma":"pravartanā",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maṇḍana",
+        "lemma":"maṇḍana",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -12690,7 +13189,8 @@
         "lemma":"śatti",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:130",
@@ -12843,7 +13343,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:131",
@@ -12875,6 +13376,17 @@
         "unsandhied":"kaustubhe",
         "lemma":"kaustubha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaustubhe",
+        "lemma":"kaustubha",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -12909,7 +13421,8 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:133",
@@ -13062,7 +13575,8 @@
         "lemma":"iṣ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:134",
@@ -13205,7 +13719,8 @@
         "lemma":"avacchedaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:135",
@@ -13358,7 +13873,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:136",
@@ -13510,6 +14026,26 @@
         "unsandhied":"tad-",
         "lemma":"tad",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vede",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vede",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -13669,7 +14205,8 @@
         "lemma":"nirukta",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:138",
@@ -13817,21 +14354,24 @@
         "lemma":"pramāṇa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:139",
     "original":"ghaṭaviśeṣapratītiḥ|",
     "analyzed":"     ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:140",
     "original":"tadviśeṣalābhaprakāropanyāsaḥ",
     "analyzed":"         ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:141",
@@ -13979,7 +14519,8 @@
         "lemma":"tva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:142",
@@ -14122,7 +14663,8 @@
         "lemma":"sambandha",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:143",
@@ -14155,7 +14697,8 @@
         "lemma":"pradarśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:144",
@@ -14248,7 +14791,8 @@
         "lemma":"pi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:145",
@@ -14391,14 +14935,16 @@
         "lemma":"saṃsarga",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:146",
     "original":"kāmapravedanasyāpyanvayopapādanam",
     "analyzed":"kāma pravedanasya api anvaya upapādanam ",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:147",
@@ -14546,7 +15092,8 @@
         "lemma":"bhuj",
         "tag":"VerbForm=Inf"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:148",
@@ -14694,6 +15241,26 @@
         "lemma":"viṣaya",
         "tag":"C"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"devadattaḥ",
+        "lemma":"devadatta",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -14837,14 +15404,16 @@
         "lemma":"sādhay",
         "tag":"Compound, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:150",
     "original":"nityakarmavidhau liṅarthavicāraḥ",
     "analyzed":"         ",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:151",
@@ -14997,7 +15566,8 @@
         "lemma":"hetu",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:152",
@@ -15064,6 +15634,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mīmāṃsaka",
+        "lemma":"mīmāṃsaka",
+        "type":"SCHOOL",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -15203,6 +15784,26 @@
         "lemma":"stha",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vede",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          24,
+          25
+        ]
+      }
     ]
   },
   {
@@ -15311,7 +15912,8 @@
         "lemma":"sādhāraṇya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:155",
@@ -15474,6 +16076,17 @@
         "lemma":"viṣayitā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -15627,7 +16240,8 @@
         "lemma":"vyāpāra",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:157",
@@ -15800,7 +16414,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:158",
@@ -15898,7 +16513,8 @@
         "lemma":"atiprasad",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:159",
@@ -15961,14 +16577,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:160",
     "original":"akhaṇḍasya vyāpāratvarūpadharmasya liṅpadaśakyatāvacchedakatvam",
     "analyzed":"akhaṇḍasya vyāpāra tva rūpa dharmasya liṅ pada śakyatā avacchedaka tvam ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:161",
@@ -16081,14 +16699,16 @@
         "lemma":"avacchedaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:162",
     "original":"tātparyajñānadṛṣṭāntena viṣayitāviśeṣasya liṅśakyatāvacchedakatvopapādanam",
     "analyzed":"                        ",
     "folio":17,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:163",
@@ -16186,7 +16806,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:164",
@@ -16239,7 +16860,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:165",
@@ -16392,6 +17014,17 @@
         "lemma":"pakṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -16529,6 +17162,17 @@
         "unsandhied":"sādhanatva-",
         "lemma":"sādhanatva",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tārkika",
+        "lemma":"tārkika",
+        "type":"SCHOOL",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -16668,7 +17312,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:168",
@@ -16736,7 +17381,8 @@
         "lemma":"anumiti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:169",
@@ -16874,7 +17520,8 @@
         "lemma":"prāmāṇya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:170",
@@ -16927,7 +17574,8 @@
         "lemma":"nirākaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:171",
@@ -17065,7 +17713,8 @@
         "lemma":"anubandhitva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:172",
@@ -17132,6 +17781,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nyāya",
+        "lemma":"nyāya",
+        "type":"SCHOOL",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -17266,6 +17926,17 @@
         "lemma":"anukūla",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -17359,7 +18030,8 @@
         "lemma":"ākhyātārtha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:175",
@@ -17402,7 +18074,8 @@
         "lemma":"vaiṣamya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:176",
@@ -17484,6 +18157,17 @@
         "unsandhied":"abhāvāt",
         "lemma":"abhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -17583,7 +18267,8 @@
         "lemma":"kīdṛśa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:178",
@@ -17650,6 +18335,17 @@
         "unsandhied":"uttaram",
         "lemma":"uttara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -17799,7 +18495,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:180",
@@ -17907,7 +18604,8 @@
         "lemma":"pac",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:181",
@@ -18045,6 +18743,26 @@
         "lemma":"eva",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kaustubhe",
+        "lemma":"kaustubha",
+        "type":"TEXT",
+        "words":[
+          24,
+          25
+        ]
+      }
     ]
   },
   {
@@ -18052,7 +18770,8 @@
     "original":"nañsamabhivyāhṛtaliṅarthaviṣayakaśābdabodhasyānyathopapādanam",
     "analyzed":"                ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:183",
@@ -18205,7 +18924,8 @@
         "lemma":"liṅ",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:184",
@@ -18348,7 +19068,8 @@
         "lemma":"sva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:185",
@@ -18476,7 +19197,8 @@
         "lemma":"pūrvavat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:186",
@@ -18609,7 +19331,8 @@
         "lemma":"jan",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:187",
@@ -18652,7 +19375,8 @@
         "lemma":"varṇana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:188",
@@ -18790,7 +19514,8 @@
         "lemma":"kratu",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:189",
@@ -18908,14 +19633,16 @@
         "lemma":"vighaṭana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:190",
     "original":"nañarthānvayaniṣkarṣaḥ",
     "analyzed":"      ",
     "folio":20,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:191",
@@ -19063,7 +19790,8 @@
         "lemma":"viśeṣaṇatā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:192",
@@ -19196,7 +19924,8 @@
         "lemma":"sva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:193",
@@ -19339,7 +20068,8 @@
         "lemma":"tva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:194",
@@ -19422,7 +20152,8 @@
         "lemma":"jan",
         "tag":"Compound, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:195",
@@ -19515,7 +20246,8 @@
         "lemma":"ityādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:196",
@@ -19658,7 +20390,8 @@
         "lemma":"tad",
         "tag":"SNN"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:197",
@@ -19806,7 +20539,8 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:198",
@@ -19889,7 +20623,8 @@
         "lemma":"anuvādaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:199",
@@ -19927,7 +20662,8 @@
         "lemma":"ākula",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:200",
@@ -20075,7 +20811,8 @@
         "lemma":"śabda",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:201",
@@ -20208,7 +20945,8 @@
         "lemma":"vidhi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:202",
@@ -20236,7 +20974,8 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:203",
@@ -20384,7 +21123,8 @@
         "lemma":"liṅ",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:204",
@@ -20482,7 +21222,8 @@
         "lemma":"nvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:205",
@@ -20570,7 +21311,8 @@
         "lemma":"pratipāday",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:206",
@@ -20608,7 +21350,8 @@
         "lemma":"vicāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:207",
@@ -20776,6 +21519,17 @@
         "lemma":"śva",
         "tag":"Case=Dative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāyuḥ",
+        "lemma":"vāyu",
+        "type":"DEITY",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -20919,7 +21673,8 @@
         "lemma":"svarga",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:209",
@@ -21057,7 +21812,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:210",
@@ -21100,7 +21856,8 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:211",
@@ -21253,7 +22010,8 @@
         "lemma":"tātkālika",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:212",
@@ -21385,6 +22143,17 @@
         "unsandhied":"adhike",
         "lemma":"adhika",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vede",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          14,
+          15
+        ]
       }
     ]
   },
@@ -21539,7 +22308,8 @@
         "lemma":"prati",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:214",
@@ -21682,7 +22452,8 @@
         "lemma":"tva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:215",
@@ -21805,7 +22576,8 @@
         "lemma":"etad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:216",
@@ -21833,7 +22605,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:217",
@@ -21976,7 +22749,8 @@
         "lemma":"subanta",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:218",
@@ -22104,7 +22878,8 @@
         "lemma":"abhāva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:219",
@@ -22252,7 +23027,8 @@
         "lemma":"kratu",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:220",
@@ -22380,7 +23156,8 @@
         "lemma":"pathin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:221",
@@ -22418,7 +23195,8 @@
         "lemma":"kathana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:222",
@@ -22551,7 +23329,8 @@
         "lemma":"anna",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:223",
@@ -22664,7 +23443,8 @@
         "lemma":"apekṣā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:224",
@@ -22817,7 +23597,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:225",
@@ -22930,7 +23711,8 @@
         "lemma":"sāmānādhikaraṇya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:226",
@@ -23088,7 +23870,8 @@
         "lemma":"nyūna",
         "tag":"SLN"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:227",
@@ -23236,7 +24019,8 @@
         "lemma":"vivakṣita",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:228",
@@ -23389,6 +24173,17 @@
         "lemma":"ādi",
         "tag":"Case=Locative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaustubha",
+        "lemma":"kaustubha",
+        "type":"TEXT",
+        "words":[
+          27,
+          28
+        ]
+      }
     ]
   },
   {
@@ -23417,7 +24212,8 @@
         "lemma":"upayoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:230",
@@ -23560,7 +24356,8 @@
         "lemma":"upayoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:231",
@@ -23698,7 +24495,8 @@
         "lemma":"jñāna",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:232",
@@ -23756,7 +24554,8 @@
         "lemma":"upayoga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:233",
@@ -23904,7 +24703,8 @@
         "lemma":"ākṣepa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:234",
@@ -24042,7 +24842,8 @@
         "lemma":"anupapatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:235",
@@ -24080,7 +24881,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:236",
@@ -24203,7 +25005,8 @@
         "lemma":"vākyārtha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:237",
@@ -24346,6 +25149,17 @@
         "lemma":"prāyaśas",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"gaṅgā",
+        "lemma":"gaṅgā",
+        "type":"PLACE",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -24389,14 +25203,16 @@
         "lemma":"ūh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:239",
     "original":"gauṇārthakārthavādaiḥ stutilakṣaṇāprakāraḥ",
     "analyzed":"           ",
     "folio":24,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:240",
@@ -24544,7 +25360,8 @@
         "lemma":"kārin",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:241",
@@ -24692,7 +25509,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:242",
@@ -24820,7 +25638,8 @@
         "lemma":"ubhaya",
         "tag":"Case=Genitive, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:243",
@@ -24963,7 +25782,8 @@
         "lemma":"yaj",
         "tag":"Compound, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:244",
@@ -25106,7 +25926,8 @@
         "lemma":"bheda",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:245",
@@ -25249,7 +26070,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:246",
@@ -25397,7 +26219,8 @@
         "lemma":"vat",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:247",
@@ -25470,7 +26293,8 @@
         "lemma":"aṅgīkaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:248",
@@ -25523,7 +26347,8 @@
         "lemma":"svīkāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:249",
@@ -25661,7 +26486,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:250",
@@ -25794,7 +26620,8 @@
         "lemma":"lakṣaṇā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:251",
@@ -25927,7 +26754,8 @@
         "lemma":"ekavākyatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:252",
@@ -26075,7 +26903,8 @@
         "lemma":"utpaś",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:253",
@@ -26193,7 +27022,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:254",
@@ -26246,6 +27076,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -26253,7 +27103,8 @@
     "original":"atha prathamāntārthamukhyaviśeṣyatvanirāsamukhena bhāvanāvādaḥ",
     "analyzed":"                 ",
     "folio":26,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:256",
@@ -26306,7 +27157,8 @@
         "lemma":"anuvāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:257",
@@ -26459,6 +27311,35 @@
         "lemma":"odana",
         "tag":"Case=Nominative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          21,
+          22
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          27,
+          28
+        ]
+      }
     ]
   },
   {
@@ -26591,6 +27472,26 @@
         "unsandhied":"viśeṣaṇatvāt",
         "lemma":"viśeṣaṇatva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"caitre",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -26745,7 +27646,8 @@
         "lemma":"upadā",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:260",
@@ -26848,14 +27750,16 @@
         "lemma":"ced",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:261",
     "original":"tannirāsamukhena bhāvanāmukhyaviśeṣyakatvasyopanyāsaḥ",
     "analyzed":"           ",
     "folio":27,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:262",
@@ -26993,7 +27897,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:263",
@@ -27141,6 +28046,44 @@
         "lemma":"api",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jaimini",
+        "lemma":"jaimini",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇini",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"jaimininā",
+        "lemma":"jaimini",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"gautama",
+        "lemma":"gautama",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
+      }
     ]
   },
   {
@@ -27184,7 +28127,8 @@
         "lemma":"upādāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:265",
@@ -27341,6 +28285,17 @@
         "unsandhied":"pratyāsattyā",
         "lemma":"pratyāsatti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -27500,7 +28455,8 @@
         "lemma":"aucitya",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:267",
@@ -27538,7 +28494,8 @@
         "lemma":"upapādana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:268",
@@ -27686,7 +28643,8 @@
         "lemma":"kutra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:269",
@@ -27839,7 +28797,8 @@
         "lemma":"ākhyāta",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:270",
@@ -27891,6 +28850,17 @@
         "unsandhied":"pradarśanam",
         "lemma":"pradarśana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tārkika",
+        "lemma":"tārkika",
+        "type":"SCHOOL",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -28025,7 +28995,8 @@
         "lemma":"prathama",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:272",
@@ -28183,6 +29154,44 @@
         "lemma":"śabda",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"caitre",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -28206,7 +29215,8 @@
         "lemma":"ananugama",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:274",
@@ -28354,6 +29364,17 @@
         "lemma":"nipāta",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitre",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -28392,7 +29413,8 @@
         "lemma":"kathana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:276",
@@ -28540,7 +29562,8 @@
         "lemma":"nipāta",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:277",
@@ -28693,6 +29716,26 @@
         "lemma":"kārya",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          17,
+          18
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -28700,7 +29743,8 @@
     "original":"bhānāmukhyaviśeṣyatve yuttiviśeṣaḥ",
     "analyzed":"           ",
     "folio":28,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:279",
@@ -28853,7 +29897,8 @@
         "lemma":"anubhava",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:280",
@@ -29006,6 +30051,17 @@
         "lemma":"prati",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -29149,7 +30205,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:282",
@@ -29236,6 +30293,17 @@
         "unsandhied":"sthīyate",
         "lemma":"sthā",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -29360,7 +30428,8 @@
         "lemma":"avacchedaka",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:284",
@@ -29473,7 +30542,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:285",
@@ -29506,7 +30576,8 @@
         "lemma":"aprasatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:286",
@@ -29654,6 +30725,17 @@
         "lemma":"tāvat",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -29742,7 +30824,8 @@
         "lemma":"anvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:288",
@@ -29855,7 +30938,8 @@
         "lemma":"avirodha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:289",
@@ -29907,6 +30991,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -30060,6 +31155,17 @@
         "unsandhied":"śābda",
         "lemma":"śābda",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
       }
     ]
   },
@@ -30218,6 +31324,26 @@
         "unsandhied":"tva-",
         "lemma":"tva",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          20,
+          21
+        ]
       }
     ]
   },
@@ -30382,6 +31508,26 @@
         "lemma":"vṛtti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          29,
+          30
+        ]
+      }
     ]
   },
   {
@@ -30420,7 +31566,8 @@
         "lemma":"tā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:294",
@@ -30583,6 +31730,44 @@
         "lemma":"anta",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitre",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -30631,6 +31816,26 @@
         "lemma":"rahasya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaḍadeva",
+        "lemma":"khaḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantra-rahasye",
+        "lemma":"bhāṭṭa tantra rahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          8
+        ]
+      }
     ]
   },
   {
@@ -30653,6 +31858,17 @@
         "unsandhied":"samāptaḥ",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāvanā",
+        "lemma":"bhāvanā",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -30682,7 +31898,8 @@
         "lemma":"vicāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:298",
@@ -30780,7 +31997,8 @@
         "lemma":"prathamā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:299",
@@ -30913,7 +32131,8 @@
         "lemma":"tva",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:300",
@@ -31051,7 +32270,8 @@
         "lemma":"vācin",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:301",
@@ -31179,7 +32399,8 @@
         "lemma":"saṃkhyā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:302",
@@ -31327,6 +32548,35 @@
         "lemma":"pac",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          26,
+          27
+        ]
+      }
     ]
   },
   {
@@ -31465,6 +32715,26 @@
         "lemma":"prayoga",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"caitrasya",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -31503,7 +32773,8 @@
         "lemma":"asāṃpratam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:305",
@@ -31666,6 +32937,17 @@
         "lemma":"iva",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          29,
+          30
+        ]
+      }
     ]
   },
   {
@@ -31814,7 +33096,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:307",
@@ -31912,7 +33195,8 @@
         "lemma":"pratyaya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:308",
@@ -32064,6 +33348,17 @@
         "unsandhied":"rūpa-",
         "lemma":"rūpa",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
       }
     ]
   },
@@ -32233,6 +33528,62 @@
         "lemma":"pada",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          23,
+          24
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          30,
+          31
+        ]
+      }
     ]
   },
   {
@@ -32266,7 +33617,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:311",
@@ -32334,7 +33686,8 @@
         "lemma":"tattva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:312",
@@ -32446,6 +33799,35 @@
         "unsandhied":"ādeḥ",
         "lemma":"ādi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhāṭṭadīpikāyām",
+        "lemma":"bhāṭṭadīpikā",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
       }
     ]
   },
@@ -32600,7 +33982,8 @@
         "lemma":"prāthamika",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:314",
@@ -32738,7 +34121,8 @@
         "lemma":"van",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:315",
@@ -32896,6 +34280,17 @@
         "lemma":"artha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
+      }
     ]
   },
   {
@@ -32989,7 +34384,8 @@
         "lemma":"lakṣaṇā",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:317",
@@ -33087,7 +34483,8 @@
         "lemma":"pratipādaka",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:318",
@@ -33255,7 +34652,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:319",
@@ -33393,6 +34791,26 @@
         "lemma":"ākāṅkṣā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"caitrasya",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -33491,7 +34909,8 @@
         "lemma":"kubuddhin",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:321",
@@ -33643,6 +35062,17 @@
         "unsandhied":"bhuktvā",
         "lemma":"bhuj",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          27,
+          28
+        ]
       }
     ]
   },
@@ -33797,6 +35227,26 @@
         "lemma":"bhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -33804,7 +35254,8 @@
     "original":"saṃbodhanaprathamāprayojakanirūpaṇam",
     "analyzed":"       ",
     "folio":33,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:324",
@@ -33941,6 +35392,35 @@
         "unsandhied":"eva",
         "lemma":"eva",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          20,
+          21
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          22,
+          23
+        ]
       }
     ]
   },
@@ -34105,6 +35585,26 @@
         "lemma":"aprayoga",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          27,
+          28
+        ]
+      }
     ]
   },
   {
@@ -34198,7 +35698,8 @@
         "lemma":"upapāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:327",
@@ -34281,7 +35782,8 @@
         "lemma":"upapatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:328",
@@ -34379,7 +35881,8 @@
         "lemma":"arthaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:329",
@@ -34517,7 +36020,8 @@
         "lemma":"tva",
         "tag":"Case=Genitive, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:330",
@@ -34650,7 +36154,8 @@
         "lemma":"idam",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:331",
@@ -34688,7 +36193,8 @@
         "lemma":"vicāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:332",
@@ -34841,7 +36347,8 @@
         "lemma":"artha",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:333",
@@ -34984,7 +36491,8 @@
         "lemma":"ādi",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:334",
@@ -35137,7 +36645,8 @@
         "lemma":"āpatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:335",
@@ -35295,7 +36804,8 @@
         "lemma":"ādi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:336",
@@ -35453,6 +36963,17 @@
         "lemma":"kṛti",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -35586,7 +37107,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:338",
@@ -35709,7 +37231,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:339",
@@ -35727,7 +37250,8 @@
         "lemma":"khaṇḍana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:340",
@@ -35825,7 +37349,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:341",
@@ -35898,7 +37423,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:342",
@@ -35991,7 +37517,8 @@
         "lemma":"utpaś",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:343",
@@ -36049,7 +37576,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:344",
@@ -36202,7 +37730,8 @@
         "lemma":"anvi",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:345",
@@ -36290,7 +37819,8 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:346",
@@ -36353,6 +37883,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -36381,7 +37931,8 @@
         "lemma":"vāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:348",
@@ -36419,7 +37970,8 @@
         "lemma":"kathana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:349",
@@ -36582,7 +38134,8 @@
         "lemma":"vinā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:350",
@@ -36735,7 +38288,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:351",
@@ -36893,7 +38447,8 @@
         "lemma":"upasthiti",
         "tag":"Case=Genitive, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:352",
@@ -36981,7 +38536,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:353",
@@ -37134,7 +38690,8 @@
         "lemma":"anukarṣaṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:354",
@@ -37267,14 +38824,16 @@
         "lemma":"kartṛ",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:355",
     "original":"kartuśśābdatve lāghavapradarśanam",
     "analyzed":"kartuḥ śābda tve lāghava pradarśanam ",
     "folio":36,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:356",
@@ -37417,14 +38976,16 @@
         "lemma":"atas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:357",
     "original":"kartuḥ saṃsargavidhayā bhānavādimatanirākaraṇam",
     "analyzed":"          ",
     "folio":36,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:358",
@@ -37522,7 +39083,8 @@
         "lemma":"viṣaya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:359",
@@ -37670,7 +39232,8 @@
         "lemma":"avacchedaka",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:360",
@@ -37818,14 +39381,16 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:361",
     "original":"kartṛtvāderakhaṇḍopādhitvaprasādhanam",
     "analyzed":"kartṛ tva ādeḥ akhaṇḍa upādhi tva prasādhanam ",
     "folio":37,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:362",
@@ -37977,6 +39542,26 @@
         "unsandhied":"pākaḥ",
         "lemma":"pāka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          22,
+          23
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          27,
+          28
+        ]
       }
     ]
   },
@@ -38151,6 +39736,17 @@
         "lemma":"mata",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -38294,7 +39890,8 @@
         "lemma":"āśraya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:365",
@@ -38332,7 +39929,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:366",
@@ -38380,7 +39978,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:367",
@@ -38518,7 +40117,8 @@
         "lemma":"atas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:368",
@@ -38691,7 +40291,8 @@
         "lemma":"tva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:369",
@@ -38844,7 +40445,8 @@
         "lemma":"na",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:370",
@@ -38962,7 +40564,8 @@
         "lemma":"ākhyā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:371",
@@ -39000,7 +40603,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:372",
@@ -39033,7 +40637,8 @@
         "lemma":"yukti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:373",
@@ -39191,7 +40796,8 @@
         "lemma":"prayoga",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:374",
@@ -39334,6 +40940,17 @@
         "lemma":"śābdabodha",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śābdabodha",
+        "lemma":"śābdabodha",
+        "type":"TEXT",
+        "words":[
+          26,
+          27
+        ]
+      }
     ]
   },
   {
@@ -39437,7 +41054,8 @@
         "lemma":"pakṣa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:376",
@@ -39520,7 +41138,8 @@
         "lemma":"smṛti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:377",
@@ -39633,7 +41252,8 @@
         "lemma":"bodhay",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:378",
@@ -39751,7 +41371,8 @@
         "lemma":"siddhi",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:379",
@@ -39799,7 +41420,8 @@
         "lemma":"khaṇḍana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:380",
@@ -39932,7 +41554,8 @@
         "lemma":"niyam",
         "tag":"SPr3I"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:381",
@@ -40095,7 +41718,8 @@
         "lemma":"bhū",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:382",
@@ -40198,7 +41822,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:383",
@@ -40251,7 +41876,8 @@
         "lemma":"apās",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:384",
@@ -40338,6 +41964,17 @@
         "unsandhied":"kaustubhe",
         "lemma":"kaustubha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaustubhe",
+        "lemma":"kaustubha",
+        "type":"TEXT",
+        "words":[
+          15,
+          16
+        ]
       }
     ]
   },
@@ -40482,7 +42119,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:386",
@@ -40520,7 +42158,8 @@
         "lemma":"lāghava",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:387",
@@ -40558,7 +42197,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:388",
@@ -40706,7 +42346,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:389",
@@ -40859,7 +42500,8 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:390",
@@ -40997,7 +42639,8 @@
         "lemma":"vṛtti",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:391",
@@ -41150,7 +42793,8 @@
         "lemma":"anvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:392",
@@ -41243,7 +42887,8 @@
         "lemma":"kalpanā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:393",
@@ -41296,7 +42941,8 @@
         "lemma":"parihāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:394",
@@ -41434,7 +43080,8 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:395",
@@ -41577,7 +43224,8 @@
         "lemma":"jan",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:396",
@@ -41720,7 +43368,8 @@
         "lemma":"boda",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:397",
@@ -41863,7 +43512,8 @@
         "lemma":"sva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:398",
@@ -42031,7 +43681,8 @@
         "lemma":"vyatpatti",
         "tag":"Case=Nominative, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:399",
@@ -42189,7 +43840,8 @@
         "lemma":"vinigamana",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:400",
@@ -42327,7 +43979,8 @@
         "lemma":"ādi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:401",
@@ -42365,7 +44018,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:402",
@@ -42452,6 +44106,17 @@
         "unsandhied":"tvāt",
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -42546,7 +44211,8 @@
         "lemma":"abhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:404",
@@ -42628,6 +44294,17 @@
         "unsandhied":"tvāt",
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kātyāyana",
+        "lemma":"kātyāyana",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -42722,7 +44399,8 @@
         "lemma":"vaiyathrya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:406",
@@ -42829,6 +44507,17 @@
         "unsandhied":"nirāsā",
         "lemma":"nirāsa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -42948,7 +44637,8 @@
         "lemma":"abhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:408",
@@ -43081,7 +44771,8 @@
         "lemma":"avacchid",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:409",
@@ -43234,6 +44925,17 @@
         "lemma":"vācin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitrasya",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -43297,7 +44999,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:411",
@@ -43335,7 +45038,8 @@
         "lemma":"parihāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:412",
@@ -43478,7 +45182,8 @@
         "lemma":"rājan",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:413",
@@ -43596,7 +45301,8 @@
         "lemma":"iṣ",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:414",
@@ -43729,7 +45435,8 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:415",
@@ -43792,7 +45499,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:416",
@@ -43935,7 +45643,8 @@
         "lemma":"rūpa",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:417",
@@ -43973,7 +45682,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:418",
@@ -44111,7 +45821,8 @@
         "lemma":"kṛti",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:419",
@@ -44269,7 +45980,8 @@
         "lemma":"naś",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:420",
@@ -44407,7 +46119,8 @@
         "lemma":"sākṣāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:421",
@@ -44535,7 +46248,8 @@
         "lemma":"bhāva",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:422",
@@ -44663,7 +46377,8 @@
         "lemma":"anvi",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:423",
@@ -44731,7 +46446,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:424",
@@ -44793,6 +46509,17 @@
         "unsandhied":"ityādau",
         "lemma":"ityādi",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vedaḥ",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -44932,7 +46659,8 @@
         "lemma":"anukarṣaṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:426",
@@ -45050,7 +46778,8 @@
         "lemma":"nirūpay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:427",
@@ -45098,7 +46827,8 @@
         "lemma":"mātra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:428",
@@ -45181,7 +46911,8 @@
         "lemma":"tadā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:429",
@@ -45319,7 +47050,8 @@
         "lemma":"dvija",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:430",
@@ -45372,7 +47104,8 @@
         "lemma":"anvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:431",
@@ -45480,7 +47213,8 @@
         "lemma":"budh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:432",
@@ -45528,7 +47262,8 @@
         "lemma":"sidh",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:433",
@@ -45556,7 +47291,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:434",
@@ -45719,7 +47455,8 @@
         "lemma":"van",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:435",
@@ -45752,7 +47489,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:436",
@@ -45900,7 +47638,8 @@
         "lemma":"kārya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:437",
@@ -46053,6 +47792,26 @@
         "lemma":"kartṛ",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -46196,6 +47955,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -46229,7 +48008,8 @@
         "lemma":"nirūpana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:440",
@@ -46291,6 +48071,17 @@
         "unsandhied":"vivaraṇāt",
         "lemma":"vivaraṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -46424,6 +48215,17 @@
         "unsandhied":"ityādau",
         "lemma":"ityādi",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
       }
     ]
   },
@@ -46578,7 +48380,8 @@
         "lemma":"adhyāhara",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:443",
@@ -46596,7 +48399,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:444",
@@ -46734,7 +48538,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:445",
@@ -46882,7 +48687,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:446",
@@ -47034,6 +48840,17 @@
         "unsandhied":"dhātoḥ",
         "lemma":"dhātu",
         "tag":"Case=Genitive, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhāṣya",
+        "lemma":"mahābhāṣya",
+        "type":"TEXT",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -47188,7 +49005,8 @@
         "lemma":"sambandha",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:448",
@@ -47336,7 +49154,8 @@
         "lemma":"brū",
         "tag":"DuPr"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:449",
@@ -47379,6 +49198,26 @@
         "lemma":"tantrarahasya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -47402,7 +49241,8 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:451",
@@ -47425,14 +49265,16 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:452",
     "original":"maṇḍanamiśramatopanyāsatannirāsau",
     "analyzed":"         ",
     "folio":46,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:453",
@@ -47580,7 +49422,8 @@
         "lemma":"pratyaya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:454",
@@ -47738,7 +49581,8 @@
         "lemma":"lyuṭ",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:455",
@@ -47876,7 +49720,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:456",
@@ -47918,6 +49763,17 @@
         "unsandhied":"matam",
         "lemma":"mata",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prācīna-śābdika",
+        "lemma":"prācīna śābdika",
+        "type":"SCHOOL",
+        "words":[
+          4,
+          6
+        ]
       }
     ]
   },
@@ -48067,7 +49923,8 @@
         "lemma":"gami",
         "tag":"Case=Genitive, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:458",
@@ -48200,7 +50057,8 @@
         "lemma":"āpatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:459",
@@ -48237,6 +50095,17 @@
         "unsandhied":"upanyāsaḥ",
         "lemma":"upanyāsa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"navya-vaiyākaraṇa",
+        "lemma":"navya vaiyākaraṇa",
+        "type":"SCHOOL",
+        "words":[
+          2,
+          4
+        ]
       }
     ]
   },
@@ -48391,7 +50260,8 @@
         "lemma":"bodha",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:461",
@@ -48539,7 +50409,8 @@
         "lemma":"tva",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:462",
@@ -48692,7 +50563,8 @@
         "lemma":"sthala",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:463",
@@ -48835,7 +50707,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:464",
@@ -48858,7 +50731,8 @@
         "lemma":"khaḍana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:465",
@@ -49005,6 +50879,26 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          25,
+          26
+        ]
       }
     ]
   },
@@ -49154,7 +51048,8 @@
         "lemma":"vṛtti",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:467",
@@ -49232,7 +51127,8 @@
         "lemma":"bodha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:468",
@@ -49325,7 +51221,8 @@
         "lemma":"tva",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:469",
@@ -49373,7 +51270,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:470",
@@ -49396,7 +51294,8 @@
         "lemma":"nirvacana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:471",
@@ -49554,7 +51453,8 @@
         "lemma":"dhātu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:472",
@@ -49712,7 +51612,8 @@
         "lemma":"pṛthak",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:473",
@@ -49790,7 +51691,8 @@
         "lemma":"prayoga",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:474",
@@ -49938,7 +51840,8 @@
         "lemma":"artha",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:475",
@@ -49981,6 +51884,26 @@
         "lemma":"tantrarahasya",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -50004,7 +51927,8 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:477",
@@ -50032,14 +51956,16 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:478",
     "original":"pārthasārathimiśrāṇāṃ matarītyā''khyātārthavivaraṇam",
     "analyzed":"pārthasārathi miśrāṇām mata rīti ākhyāta artha vivaraṇam ",
     "folio":48,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:479",
@@ -50117,7 +52043,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:480",
@@ -50265,7 +52192,8 @@
         "lemma":"akarmaka",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:481",
@@ -50413,6 +52341,17 @@
         "lemma":"sa",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          24,
+          25
+        ]
+      }
     ]
   },
   {
@@ -50556,7 +52495,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:483",
@@ -50694,7 +52634,8 @@
         "lemma":"sāmānya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:484",
@@ -50787,6 +52728,17 @@
         "lemma":"sārathi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pārtha",
+        "lemma":"pārtha",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -50850,7 +52802,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:486",
@@ -51008,7 +52961,8 @@
         "lemma":"śakyatā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:487",
@@ -51105,6 +53059,17 @@
         "unsandhied":"api",
         "lemma":"api",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitre",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -51264,7 +53229,8 @@
         "lemma":"ityādi",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:489",
@@ -51382,7 +53348,8 @@
         "lemma":"upapatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:490",
@@ -51415,7 +53382,8 @@
         "lemma":"nirvacana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:491",
@@ -51583,7 +53551,8 @@
         "lemma":"hi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:492",
@@ -51756,7 +53725,8 @@
         "lemma":"upapatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:493",
@@ -51799,7 +53769,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:494",
@@ -51947,7 +53918,8 @@
         "lemma":"evam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:495",
@@ -52075,7 +54047,8 @@
         "lemma":"avivakṣā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:496",
@@ -52233,6 +54206,17 @@
         "lemma":"āpatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          24,
+          25
+        ]
+      }
     ]
   },
   {
@@ -52346,7 +54330,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:498",
@@ -52404,7 +54389,8 @@
         "lemma":"dṛś",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:499",
@@ -52557,7 +54543,8 @@
         "lemma":"anukūla",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:500",
@@ -52635,7 +54622,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:501",
@@ -52663,7 +54651,8 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:502",
@@ -52801,7 +54790,8 @@
         "lemma":"prāñc",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:503",
@@ -52909,7 +54899,8 @@
         "lemma":"anvaya",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:504",
@@ -53057,7 +55048,8 @@
         "lemma":"lakāra",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:505",
@@ -53210,7 +55202,8 @@
         "lemma":"gaurava",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:506",
@@ -53388,7 +55381,8 @@
         "lemma":"tva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:507",
@@ -53411,7 +55405,8 @@
         "lemma":"upasaṃhāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:508",
@@ -53554,7 +55549,8 @@
         "lemma":"tva",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:509",
@@ -53622,7 +55618,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:510",
@@ -53770,7 +55767,8 @@
         "lemma":"prati",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:511",
@@ -53903,7 +55901,8 @@
         "lemma":"saṃkhyā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:512",
@@ -54021,7 +56020,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:513",
@@ -54074,6 +56074,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -54112,7 +56132,8 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:515",
@@ -54260,7 +56281,8 @@
         "lemma":"yathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:516",
@@ -54368,7 +56390,8 @@
         "lemma":"anusaṃdhā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:517",
@@ -54401,7 +56424,8 @@
         "lemma":"vimarśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:518",
@@ -54559,7 +56583,8 @@
         "lemma":"vivaraṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:519",
@@ -54602,7 +56627,8 @@
         "lemma":"tva",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:520",
@@ -54740,7 +56766,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:521",
@@ -54882,6 +56909,17 @@
         "unsandhied":"tayā",
         "lemma":"tā",
         "tag":"Case=Instrumental, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -55036,7 +57074,8 @@
         "lemma":"atas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:523",
@@ -55169,7 +57208,8 @@
         "lemma":"atas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:524",
@@ -55261,6 +57301,17 @@
         "unsandhied":"anurodhena",
         "lemma":"anurodha",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vede",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -55365,7 +57416,8 @@
         "lemma":"tatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:526",
@@ -55423,7 +57475,8 @@
         "lemma":"avaśyambhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:527",
@@ -55586,7 +57639,8 @@
         "lemma":"yatra",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:528",
@@ -55719,7 +57773,8 @@
         "lemma":"āśrayatā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:529",
@@ -55867,7 +57922,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:530",
@@ -55905,7 +57961,8 @@
         "lemma":"vicāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:531",
@@ -56063,7 +58120,8 @@
         "lemma":"ādi",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:532",
@@ -56221,6 +58279,17 @@
         "lemma":"nirutta",
         "tag":"C"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaustubhe",
+        "lemma":"kaustubha",
+        "type":"TEXT",
+        "words":[
+          28,
+          29
+        ]
+      }
     ]
   },
   {
@@ -56364,7 +58433,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:534",
@@ -56517,7 +58587,8 @@
         "lemma":"eka",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:535",
@@ -56665,7 +58736,8 @@
         "lemma":"ānī",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:536",
@@ -56778,6 +58850,17 @@
         "lemma":"vyatta",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaustubhe",
+        "lemma":"kaustubha",
+        "type":"TEXT",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -56871,7 +58954,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:538",
@@ -56904,7 +58988,8 @@
         "lemma":"sthala",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:539",
@@ -57062,7 +59147,8 @@
         "lemma":"juhū",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:540",
@@ -57200,7 +59286,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:541",
@@ -57358,7 +59445,8 @@
         "lemma":"api",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:542",
@@ -57501,7 +59589,8 @@
         "lemma":"iṃdyar",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:543",
@@ -57654,7 +59743,8 @@
         "lemma":"prati",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:544",
@@ -57797,7 +59887,8 @@
         "lemma":"kṛti",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:545",
@@ -57930,6 +60021,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prabhākara",
+        "lemma":"prabhākara",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -57993,7 +60095,8 @@
         "lemma":"mata",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:547",
@@ -58126,7 +60229,8 @@
         "lemma":"tva",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:548",
@@ -58274,7 +60378,8 @@
         "lemma":"bhas",
         "tag":"Compound, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:549",
@@ -58312,7 +60417,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:550",
@@ -58455,7 +60561,8 @@
         "lemma":"anvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:551",
@@ -58528,6 +60635,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      }
     ]
   },
   {
@@ -58571,7 +60698,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:553",
@@ -58729,7 +60857,8 @@
         "lemma":"mātra",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:554",
@@ -58857,7 +60986,8 @@
         "lemma":"niṣṭha",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:555",
@@ -58885,7 +61015,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:556",
@@ -59028,7 +61159,8 @@
         "lemma":"prathama",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:557",
@@ -59136,14 +61268,16 @@
         "lemma":"vyavahāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:558",
     "original":"saṃbodhanārthasya bhāvanānvayanirūpaṇam",
     "analyzed":"saṃbodhana arthasya bhāvanā anvaya nirūpaṇam ",
     "folio":56,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:559",
@@ -59291,7 +61425,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:560",
@@ -59423,6 +61558,17 @@
         "unsandhied":"pratīti",
         "lemma":"pratīti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -59561,6 +61707,17 @@
         "unsandhied":"ityādau",
         "lemma":"ityādi",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          21,
+          22
+        ]
       }
     ]
   },
@@ -59730,6 +61887,17 @@
         "lemma":"pada",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          21,
+          22
+        ]
+      }
     ]
   },
   {
@@ -59818,6 +61986,26 @@
         "lemma":"caitra",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"caitre",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -59846,7 +62034,8 @@
         "lemma":"āpatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:565",
@@ -60004,6 +62193,44 @@
         "lemma":"pac",
         "tag":"SP"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"maitraḥ",
+        "lemma":"maitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"caitrasya",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          28,
+          29
+        ]
+      }
     ]
   },
   {
@@ -60077,7 +62304,8 @@
         "lemma":"yutta",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:567",
@@ -60160,6 +62388,26 @@
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantra-rahasye",
+        "lemma":"bhāṭṭa tantra rahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          8
+        ]
+      }
     ]
   },
   {
@@ -60203,6 +62451,17 @@
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇini",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -60210,7 +62469,8 @@
     "original":"prathamāyāḥ prātipadikārthena arthavatvopapādanam",
     "analyzed":"         ",
     "folio":57,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:570",
@@ -60347,6 +62607,17 @@
         "unsandhied":"ādi-",
         "lemma":"ādi",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
       }
     ]
   },
@@ -60491,7 +62762,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:572",
@@ -60639,7 +62911,8 @@
         "lemma":"tātparya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:573",
@@ -60777,7 +63050,8 @@
         "lemma":"praveśa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:574",
@@ -60925,7 +63199,8 @@
         "lemma":"antara",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:575",
@@ -61002,6 +63277,17 @@
         "unsandhied":"anvayaḥ",
         "lemma":"anvaya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -61146,7 +63432,8 @@
         "lemma":"anvayin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:577",
@@ -61189,7 +63476,8 @@
         "lemma":"bodha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:578",
@@ -61332,7 +63620,8 @@
         "lemma":"nīla",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:579",
@@ -61485,7 +63774,8 @@
         "lemma":"ghaṭa",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:580",
@@ -61593,7 +63883,8 @@
         "lemma":"uttara",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:581",
@@ -61726,7 +64017,8 @@
         "lemma":"āpatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:582",
@@ -61759,7 +64051,8 @@
         "lemma":"upapatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:583",
@@ -61902,7 +64195,8 @@
         "lemma":"bhāvanā",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:584",
@@ -61995,7 +64289,8 @@
         "lemma":"upapatti",
         "tag":"Case=Ablative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:585",
@@ -62028,7 +64323,8 @@
         "lemma":"prakāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:586",
@@ -62165,6 +64461,17 @@
         "unsandhied":"viṣayakasya",
         "lemma":"viṣayaka",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -62314,6 +64621,26 @@
         "lemma":"ṛta",
         "tag":"S"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -62406,6 +64733,17 @@
         "unsandhied":"anāpattiḥ",
         "lemma":"anāpatti",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"veda",
+        "lemma":"veda",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -62535,7 +64873,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:590",
@@ -62678,7 +65017,8 @@
         "lemma":"anukūla",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:591",
@@ -62806,7 +65146,8 @@
         "lemma":"avakāśa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:592",
@@ -62844,7 +65185,8 @@
         "lemma":"upapādana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:593",
@@ -63007,7 +65349,8 @@
         "lemma":"viśiṣ",
         "tag":"Compound, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:594",
@@ -63120,7 +65463,8 @@
         "lemma":"doṣa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:595",
@@ -63268,7 +65612,8 @@
         "lemma":"sādhāraṇya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:596",
@@ -63366,6 +65711,17 @@
         "lemma":"abhāva",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -63443,6 +65799,17 @@
         "unsandhied":"ca",
         "lemma":"ca",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -63587,7 +65954,8 @@
         "lemma":"samabhivyāhṛ",
         "tag":"P"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:599",
@@ -63654,6 +66022,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -63807,6 +66186,17 @@
         "unsandhied":"āśraya-",
         "lemma":"āśraya",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pāṇini",
+        "lemma":"pāṇini",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -63971,7 +66361,8 @@
         "lemma":"ādi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:602",
@@ -64084,7 +66475,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:603",
@@ -64126,6 +66518,17 @@
         "unsandhied":"nirūpaṇam",
         "lemma":"nirūpaṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kātyāyana",
+        "lemma":"kātyāyana",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -64249,6 +66652,17 @@
         "unsandhied":"arthaḥ",
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kātyāyanaḥ",
+        "lemma":"kātyāyana",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -64413,6 +66827,17 @@
         "lemma":"tva",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -64556,7 +66981,8 @@
         "lemma":"itarathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:607",
@@ -64649,7 +67075,8 @@
         "lemma":"etad",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:608",
@@ -64687,7 +67114,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:609",
@@ -64835,7 +67263,8 @@
         "lemma":"prāsāda",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:610",
@@ -64938,7 +67367,8 @@
         "lemma":"pradarśay",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:611",
@@ -64996,7 +67426,8 @@
         "lemma":"śaṅkā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:612",
@@ -65149,6 +67580,17 @@
         "lemma":"anvaya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -65292,7 +67734,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:614",
@@ -65445,6 +67888,26 @@
         "lemma":"tva",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitreṇa",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -65468,7 +67931,8 @@
         "lemma":"parihāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:616",
@@ -65621,7 +68085,8 @@
         "lemma":"abhāva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:617",
@@ -65754,7 +68219,8 @@
         "lemma":"tad",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:618",
@@ -65902,6 +68368,35 @@
         "lemma":"abheda",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"caitrasya",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"caitra",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -65950,7 +68445,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:620",
@@ -66092,6 +68588,17 @@
         "unsandhied":"śatṛ",
         "lemma":"śatṛ",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caitraḥ",
+        "lemma":"caitra",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -66236,7 +68743,8 @@
         "lemma":"vaiyathrya",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:622",
@@ -66384,7 +68892,8 @@
         "lemma":"ādi",
         "tag":"C"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:623",
@@ -66537,6 +69046,17 @@
         "lemma":"ādi",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābhāṣya",
+        "lemma":"mahābhāṣya",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -66670,7 +69190,8 @@
         "lemma":"vac",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:625",
@@ -66788,7 +69309,8 @@
         "lemma":"diś",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GSP28_ilx_ws_bhattarahasyam_khandadevah:626",
@@ -66865,6 +69387,35 @@
         "unsandhied":"samāptam",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"khaṇḍadeva",
+        "lemma":"khaṇḍadeva",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bhāṭṭa-tantrarahasye",
+        "lemma":"bhāṭṭa tantrarahasya",
+        "type":"TEXT",
+        "words":[
+          5,
+          7
+        ]
+      },
+      {
+        "text":"kātyāyana",
+        "lemma":"kātyāyana",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   }
