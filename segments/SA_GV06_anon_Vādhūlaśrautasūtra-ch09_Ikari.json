@@ -10,7 +10,8 @@
         "lemma":"check",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:1",
@@ -28,6 +29,17 @@
         "lemma":"Vājapeya",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vādhūlaśrautasūtra",
+        "lemma":"Vādhūlaśrautasūtra",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -41,7 +53,8 @@
         "lemma":"911p",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:3",
@@ -59,7 +72,8 @@
         "lemma":"vājapeya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:4",
@@ -162,7 +176,8 @@
         "lemma":"saptadaśan",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:5",
@@ -275,7 +290,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:6",
@@ -418,7 +434,8 @@
         "lemma":"sambhāra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:7",
@@ -511,6 +528,17 @@
         "lemma":"vad",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mīmāṃsā",
+        "lemma":"mīmāṃsā",
+        "type":"SCHOOL",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -559,7 +587,8 @@
         "lemma":"prasuta",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:9",
@@ -611,6 +640,17 @@
         "unsandhied":"dīkṣate",
         "lemma":"dīkṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpatim",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -715,6 +755,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savitar",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -803,7 +854,8 @@
         "lemma":"purastāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:12",
@@ -851,14 +903,16 @@
         "lemma":"gnihu",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:13",
     "original":"<9.2> \/<9.1.2>?[K4,66a12-; M312-313]",
     "analyzed":"R 92 92 2 2 2 ",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:14",
@@ -951,7 +1005,8 @@
         "lemma":"sampad",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:15",
@@ -1014,6 +1069,17 @@
         "lemma":"etad",
         "tag":"Case=Accusative, Gender=Neuter, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agnaye",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -1051,6 +1117,26 @@
         "unsandhied":"iḍā",
         "lemma":"iḍā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇu",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"iḍā",
+        "lemma":"iḍā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -1094,6 +1180,26 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"iḍāyām",
+        "lemma":"iḍā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"savitā",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1168,7 +1274,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:19",
@@ -1216,7 +1323,8 @@
         "lemma":"saha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:20",
@@ -1274,7 +1382,8 @@
         "lemma":"i",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:21",
@@ -1372,6 +1481,26 @@
         "lemma":"vāra",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"surām",
+        "lemma":"surā",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"sūryasya",
+        "lemma":"sūrya",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -1395,7 +1524,8 @@
         "lemma":"abhiṣu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:23",
@@ -1418,7 +1548,8 @@
         "lemma":"grah",
         "tag":"Tense=Imperativef, Mood=Indicative, Voice=Passive, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:24",
@@ -1556,6 +1687,26 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          24,
+          25
+        ]
+      }
     ]
   },
   {
@@ -1654,6 +1805,26 @@
         "lemma":"sṛp",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -1672,14 +1843,16 @@
         "lemma":"vāyavya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:27",
     "original":"<9.3> \/<9.1.3>[K4,66b3-; M313-314] {cf.Bśs11.3}",
     "analyzed":"R 93 913 k466b3 co 113 ",
     "folio":3,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:28",
@@ -1697,7 +1870,8 @@
         "lemma":"dā",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:29",
@@ -1760,7 +1934,8 @@
         "lemma":"pratiprasthātṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:30",
@@ -1788,7 +1963,8 @@
         "lemma":"adhvaryu",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:31",
@@ -1836,7 +2012,8 @@
         "lemma":"pratiprasthātṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:32",
@@ -1894,6 +2071,17 @@
         "lemma":"grah",
         "tag":"Tense=Present, Mood=Indicative, Person=1, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpataye",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -1931,6 +2119,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpataye",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2065,6 +2264,35 @@
         "lemma":"vā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpataye",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"prajāpataye",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      },
+      {
+        "text":"bṛhaspataye",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -2133,7 +2361,8 @@
         "lemma":"itara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:36",
@@ -2161,7 +2390,8 @@
         "lemma":"pratiprasthātṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:37",
@@ -2304,7 +2534,8 @@
         "lemma":"tvad",
         "tag":"S"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:38",
@@ -2332,7 +2563,8 @@
         "lemma":"grah",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:39",
@@ -2365,7 +2597,8 @@
         "lemma":"parivyayaṇa",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:40",
@@ -2408,7 +2641,8 @@
         "lemma":"avaguh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:41",
@@ -2476,7 +2710,8 @@
         "lemma":"hu",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:42",
@@ -2514,7 +2749,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:43",
@@ -2572,7 +2808,8 @@
         "lemma":"car",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:44",
@@ -2635,6 +2872,17 @@
         "lemma":"paśu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -2678,7 +2926,8 @@
         "lemma":"yuj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:46",
@@ -2696,7 +2945,8 @@
         "lemma":"pāyay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:47",
@@ -2759,7 +3009,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:48",
@@ -2847,6 +3098,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agnin",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -2895,7 +3157,8 @@
         "lemma":"samañj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:50",
@@ -2913,7 +3176,8 @@
         "lemma":"samañj",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:51",
@@ -2931,7 +3195,8 @@
         "lemma":"sruc",
         "tag":"Case=Accusative, Gender=Feminine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:52",
@@ -2969,7 +3234,8 @@
         "lemma":"yaj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:53",
@@ -3032,7 +3298,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:54",
@@ -3055,7 +3322,8 @@
         "lemma":"yaj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:55",
@@ -3093,7 +3361,8 @@
         "lemma":"adhi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:56",
@@ -3126,7 +3395,8 @@
         "lemma":"atyākram",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:57",
@@ -3169,14 +3439,16 @@
         "lemma":"anusaṃcar",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:58",
     "original":"avagūhya svarūn yathāyatanaṁ{M:-M*} srucau sādayitvā ''paryagnaye 'nubrūhi''-ity {K4:āhonmukapāṇau; M:āhondukapāṇau}āha-",
     "analyzed":"avagūhya Co svarūn PAM yathāyatanam  srucau DuAF sādayitvā Co paryagnaye SDM nubrūhi SPr2Im iti  ",
     "folio":6,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:59",
@@ -3219,7 +3491,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:60",
@@ -3312,7 +3585,8 @@
         "lemma":"anvārabh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:61",
@@ -3345,7 +3619,8 @@
         "lemma":"upās",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:62",
@@ -3368,28 +3643,32 @@
         "lemma":"paśu",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:63",
     "original":"<9.4>\/<9.2.1> [K4,67a1;M315-]",
     "analyzed":"R 94921 k467a1 m315",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:64",
     "original":"āgneyañ chāgam aindrāgnañ chāgam aindrañ chāgaṃ sārasvatīm{M:sarasvatīṃ} meṣīm{M:-M} mārutīṃ pṛśnīṃ paṣṭhauhīṃ sahaiva {K4:prājāpa . . .(19) teṣāṃ vapā āharanti; M:prājāapatya . . . [21] vapā āharanti}prājāpa . . .(19) teṣāṃ vapā āharanti [K4,67a2]",
     "analyzed":"āgneyam SAM chāgam SAM aindrāgnam SAM chāgam SAM aindram SAM chāgam SAM sārasvatīm SAF sarasvatīm SAF meṣīm SAF mārutīm SAF pṛśnīm SAF paṣṭhauhīm SAF saha  eva  ",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:65",
     "original":". . . {Mṅyantarā}nāntarā yūpañ cāhavanīyañ cātihṛtya dakṣiṇata udagāvṛttaḫ{M:-M} [M316] pratiprasthātā vapāṁ{M:-M*} śrapayati",
     "analyzed":"yūpam SAM ca  āhavanīyam SAM ca  atihṛtya Co dakṣiṇatas  udak Cp āvṛttaḥ SNPaM pratiprasthātā SNM vapāṁ PAF śrapayati SPr3In",
     "folio":7,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:66",
@@ -3487,7 +3766,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:67",
@@ -3540,7 +3820,8 @@
         "lemma":"āhuti",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:68",
@@ -3563,7 +3844,8 @@
         "lemma":"abhipat",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:69",
@@ -3636,7 +3918,8 @@
         "lemma":"abhihu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:70",
@@ -3659,7 +3942,8 @@
         "lemma":"yam",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:71",
@@ -3687,7 +3971,8 @@
         "lemma":"abhipat",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:72",
@@ -3740,7 +4025,8 @@
         "lemma":"upastṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:73",
@@ -3778,7 +4064,8 @@
         "lemma":"pracar",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:74",
@@ -3851,7 +4138,8 @@
         "lemma":"mārjay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:75",
@@ -3874,7 +4162,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:76",
@@ -3902,7 +4191,8 @@
         "lemma":"prātaḥsavanīya",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:77",
@@ -3935,7 +4225,8 @@
         "lemma":"āsāday",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:78",
@@ -3988,6 +4279,17 @@
         "lemma":"abhighāray",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bṛhaspataye",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -4026,7 +4328,8 @@
         "lemma":"anvah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:80",
@@ -4084,6 +4387,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bṛhaspatim",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -4102,7 +4416,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:82",
@@ -4175,7 +4490,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:83",
@@ -4193,7 +4509,8 @@
         "lemma":"prātaḥsavana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:84",
@@ -4226,7 +4543,8 @@
         "lemma":"pavamāna",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:85",
@@ -4339,7 +4657,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:86",
@@ -4387,7 +4706,8 @@
         "lemma":"pracar",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:87",
@@ -4425,7 +4745,8 @@
         "lemma":"nārāśaṃsa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:88",
@@ -4528,7 +4849,8 @@
         "lemma":"pracar",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:89",
@@ -4546,7 +4868,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:90",
@@ -4584,14 +4907,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:91",
     "original":"<9.5>\/<9.2.2> [K4,67a7; M 317-]",
     "analyzed":"R 95922 k467a7 M 317",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:92",
@@ -4609,14 +4934,16 @@
         "lemma":"nārāśaṃsa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:93",
     "original":"sanneṣu nārāśaṃseṣu tārpyaṃ yajamānaḫ{M:-M} paridhatte",
     "analyzed":"sanneṣu PLPaM nārāśaṃseṣu PLM tārpyam SANe yajamānaḥ SNPaPrM paridhatte SPr3In",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:94",
@@ -4664,7 +4991,8 @@
         "lemma":"maya",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:95",
@@ -4692,7 +5020,8 @@
         "lemma":"paridhāpay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:96",
@@ -4715,7 +5044,8 @@
         "lemma":"vadh",
         "tag":"Tense=Past, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:97",
@@ -4728,14 +5058,16 @@
         "lemma":"kṛ",
         "tag":"Tense=Past, Mood=Sub, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:98",
     "original":"tam apareṇa sado dakṣiṇena sade{Not in M} śālān dakṣiṇāpathe prāñcaṁ{M:-M*} sthāpayanty",
     "analyzed":"tam SAM apareṇa  sadaḥ SANe dakṣiṇena  sadeNa SINe ut  id  śālān PAM dakṣiṇāpathe SLM prāñcam SAM sthāpayanti PPr3In",
     "folio":10,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:99",
@@ -4813,7 +5145,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:100",
@@ -4906,6 +5239,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāyuḥ",
+        "lemma":"vāyu",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"manuḥ",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -4949,7 +5302,8 @@
         "lemma":"samṛj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:102",
@@ -4987,7 +5341,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:103",
@@ -5085,7 +5440,8 @@
         "lemma":"saptadaśan",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:104",
@@ -5123,7 +5479,8 @@
         "lemma":"nimi",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:105",
@@ -5171,7 +5528,8 @@
         "lemma":"i",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:106",
@@ -5214,7 +5572,8 @@
         "lemma":"nī",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:107",
@@ -5271,6 +5630,26 @@
         "unsandhied":"asi",
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -5340,7 +5719,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:109",
@@ -5417,6 +5797,26 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bṛhaspatinā",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
       }
     ]
   },
@@ -5531,6 +5931,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bṛhaspatinā",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -5634,6 +6054,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bṛhaspatinā",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      }
     ]
   },
   {
@@ -5662,7 +6102,8 @@
         "lemma":"vājin",
         "tag":"Case=Vocative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:113",
@@ -5725,7 +6166,8 @@
         "lemma":"jaghanya",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:114",
@@ -5757,6 +6199,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -5816,7 +6269,8 @@
         "lemma":"ratha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:116",
@@ -5874,7 +6328,8 @@
         "lemma":"prayam",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:117",
@@ -5912,7 +6367,8 @@
         "lemma":"etad",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:118",
@@ -6010,6 +6466,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bṛhaspateḥ",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      }
     ]
   },
   {
@@ -6088,7 +6555,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:120",
@@ -6101,14 +6569,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:121",
     "original":"<9.6>\/<9.3.1> [K4,67b2; M318-9]",
     "analyzed":"R 96931 co 467b2 ",
     "folio":13,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:122",
@@ -6186,7 +6656,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:123",
@@ -6269,7 +6740,8 @@
         "lemma":"gā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:124",
@@ -6336,6 +6808,26 @@
         "unsandhied":"eti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"marutām",
+        "lemma":"marut",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"marutām",
+        "lemma":"marut",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -6405,7 +6897,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:126",
@@ -6493,7 +6986,8 @@
         "lemma":"avacchid",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:127",
@@ -6546,7 +7040,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:128",
@@ -6604,7 +7099,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:129",
@@ -6632,7 +7128,8 @@
         "lemma":"ratha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:130",
@@ -6725,7 +7222,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:131",
@@ -6798,6 +7296,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indreṇa",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -6831,7 +7340,8 @@
         "lemma":"ājisṛt",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:133",
@@ -6929,6 +7439,17 @@
         "lemma":"etad",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agniḥ",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -7002,7 +7523,8 @@
         "lemma":"sṛt",
         "tag":"Case=Dative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:135",
@@ -7075,14 +7597,16 @@
         "lemma":"yaj",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:136",
     "original":"<9.7>\/<9.4.1>  [K4,67b7;M319-323]",
     "analyzed":"R 97941 ",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:137",
@@ -7165,14 +7689,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:138",
     "original":"etac ca hiraṇyaṁ{M:-M*} svarathañ ca brahmaṇe dadāti",
     "analyzed":"etat SANe ca  hiraṇyam SANe sva Cp ratham SAM ca  brahmaṇe SDM dadāti SPr3In",
     "folio":14,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:139",
@@ -7209,6 +7735,17 @@
         "unsandhied":"ṛtvigbhyaḥ",
         "lemma":"ṛtvij",
         "tag":"Case=Dative, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indrān",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -7253,7 +7790,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:141",
@@ -7296,14 +7834,16 @@
         "lemma":"vraj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:142",
     "original":"28 dakṣiṇāṁ{M:-M*} śroNim ājisṛta āgatyāpa upaspṛśya somagrahāṁś{M:-M*} cāvadānīyāni {K4:cādāpayatas}cādāvayatas [K4,67b9]",
     "analyzed":"dakṣiṇāṁ PAM śroNim SAM ājisṛtaḥ SBF āgatya Co apaḥ PAF upaspṛśya Co soma Cp grahāṁ PAM ca  avadānīyāni PANeGd",
     "folio":15,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:143",
@@ -7346,7 +7886,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:144",
@@ -7404,7 +7945,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:145",
@@ -7452,7 +7994,8 @@
         "lemma":"bhakṣay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:146",
@@ -7595,6 +8138,35 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"manuḥ",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"manuḥ",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"manuḥ",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          19,
+          20
+        ]
+      }
     ]
   },
   {
@@ -7673,7 +8245,8 @@
         "lemma":"ninī",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:148",
@@ -7826,6 +8399,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"manum",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -7854,7 +8438,8 @@
         "lemma":"saṃyu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:150",
@@ -7937,14 +8522,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:151",
     "original":"pātriyā saptamīñ{M:-M} juhoti sruveṇāpayacchaty{K4:-āvayacśaty} \"abhiṣecanāya [K4,67b12] {M:varuṇa . . . [19] juhoti}varuṇamani . . .(6)hā''-iti ṣaḍ{K4:ṣaṭ} pārthāni{K4:vārtthāni} juhoti",
     "analyzed":"pātriyā PANe saptamīn PAM juhoti SPr3In sruveṇa SIM apayacchati SPr3In abhiṣecanāya SDNe juhoti SPr3In varuṇam SAM ani SANe hā SPr2Im iti  ṣaṣ PANe ṣaṣ PANe pārthāni PANe vārtthāni PANe juhoti SPr3In",
     "folio":16,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:152",
@@ -7987,7 +8574,8 @@
         "lemma":"veṣṭi",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:153",
@@ -8045,7 +8633,8 @@
         "lemma":"āstṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:154",
@@ -8068,7 +8657,8 @@
         "lemma":"kṛ",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:155",
@@ -8196,6 +8786,26 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"indrasya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      }
     ]
   },
   {
@@ -8239,7 +8849,8 @@
         "lemma":"anvavasrāvay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:157",
@@ -8267,7 +8878,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:158",
@@ -8300,7 +8912,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:159",
@@ -8338,7 +8951,8 @@
         "lemma":"bhū",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:160",
@@ -8411,7 +9025,8 @@
         "lemma":"i",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:161",
@@ -8449,7 +9064,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:162",
@@ -8587,7 +9203,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:163",
@@ -8645,7 +9262,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:164",
@@ -8788,7 +9406,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:165",
@@ -8876,7 +9495,8 @@
         "lemma":"udgātṛ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:166",
@@ -8919,7 +9539,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:167",
@@ -9017,7 +9638,8 @@
         "lemma":"etad",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:168",
@@ -9090,7 +9712,8 @@
         "lemma":"pṛthivī",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:169",
@@ -9148,7 +9771,8 @@
         "lemma":"āstṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:170",
@@ -9171,7 +9795,8 @@
         "lemma":"upaviś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:171",
@@ -9209,7 +9834,8 @@
         "lemma":"kṛ",
         "tag":"_, VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:172",
@@ -9272,7 +9898,8 @@
         "lemma":"nidhā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:173",
@@ -9305,6 +9932,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -9328,7 +9966,8 @@
         "lemma":"car",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:175",
@@ -9396,7 +10035,8 @@
         "lemma":"aindra",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:176",
@@ -9504,6 +10144,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -9527,7 +10178,8 @@
         "lemma":"savana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:178",
@@ -9550,7 +10202,8 @@
         "lemma":"āgrayaṇa",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:179",
@@ -9588,7 +10241,8 @@
         "lemma":"pracar",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:180",
@@ -9631,7 +10285,8 @@
         "lemma":"nānā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:181",
@@ -9674,7 +10329,8 @@
         "lemma":"samāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:182",
@@ -9722,7 +10378,8 @@
         "lemma":"praṇī",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:183",
@@ -9750,7 +10407,8 @@
         "lemma":"praṇī",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:184",
@@ -9768,14 +10426,16 @@
         "lemma":"ṣoḍaśin",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:185",
     "original":"evaṃ {K1: . hotuś}sa ''hotuś camasam anūnnayadhvam\" ity {K1:āh . dravann}āhādravann adhvaryur{M:-n} ''unnetas{Mṅatas} somam{M:-M} {M:mātarīr ipa}mātirīr iva\" iti",
     "analyzed":"evam  hotuḥ SGM sa  hotuḥ SGM camasam SAM anūnnayadhvam PPr2Im iti  k1āh SPs3In dravan SNPaPrM āha SPs3In adravan SNPaPrM adhvaryuḥ SNM somam SAM mātarīḥ SNF iva  iti ",
     "folio":19,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:186",
@@ -9872,6 +10532,17 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śipiviṣṭa",
+        "lemma":"śipiviṣṭa",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
       }
     ]
   },
@@ -9980,6 +10651,17 @@
         "unsandhied":"dravati",
         "lemma":"dru",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇo",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
       }
     ]
   },
@@ -10094,6 +10776,26 @@
         "lemma":"ādru",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -10177,7 +10879,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:190",
@@ -10225,7 +10928,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:191",
@@ -10253,7 +10957,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:192",
@@ -10281,7 +10986,8 @@
         "lemma":"hu",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:193",
@@ -10429,6 +11135,17 @@
         "lemma":"tvad",
         "tag":"Case=Accusative, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇo",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -10452,7 +11169,8 @@
         "lemma":"mārjay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:195",
@@ -10495,7 +11213,8 @@
         "lemma":"pratyabhimṛś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:196",
@@ -10572,6 +11291,17 @@
         "unsandhied":"nivapati",
         "lemma":"nivap",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"aśvinā",
+        "lemma":"aśvin",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -10656,6 +11386,17 @@
         "lemma":"saṃyājay",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣkalībhiḥ",
+        "lemma":"viṣkalī",
+        "type":"PERSON",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -10684,7 +11425,8 @@
         "lemma":"vājapeya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:199",
@@ -10722,14 +11464,16 @@
         "lemma":"nam",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:200",
     "original":"<9.8>\/<9.5.1> [K1,K4,68a12;M.323-]",
     "analyzed":"R ",
     "folio":21,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:201",
@@ -10802,7 +11546,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:202",
@@ -10865,7 +11610,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:203",
@@ -10913,7 +11659,8 @@
         "lemma":"upānah",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:204",
@@ -10976,7 +11723,8 @@
         "lemma":"uccar",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:205",
@@ -11054,7 +11802,8 @@
         "lemma":"upaviś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:206",
@@ -11087,7 +11836,8 @@
         "lemma":"nirmuc",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:207",
@@ -11125,7 +11875,8 @@
         "lemma":"pratyavarohaṇīya",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:208",
@@ -11173,7 +11924,8 @@
         "lemma":"yaj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:209",
@@ -11211,7 +11963,8 @@
         "lemma":"mi",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:210",
@@ -11274,7 +12027,8 @@
         "lemma":"kūrca",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:211",
@@ -11317,7 +12071,8 @@
         "lemma":"āsandī",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:212",
@@ -11330,7 +12085,8 @@
         "lemma":"nidhā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:213",
@@ -11383,7 +12139,8 @@
         "lemma":"ārabh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:214",
@@ -11441,7 +12198,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:215",
@@ -11479,7 +12237,8 @@
         "lemma":"anvārabh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:216",
@@ -11592,7 +12351,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:217",
@@ -11625,7 +12385,8 @@
         "lemma":"anvārabh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:218",
@@ -11708,7 +12469,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:219",
@@ -11721,14 +12483,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:220",
     "original":"<9.9>\/<9.5.2> [K4,68b4; M 324-5]",
     "analyzed":"R 99952 k468b4 M 3245",
     "folio":23,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:221",
@@ -11746,7 +12510,8 @@
         "lemma":"dīkṣ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:222",
@@ -11794,7 +12559,8 @@
         "lemma":"nirmuc",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:223",
@@ -11832,7 +12598,8 @@
         "lemma":"adhyas",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:224",
@@ -11865,7 +12632,8 @@
         "lemma":"agniṣṭoma",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:225",
@@ -11888,7 +12656,8 @@
         "lemma":"dakṣiṇā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:226",
@@ -11931,7 +12700,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:227",
@@ -11984,7 +12754,8 @@
         "lemma":"pratiṣṭhā",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:228",
@@ -12142,7 +12913,8 @@
         "lemma":"āhuti",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:229",
@@ -12285,7 +13057,8 @@
         "lemma":"dvādaśan",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:230",
@@ -12363,7 +13136,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:231",
@@ -12511,6 +13285,17 @@
         "lemma":"juṣ",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prajāpataye",
+        "lemma":"prajāpati",
+        "type":"DEITY",
+        "words":[
+          25,
+          26
+        ]
+      }
     ]
   },
   {
@@ -12614,7 +13399,8 @@
         "lemma":"gam",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:233",
@@ -12672,7 +13458,8 @@
         "lemma":"oṣadhī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:234",
@@ -12739,6 +13526,26 @@
         "unsandhied":"iti",
         "lemma":"iti",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indrasya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"vṛtram",
+        "lemma":"vṛtra",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
       }
     ]
   },
@@ -12878,6 +13685,35 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vājasya",
+        "lemma":"vāja",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"aditim",
+        "lemma":"aditi",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"savitā",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -12966,7 +13802,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:237",
@@ -13079,6 +13916,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vāyuḥ",
+        "lemma":"vāyu",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"manuḥ",
+        "lemma":"manu",
+        "type":"PERSON",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -13156,6 +14013,17 @@
         "unsandhied":"set",
         "lemma":"san",
         "tag":"Tense=Past, Mood=Jus, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"napāt",
+        "lemma":"napāt",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -13265,7 +14133,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:240",
@@ -13348,6 +14217,35 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇo",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"viṣṇoḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -13411,7 +14309,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:242",
@@ -13479,6 +14378,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"bṛhaspatinā",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -13522,7 +14441,8 @@
         "lemma":"āruh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:244",
@@ -13600,6 +14520,26 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"savituḥ",
+        "lemma":"savitṛ",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"bṛhaspatinā",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -13633,7 +14573,8 @@
         "lemma":"above",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:246",
@@ -13706,6 +14647,17 @@
         "lemma":"saptadaśan",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agniḥ",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -13774,7 +14726,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:248",
@@ -13802,7 +14755,8 @@
         "lemma":"kṣip",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:249",
@@ -13835,7 +14789,8 @@
         "lemma":"dakṣiṇa",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:250",
@@ -13868,7 +14823,8 @@
         "lemma":"madhyama",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:251",
@@ -13901,7 +14857,8 @@
         "lemma":"uttara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:252",
@@ -13974,6 +14931,35 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"indram",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -14002,7 +14988,8 @@
         "lemma":"ājisṛt",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:254",
@@ -14030,7 +15017,8 @@
         "lemma":"vyutprayam",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:255",
@@ -14123,6 +15111,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bṛhaspateḥ",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -14161,7 +15160,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:257",
@@ -14279,7 +15279,8 @@
         "lemma":"pratiprasthātṛ",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:258",
@@ -14351,6 +15352,17 @@
         "unsandhied":"gacchata",
         "lemma":"gam",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"marutām",
+        "lemma":"marut",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -14449,6 +15461,17 @@
         "unsandhied":"yānaiḥ",
         "lemma":"yāna",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vājinaḥ",
+        "lemma":"vājin",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -14583,6 +15606,26 @@
         "lemma":"hava",
         "tag":"Case=Locative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vājinaḥ",
+        "lemma":"vājin",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"vājinaḥ",
+        "lemma":"vājin",
+        "type":"DEITY",
+        "words":[
+          23,
+          24
+        ]
+      }
     ]
   },
   {
@@ -14651,7 +15694,8 @@
         "lemma":"amīvā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:262",
@@ -14749,6 +15793,17 @@
         "lemma":"āpanīphaṇ",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"dadhikrāḥ",
+        "lemma":"dadhikrā",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      }
     ]
   },
   {
@@ -14767,7 +15822,8 @@
         "lemma":"ratha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:264",
@@ -14815,7 +15871,8 @@
         "lemma":"sruva",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:265",
@@ -14908,7 +15965,8 @@
         "lemma":"eva",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:266",
@@ -15015,6 +16073,17 @@
         "unsandhied":"taritrataḥ",
         "lemma":"tartar",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular, Tense=Present, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"dadhikrāvNaḥ",
+        "lemma":"dadhikrāvan",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
       }
     ]
   },
@@ -15129,6 +16198,35 @@
         "lemma":"gam",
         "tag":"Tense=Past, Mood=Optative, Person=3, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vājasya",
+        "lemma":"vāja",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"dyāvāpṛthivī",
+        "lemma":"dyāvāpṛthivī",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"somaḥ",
+        "lemma":"soma",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -15187,7 +16285,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:269",
@@ -15285,6 +16384,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bṛhaspateḥ",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      }
     ]
   },
   {
@@ -15357,6 +16467,17 @@
         "unsandhied":"saptadaśa",
         "lemma":"saptadaśan",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"agniḥ",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -15486,7 +16607,8 @@
         "lemma":"graha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:272",
@@ -15609,7 +16731,8 @@
         "lemma":"upahṛ",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:273",
@@ -15682,7 +16805,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:274",
@@ -15750,7 +16874,8 @@
         "lemma":"ruh",
         "tag":"Tense=Future, Mood=Indicative, Person=1, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:275",
@@ -15908,7 +17033,8 @@
         "lemma":"ruh",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:276",
@@ -15961,7 +17087,8 @@
         "lemma":"apāna",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:277",
@@ -16089,7 +17216,8 @@
         "lemma":"kﾱp",
         "tag":"Tense=Present, Mood=Imperative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:278",
@@ -16142,7 +17270,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:279",
@@ -16250,7 +17379,8 @@
         "lemma":"āruh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:280",
@@ -16413,6 +17543,17 @@
         "lemma":"iti",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agnaye",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          27,
+          28
+        ]
+      }
     ]
   },
   {
@@ -16456,7 +17597,8 @@
         "lemma":"bhū",
         "tag":"Tense=Past, Mood=Indicative, Formation=root, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:282",
@@ -16529,7 +17671,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:283",
@@ -16557,7 +17700,8 @@
         "lemma":"han",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:284",
@@ -16700,7 +17844,8 @@
         "lemma":"uttaratas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:285",
@@ -16738,7 +17883,8 @@
         "lemma":"as",
         "tag":"Tense=Present, Mood=Indicative, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:286",
@@ -16835,6 +17981,26 @@
         "unsandhied":"maghonī",
         "lemma":"maghavan",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"maghonī",
+        "lemma":"maghavan",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
       }
     ]
   },
@@ -16949,7 +18115,8 @@
         "lemma":"gā",
         "tag":"Tense=Past, Mood=Jus, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_anon_Vādhūlaśrautasūtra-ch09_Ikari:288",
@@ -17032,6 +18199,44 @@
         "lemma":"akṣi",
         "tag":"Case=Locative, Gender=Neuter, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agniḥ",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"indraḥ",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"bṛhaspatiḥ",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"aśvinā",
+        "lemma":"aśvin",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      }
     ]
   },
   {
@@ -17110,6 +18315,7 @@
         "lemma":"vrata",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]

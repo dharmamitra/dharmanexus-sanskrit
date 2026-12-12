@@ -15,7 +15,8 @@
         "lemma":"udarkin",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:1",
@@ -53,7 +54,8 @@
         "lemma":"saṃgraha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:2",
@@ -91,7 +93,8 @@
         "lemma":"siddhi",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:3",
@@ -139,7 +142,8 @@
         "lemma":"vid",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:4",
@@ -177,7 +181,8 @@
         "lemma":"avagam",
         "tag":"Tense=Present, Mood=Imperative, Person=2, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:5",
@@ -220,7 +225,8 @@
         "lemma":"bheda",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:6",
@@ -273,7 +279,8 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:7",
@@ -326,7 +333,8 @@
         "lemma":"etad",
         "tag":"Case=Genitive, Gender=Neuter, Number=Dual"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:8",
@@ -374,7 +382,8 @@
         "lemma":"vasu",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:9",
@@ -412,7 +421,8 @@
         "lemma":"ātṛṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:10",
@@ -460,6 +470,17 @@
         "lemma":"antarātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"agne",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -498,7 +519,8 @@
         "lemma":"ap",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:12",
@@ -546,7 +568,8 @@
         "lemma":"avas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:13",
@@ -574,7 +597,8 @@
         "lemma":"sarva",
         "tag":"Case=Accusative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:14",
@@ -622,7 +646,8 @@
         "lemma":"adi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:15",
@@ -675,7 +700,8 @@
         "lemma":"upa",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:16",
@@ -728,6 +754,17 @@
         "lemma":"tri",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"indrāya",
+        "lemma":"indra",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -776,7 +813,8 @@
         "lemma":"nahi",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:18",
@@ -824,6 +862,17 @@
         "lemma":"aśvin",
         "tag":"Case=Vocative, Gender=Masculine, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"aśvinā",
+        "lemma":"aśvin",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      }
     ]
   },
   {
@@ -861,6 +910,26 @@
         "unsandhied":"jayā",
         "lemma":"ji",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"agnau",
+        "lemma":"agni",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"bṛhaspataye",
+        "lemma":"bṛhaspati",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -915,7 +984,8 @@
         "lemma":"ukṣara",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:21",
@@ -953,7 +1023,8 @@
         "lemma":"udīray",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:22",
@@ -996,7 +1067,8 @@
         "lemma":"pravac",
         "tag":"Tense=Future, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:23",
@@ -1039,6 +1111,17 @@
         "lemma":"siddhi",
         "tag":"Case=Dative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ucca-udarki",
+        "lemma":"ucca udarkin",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1076,6 +1159,17 @@
         "unsandhied":"añjasā",
         "lemma":"añjasā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīkeśava",
+        "lemma":"śrīkeśava",
+        "type":"PERSON",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1125,7 +1219,8 @@
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_uccodarki:26",
@@ -1167,6 +1262,26 @@
         "unsandhied":"saṃpūrṇam",
         "lemma":"sampṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"keśavācārya",
+        "lemma":"keśavācārya",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"ucca-udarki",
+        "lemma":"ucca udarkin",
+        "type":"TEXT",
+        "words":[
+          4,
+          6
+        ]
       }
     ]
   }

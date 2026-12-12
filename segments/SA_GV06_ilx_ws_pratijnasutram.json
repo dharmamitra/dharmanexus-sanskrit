@@ -15,6 +15,17 @@
         "lemma":"sūtra",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pratijñā-sūtram",
+        "lemma":"pratijñā sūtra",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -32,6 +43,17 @@
         "unsandhied":"namaḥ",
         "lemma":"namas",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"śrīvedapuruṣāya",
+        "lemma":"śrīvedapuruṣa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -161,7 +183,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_pratijnasutram:3",
@@ -309,7 +332,8 @@
         "lemma":"atha",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_pratijnasutram:4",
@@ -447,7 +471,8 @@
         "lemma":"velā",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_pratijnasutram:5",
@@ -595,7 +620,8 @@
         "lemma":"prakṛti",
         "tag":"Case=Instrumental, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_pratijnasutram:6",
@@ -632,6 +658,26 @@
         "unsandhied":"samāptam",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kātyāyana-pariśiṣṭa",
+        "lemma":"kātyāyana pariśiṣ",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
+      },
+      {
+        "text":"pratijñā",
+        "lemma":"pratijñā",
+        "type":"TEXT",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   }

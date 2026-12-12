@@ -140,6 +140,53 @@
         "lemma":"daśan",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nārāyaṇa",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"śukla-ekādaśyām",
+        "lemma":"śukla ekādaśī",
+        "type":"DATE",
+        "words":[
+          8,
+          10
+        ]
+      },
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"vaivasvatam",
+        "lemma":"vaivasvata",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"pretam",
+        "lemma":"preta",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      }
     ]
   },
   {
@@ -267,6 +314,17 @@
         "unsandhied":"samīpe",
         "lemma":"samīpa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"viṣṇum",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
       }
     ]
   },
@@ -405,6 +463,44 @@
         "unsandhied":"go-",
         "lemma":"go",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kāśyapa",
+        "lemma":"kāśyapa",
+        "type":"PERSON",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"devadatta",
+        "lemma":"devadatta",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"viṣṇave",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"viṣṇāyam",
+        "lemma":"viṣṇāya",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
       }
     ]
   },
@@ -553,6 +649,44 @@
         "unsandhied":"arham",
         "lemma":"arha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kāśyapa",
+        "lemma":"kāśyapa",
+        "type":"PERSON",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"nārāyaṇa",
+        "lemma":"nārāyaṇa",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
+      },
+      {
+        "text":"viṣṇuḥ",
+        "lemma":"viṣṇu",
+        "type":"DEITY",
+        "words":[
+          21,
+          22
+        ]
+      },
+      {
+        "text":"devadattam",
+        "lemma":"devadatta",
+        "type":"PERSON",
+        "words":[
+          23,
+          24
+        ]
       }
     ]
   },
@@ -707,7 +841,8 @@
         "lemma":"intarikṣa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_asvalayanagrhyaparisistam:5",
@@ -855,6 +990,26 @@
         "lemma":"rātri",
         "tag":"Case=Locative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhādrapadasya",
+        "lemma":"bhādrapada",
+        "type":"DATE",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"śukla-pañcamīm",
+        "lemma":"śukla pañcamī",
+        "type":"DATE",
+        "words":[
+          18,
+          20
+        ]
+      }
     ]
   },
   {
@@ -977,6 +1132,116 @@
         "unsandhied":"śvobhūte",
         "lemma":"śvobhūta",
         "tag":"Case=Locative, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"anantam",
+        "lemma":"ananta",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vāsukim",
+        "lemma":"vāsuki",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"śeṣam",
+        "lemma":"śeṣa",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"padmam",
+        "lemma":"padma",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"kambalam",
+        "lemma":"kambala",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"karkoṭakam",
+        "lemma":"karkoṭaka",
+        "type":"DEITY",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"aśvataram",
+        "lemma":"aśvatara",
+        "type":"DEITY",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"dhṛtarāṣṭram",
+        "lemma":"dhṛtarāṣṭra",
+        "type":"DEITY",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"śaṅkhapālam",
+        "lemma":"śaṅkhapāla",
+        "type":"DEITY",
+        "words":[
+          10,
+          11
+        ]
+      },
+      {
+        "text":"kālīyam",
+        "lemma":"kālīya",
+        "type":"DEITY",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"takṣakam",
+        "lemma":"takṣaka",
+        "type":"DEITY",
+        "words":[
+          12,
+          13
+        ]
+      },
+      {
+        "text":"kapilam",
+        "lemma":"kapila",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
       }
     ]
   },
@@ -1111,7 +1376,8 @@
         "lemma":"muc",
         "tag":"SPr"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_asvalayanagrhyaparisistam:8",
@@ -1233,6 +1499,35 @@
         "unsandhied":"hāyanam",
         "lemma":"hāyana",
         "tag":"S"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kārtikyām paurṇamāsyām",
+        "lemma":"kārttikī paurṇamāsī",
+        "type":"DATE",
+        "words":[
+          3,
+          5
+        ]
+      },
+      {
+        "text":"vaiśākhyām",
+        "lemma":"vaiśākhī",
+        "type":"DATE",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"revatyām",
+        "lemma":"revatī",
+        "type":"DATE",
+        "words":[
+          7,
+          8
+        ]
       }
     ]
   },
@@ -1357,7 +1652,8 @@
         "lemma":"saumya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_asvalayanagrhyaparisistam:10",
@@ -1505,7 +1801,8 @@
         "lemma":"śam",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_asvalayanagrhyaparisistam:11",
@@ -1658,7 +1955,8 @@
         "lemma":"ṛṣi",
         "tag":"P"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_GV06_ilx_ws_asvalayanagrhyaparisistam:12",
@@ -1806,6 +2104,26 @@
         "lemma":"śantātīya",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"rudram",
+        "lemma":"rudra",
+        "type":"DEITY",
+        "words":[
+          20,
+          21
+        ]
+      },
+      {
+        "text":"paśupatiḥ",
+        "lemma":"paśupati",
+        "type":"DEITY",
+        "words":[
+          25,
+          26
+        ]
+      }
     ]
   },
   {
@@ -1904,6 +2222,35 @@
         "lemma":"āśvalāyana",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"āśvalāyana",
+        "lemma":"āśvalāyana",
+        "type":"TEXT",
+        "words":[
+          11,
+          12
+        ]
+      },
+      {
+        "text":"āśvalāyanāya",
+        "lemma":"āśvalāyana",
+        "type":"PERSON",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"āśvalāyanāya",
+        "lemma":"āśvalāyana",
+        "type":"PERSON",
+        "words":[
+          17,
+          18
+        ]
+      }
     ]
   },
   {
@@ -1942,6 +2289,17 @@
         "lemma":"udhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"āśvalāyana-gṛhya-pariśiṣṭe",
+        "lemma":"āśvalāyana gṛhya pariśiṣṭa",
+        "type":"TEXT",
+        "words":[
+          1,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1965,6 +2323,7 @@
         "lemma":"udhyāya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
