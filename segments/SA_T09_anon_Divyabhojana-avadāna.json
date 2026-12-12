@@ -4,7 +4,8 @@
     "original":"[1r]",
     "analyzed":"1r",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:1",
@@ -52,7 +53,8 @@
         "lemma":"dhvāṅga",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:2",
@@ -90,6 +92,17 @@
         "lemma":"avadāna",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"tathāgatapratibimbapratiṣṭhānuśaṃsavarṇanaḥ",
+        "lemma":"tathāgatapratibimbapratiṣṭhānuśaṃsavarṇana",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -123,6 +136,17 @@
         "lemma":"bhojanāvadāna",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhojanāvadāna",
+        "lemma":"bhojanāvadāna",
+        "type":"TEXT",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -146,7 +170,8 @@
         "lemma":"buddha",
         "tag":"Case=Dative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:5",
@@ -214,6 +239,26 @@
         "lemma":"ārāma",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"śrāvastyām",
+        "lemma":"śrāvastī",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      },
+      {
+        "text":"jetavane nāthapiṇḍadasya ārāme",
+        "lemma":"jetavana nāthapiṇḍada ārāma",
+        "type":"INSTITUTION",
+        "words":[
+          9,
+          12
+        ]
+      }
     ]
   },
   {
@@ -247,7 +292,8 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:7",
@@ -359,6 +405,26 @@
         "unsandhied":"avocat",
         "lemma":"vac",
         "tag":"Tense=Past, Mood=Indicative, Formation=them, Person=3, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ānandaḥ",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"ānandaḥ",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          17,
+          18
+        ]
       }
     ]
   },
@@ -488,7 +554,8 @@
         "lemma":"kṣi",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:9",
@@ -506,7 +573,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:10",
@@ -644,7 +712,8 @@
         "lemma":"sugata",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:11",
@@ -767,6 +836,44 @@
         "lemma":"trāyastriṃśa",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"ānanda",
+        "lemma":"ānanda",
+        "type":"PERSON",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"uttarakurum",
+        "lemma":"uttarakuru",
+        "type":"PLACE",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"trāyastriṃśe",
+        "lemma":"trāyastriṃśa",
+        "type":"PLACE",
+        "words":[
+          22,
+          23
+        ]
+      }
     ]
   },
   {
@@ -774,7 +881,8 @@
     "original":"% % %",
     "analyzed":"",
     "folio":2,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:13",
@@ -912,7 +1020,8 @@
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:14",
@@ -1005,7 +1114,8 @@
         "lemma":"vid",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:15",
@@ -1023,7 +1133,8 @@
         "lemma":"ah",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:16",
@@ -1161,7 +1272,8 @@
         "lemma":"saṃmyaksambuddha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:17",
@@ -1289,7 +1401,8 @@
         "lemma":"yad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:18",
@@ -1417,7 +1530,8 @@
         "lemma":"hastin",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:19",
@@ -1545,7 +1659,8 @@
         "lemma":"aṅga",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:20",
@@ -1693,7 +1808,8 @@
         "lemma":"sarva",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:21",
@@ -1821,7 +1937,8 @@
         "lemma":"daśan",
         "tag":"Case=Instrumental, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:22",
@@ -1904,7 +2021,8 @@
         "lemma":"vid",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Gdv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:23",
@@ -1972,7 +2090,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T09_anon_Divyabhojana-avadāna:24",
@@ -1999,6 +2118,17 @@
         "unsandhied":"samāptaḥ",
         "lemma":"samāp",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"tathāgatapratibimbapratiṣṭhānuśaṃsavarṇanaḥ",
+        "lemma":"tathāgatapratibimbapratiṣṭhānuśaṃsavarṇana",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -2027,6 +2157,17 @@
         "unsandhied":"dina",
         "lemma":"dina",
         "tag":"_"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"samvat śuddhi bṛhaspati-dina",
+        "lemma":"samvat śuddhi bṛhaspati dina",
+        "type":"DATE",
+        "words":[
+          0,
+          4
+        ]
       }
     ]
   }
