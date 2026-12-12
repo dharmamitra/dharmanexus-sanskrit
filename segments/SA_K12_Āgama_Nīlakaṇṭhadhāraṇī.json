@@ -10,7 +10,8 @@
         "lemma":"ka",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Nīlakaṇṭhadhāraṇī:1",
@@ -108,6 +109,17 @@
         "lemma":"stt",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"Nilakanthadharani",
+        "lemma":"Nilakanthadharani",
+        "type":"PERSON",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -115,7 +127,8 @@
     "original":"Tibetan: D 697\/905",
     "analyzed":"R ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Nīlakaṇṭhadhāraṇī:3",
@@ -253,6 +266,44 @@
         "lemma":"siddha",
         "tag":"Compound"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"siddhayogīśvara",
+        "lemma":"siddhayogīśvara",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"dharendra-īśvara",
+        "lemma":"dharendra īśvara",
+        "type":"DEITY",
+        "words":[
+          7,
+          9
+        ]
+      },
+      {
+        "text":"avalokiteśvara",
+        "lemma":"avalokiteśvara",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"kṛṣṇa",
+        "lemma":"kṛṣṇa",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -280,6 +331,17 @@
         "unsandhied":"o",
         "lemma":"o",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nīlakaṇṭha-nāmadhāraṇī",
+        "lemma":"nīlakaṇṭha nāmadhāraṇī",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   }

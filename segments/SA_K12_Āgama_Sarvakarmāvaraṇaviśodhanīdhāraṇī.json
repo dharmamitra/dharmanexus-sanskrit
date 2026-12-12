@@ -25,6 +25,17 @@
         "lemma":"viśodhana",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sarva-karma-āvaraṇa-viśodhanī",
+        "lemma":"sarva karman āvaraṇa viśodhana",
+        "type":"TEXT",
+        "words":[
+          0,
+          4
+        ]
+      }
     ]
   },
   {
@@ -32,14 +43,16 @@
     "original":"Source: Cambridge University Library Ms. Add. 1680.8.3",
     "analyzed":"Room Cp Cp U U U U U U U U U U",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Sarvakarmāvaraṇaviśodhanīdhāraṇī:2",
     "original":"Tibetan: D 743 [=1009]",
     "analyzed":"tibetan DuNNe 743 1009",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Sarvakarmāvaraṇaviśodhanīdhāraṇī:3",
@@ -161,6 +174,17 @@
         "unsandhied":"karma-",
         "lemma":"karman",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṣobhyāya",
+        "lemma":"kṣobhya",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   }

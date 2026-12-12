@@ -10,6 +10,17 @@
         "lemma":"nāmadhāraṇī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāmadhāraṇī",
+        "lemma":"nāmadhāraṇī",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -17,14 +28,16 @@
     "original":"Source: Hidas & Szántó 84000",
     "analyzed":"    ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Sahasrāvartādhāraṇī:2",
     "original":"Tibetan: D 710 [=930]",
     "analyzed":"tibetan DuNNe 710 ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Sahasrāvartādhāraṇī:3",
@@ -156,6 +169,17 @@
         "unsandhied":"mama",
         "lemma":"mad",
         "tag":"Case=Genitive, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"avalokiteśvarāya",
+        "lemma":"avalokiteśvara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   }

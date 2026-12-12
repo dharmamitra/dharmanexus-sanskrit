@@ -4,7 +4,8 @@
     "original":"Title: Māṇibhadradhāraṇī",
     "analyzed":"Ro-0 Māṇibhadradhāraṇī ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Māṇibhadradhāraṇī_Hidas:1",
@@ -37,14 +38,16 @@
         "lemma":"fl",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Māṇibhadradhāraṇī_Hidas:2",
     "original":"Tibetan: D 764 [=970]",
     "analyzed":"tibetan DuNNe 764 nm 970",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Māṇibhadradhāraṇī_Hidas:3",
@@ -176,6 +179,44 @@
         "unsandhied":"upasaṃkrāntaḥ",
         "lemma":"upasaṃkram",
         "tag":"S"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"māṇibhadrāya",
+        "lemma":"māṇibhadra",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"śrāvastyām",
+        "lemma":"śrāvastī",
+        "type":"PLACE",
+        "words":[
+          9,
+          10
+        ]
+      },
+      {
+        "text":"jetavane nāthapiṇḍadasya ārāme",
+        "lemma":"jetavana nāthapiṇḍada ārāma",
+        "type":"INSTITUTION",
+        "words":[
+          12,
+          15
+        ]
+      },
+      {
+        "text":"māṇibhadraḥ",
+        "lemma":"māṇibhadra",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
       }
     ]
   }

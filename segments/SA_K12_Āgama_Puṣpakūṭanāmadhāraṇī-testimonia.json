@@ -10,7 +10,8 @@
         "lemma":"",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Puṣpakūṭanāmadhāraṇī-testimonia:1",
@@ -38,7 +39,8 @@
         "lemma":"varous",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Puṣpakūṭanāmadhāraṇī-testimonia:2",
@@ -155,6 +157,26 @@
         "unsandhied":"arhantam",
         "lemma":"arhant",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"siṃhavikrīḍita",
+        "lemma":"siṃhavikrīḍita",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"siṃhavikrīḍita",
+        "lemma":"siṃhavikrīḍita",
+        "type":"DEITY",
+        "words":[
+          19,
+          20
+        ]
       }
     ]
   },
@@ -298,6 +320,17 @@
         "unsandhied":"bodhi-",
         "lemma":"bodhi",
         "tag":"Compound"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"siṃhavikrīḍita",
+        "lemma":"siṃhavikrīḍita",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   }

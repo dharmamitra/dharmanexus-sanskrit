@@ -10,7 +10,8 @@
         "lemma":"fragment",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:1",
@@ -88,6 +89,17 @@
         "lemma":"studies",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"Mahāvairocanābhisaṃbodhi",
+        "lemma":"Mahāvairocanābhisaṃbodhi",
+        "type":"TEXT",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -121,7 +133,8 @@
         "lemma":"antepenultimate",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:3",
@@ -249,7 +262,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:4",
@@ -367,7 +381,8 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:5",
@@ -485,7 +500,8 @@
         "lemma":"śīla",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:6",
@@ -598,7 +614,8 @@
         "lemma":"jñāna",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:7",
@@ -670,6 +687,17 @@
         "unsandhied":"cittam",
         "lemma":"citta",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajrapāṇiḥ",
+        "lemma":"vajrapāṇi",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -814,6 +842,17 @@
         "lemma":"ca",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajrapāṇi",
+        "lemma":"vajrapāṇi",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -942,7 +981,8 @@
         "lemma":"dhātu",
         "tag":"Compound"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:10",
@@ -1095,7 +1135,8 @@
         "lemma":"ādi",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:11",
@@ -1112,6 +1153,17 @@
         "unsandhied":"23vñca",
         "lemma":"23vñc",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"prapa",
+        "lemma":"prapa",
+        "type":"TEXT",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1246,7 +1298,8 @@
         "lemma":"ka",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāvairocanābhisaṃbodhitantra-fragment:13",
@@ -1378,6 +1431,26 @@
         "unsandhied":"parivarjayitavyāḥ",
         "lemma":"parivarjay",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural, VerbForm=Gdv"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vairocanaḥ",
+        "lemma":"vairocana",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vajrapāṇim",
+        "lemma":"vajrapāṇi",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   }

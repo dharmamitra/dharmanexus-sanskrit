@@ -20,6 +20,17 @@
         "lemma":"dvādaśan",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahāśrī-nāma",
+        "lemma":"mahāśrī nāman",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -27,14 +38,16 @@
     "original":"Source: Hidas & Szántó 84000",
     "analyzed":"    ",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāśrīnāmadvādaśaka_Hidas:2",
     "original":"Tibetan: D 741 [=1006]",
     "analyzed":"tibetan DuNNe 741 1006",
     "folio":1,
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāśrīnāmadvādaśaka_Hidas:3",
@@ -47,7 +60,8 @@
         "lemma":"old",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāśrīnāmadvādaśaka_Hidas:4",
@@ -185,6 +199,53 @@
         "lemma":"khalu",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"tārāyai",
+        "lemma":"tārā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sukhāvatyām",
+        "lemma":"sukhāvatī",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
+      },
+      {
+        "text":"mahāśriyam",
+        "lemma":"mahāśrī",
+        "type":"DEITY",
+        "words":[
+          14,
+          15
+        ]
+      },
+      {
+        "text":"mañjuśriyam",
+        "lemma":"mañjuśrī",
+        "type":"DEITY",
+        "words":[
+          16,
+          17
+        ]
+      },
+      {
+        "text":"avalokiteśvaram",
+        "lemma":"avalokiteśvara",
+        "type":"DEITY",
+        "words":[
+          18,
+          19
+        ]
+      }
     ]
   },
   {
@@ -198,7 +259,8 @@
         "lemma":"old",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Āgama_Mahāśrīnāmadvādaśaka_Hidas:6",
@@ -335,6 +397,44 @@
         "unsandhied":"punar",
         "lemma":"punar",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sukhāvatyām",
+        "lemma":"sukhāvatī",
+        "type":"PLACE",
+        "words":[
+          7,
+          8
+        ]
+      },
+      {
+        "text":"mahāśriyam",
+        "lemma":"mahāśrī",
+        "type":"DEITY",
+        "words":[
+          13,
+          14
+        ]
+      },
+      {
+        "text":"mañjuśriyam",
+        "lemma":"mañjuśrī",
+        "type":"DEITY",
+        "words":[
+          15,
+          16
+        ]
+      },
+      {
+        "text":"avalokiteśvaram",
+        "lemma":"avalokiteśvara",
+        "type":"DEITY",
+        "words":[
+          17,
+          18
+        ]
       }
     ]
   }

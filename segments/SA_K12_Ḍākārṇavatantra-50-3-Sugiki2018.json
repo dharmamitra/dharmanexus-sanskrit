@@ -45,7 +45,8 @@
         "lemma":"ja",
         "tag":"Case=Nominative, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:1",
@@ -83,7 +84,8 @@
         "lemma":"nāyaka",
         "tag":"Case=Accusative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:2",
@@ -116,7 +118,8 @@
         "lemma":"sarvayoginī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:3",
@@ -164,7 +167,8 @@
         "lemma":"druma",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:4",
@@ -207,6 +211,17 @@
         "lemma":"ānana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṣetrapālaḥ",
+        "lemma":"kṣetrapāla",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -245,7 +260,8 @@
         "lemma":"mahātman",
         "tag":"Case=Genitive, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:6",
@@ -283,7 +299,8 @@
         "lemma":"gam",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:7",
@@ -331,7 +348,8 @@
         "lemma":"kramāt",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:8",
@@ -368,6 +386,17 @@
         "unsandhied":"rajake",
         "lemma":"rajaka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kollagiri",
+        "lemma":"kollagiri",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -407,6 +436,35 @@
         "lemma":"kaśmīraka",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"eruṇyām",
+        "lemma":"eruṇī",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"elāpure",
+        "lemma":"elāpura",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      },
+      {
+        "text":"kaśmīrake",
+        "lemma":"kaśmīraka",
+        "type":"PLACE",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -444,6 +502,26 @@
         "unsandhied":"kṣetrake",
         "lemma":"kṣetraka",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"maru-nagare",
+        "lemma":"maru nagara",
+        "type":"PLACE",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"puṇḍravardhana",
+        "lemma":"puṇḍravardhana",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -483,6 +561,44 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jayantyām",
+        "lemma":"jayantī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pṛṣṭhāpure",
+        "lemma":"pṛṣṭhāpura",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sopāre",
+        "lemma":"sopāra",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"caritre",
+        "lemma":"caritra",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -515,6 +631,44 @@
         "unsandhied":"māyāpure",
         "lemma":"māyāpura",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"oḍyāyane",
+        "lemma":"oḍyāyana",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"jālandhare",
+        "lemma":"jālandhara",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"kṣīrike",
+        "lemma":"kṣīrika",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"māyāpure",
+        "lemma":"māyāpura",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -559,6 +713,35 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"ambuke",
+        "lemma":"ambuka",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"rājagṛhe",
+        "lemma":"rājagṛha",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"bhoṭa",
+        "lemma":"bhoṭa",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -596,6 +779,26 @@
         "unsandhied":"pīṭhake",
         "lemma":"pīṭhaka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mālave",
+        "lemma":"mālava",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pullīra",
+        "lemma":"pullīra",
+        "type":"PLACE",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -640,7 +843,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:16",
@@ -678,7 +882,8 @@
         "lemma":"samāśri",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:17",
@@ -711,7 +916,8 @@
         "lemma":"kūṭāgāraka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:18",
@@ -749,7 +955,8 @@
         "lemma":"āśri",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:19",
@@ -767,7 +974,8 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:20",
@@ -810,7 +1018,8 @@
         "lemma":"purā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:21",
@@ -837,6 +1046,17 @@
         "unsandhied":"ālayam",
         "lemma":"ālaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-bala",
+        "lemma":"mahat bala",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -881,7 +1101,8 @@
         "lemma":"aṅga",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:23",
@@ -923,6 +1144,17 @@
         "unsandhied":"bhavā",
         "lemma":"bhava",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahābale",
+        "lemma":"mahābala",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -972,6 +1204,17 @@
         "lemma":"udbhava",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-bala",
+        "lemma":"mahat bala",
+        "type":"DEITY",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -1020,7 +1263,8 @@
         "lemma":"kṣatajaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:26",
@@ -1063,7 +1307,8 @@
         "lemma":"smṛ",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:27",
@@ -1106,7 +1351,8 @@
         "lemma":"kanyakā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:28",
@@ -1139,6 +1385,26 @@
         "lemma":"varānana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahālakṣmī",
+        "lemma":"mahālakṣmī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"agnimukhī",
+        "lemma":"agnimukhī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1152,7 +1418,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:30",
@@ -1190,7 +1457,8 @@
         "lemma":"sphur",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:31",
@@ -1228,7 +1496,8 @@
         "lemma":"samāśri",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:32",
@@ -1276,7 +1545,8 @@
         "lemma":"maṇḍala",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:33",
@@ -1314,7 +1584,8 @@
         "lemma":"deśaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:34",
@@ -1357,6 +1628,26 @@
         "lemma":"utkaṭa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"laṅkā-īśvarī",
+        "lemma":"laṅkā īśvarā",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"ūrdhvakeśī",
+        "lemma":"ūrdhvakeśī",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1394,6 +1685,17 @@
         "unsandhied":"hetukaḥ",
         "lemma":"hetuka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"ūrdhvakeśaḥ",
+        "lemma":"ūrdhvakeśa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -1433,7 +1735,8 @@
         "lemma":"varayoginī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:37",
@@ -1475,6 +1778,26 @@
         "unsandhied":"dehaḥ",
         "lemma":"deha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"karṇamoṭī",
+        "lemma":"karṇamoṭī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"raudrā",
+        "lemma":"raudrā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1519,6 +1842,17 @@
         "lemma":"vā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-raudraḥ",
+        "lemma":"mahat raudra",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      }
     ]
   },
   {
@@ -1557,7 +1891,8 @@
         "lemma":"pada",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:40",
@@ -1594,6 +1929,26 @@
         "unsandhied":"ṭṭahāsakaḥ",
         "lemma":"ṭṭahāsaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"saumyarūpā",
+        "lemma":"saumyarūpā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"analā",
+        "lemma":"analā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
       }
     ]
   },
@@ -1632,6 +1987,26 @@
         "unsandhied":"maharddhikaḥ",
         "lemma":"maharddhika",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"mahānādaḥ",
+        "lemma":"mahānāda",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"analaḥ",
+        "lemma":"anala",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -1676,6 +2051,17 @@
         "lemma":"sukha",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaṅkāla-caṇḍālinī",
+        "lemma":"kaṅkāla caṇḍālinī",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      }
     ]
   },
   {
@@ -1683,7 +2069,8 @@
     "original":"agnimukhī mahāvīryā kṣetrapālo ghaṇṭāravaḥ \/\/",
     "analyzed":"        ",
     "folio":"p. 65",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:44",
@@ -1721,6 +2108,17 @@
         "lemma":"sambhava",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahāvīryaḥ",
+        "lemma":"mahāvīrya",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -1728,7 +2126,8 @@
     "original":"piṅgalākhyā bhīṣaṇākṣī kṣetrapālo mahājaṅghakaḥ \/\/",
     "analyzed":"          ",
     "folio":"p. 65",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:46",
@@ -1771,6 +2170,17 @@
         "lemma":"pūraka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"mahā-bhaya-locanaḥ",
+        "lemma":"mahat bhaya locana",
+        "type":"DEITY",
+        "words":[
+          0,
+          3
+        ]
+      }
     ]
   },
   {
@@ -1778,7 +2188,8 @@
     "original":"mahābhīmā mahābalā kṣetrapālo mahāgajaḥ \/\/",
     "analyzed":"       ",
     "folio":"p. 66",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:48",
@@ -1810,6 +2221,17 @@
         "unsandhied":"gajakarṇakaḥ",
         "lemma":"gajakarṇaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gajakarṇā",
+        "lemma":"gajakarṇā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -1854,7 +2276,8 @@
         "lemma":"maya",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:50",
@@ -1896,6 +2319,35 @@
         "unsandhied":"bhīmakaḥ",
         "lemma":"bhīmaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"gokarṇā",
+        "lemma":"gokarṇā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"parvata-agrī",
+        "lemma":"parvata agrin",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      },
+      {
+        "text":"mahā",
+        "lemma":"mahat",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -1940,6 +2392,17 @@
         "lemma":"līnaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nāḍījaṅghaḥ",
+        "lemma":"nāḍījaṅgha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -1953,7 +2416,8 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:53",
@@ -1996,6 +2460,26 @@
         "lemma":"āsañj",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"moha",
+        "lemma":"moha",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bṛhat-mukhaḥ",
+        "lemma":"bṛhat mukha",
+        "type":"DEITY",
+        "words":[
+          2,
+          4
+        ]
+      }
     ]
   },
   {
@@ -2033,6 +2517,35 @@
         "unsandhied":"romajaṅghakaḥ",
         "lemma":"romajaṅghaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vetāḍā",
+        "lemma":"vetāḍā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bhadrā",
+        "lemma":"bhadrā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      },
+      {
+        "text":"romajaṅghakaḥ",
+        "lemma":"romajaṅghaka",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2077,7 +2590,8 @@
         "lemma":"bhakṣaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:56",
@@ -2109,6 +2623,26 @@
         "unsandhied":"kumbhāṇḍakaḥ",
         "lemma":"kumbhāṇḍaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"cāmuṇḍā",
+        "lemma":"cāmuṇḍā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kumbhāṇḍakaḥ",
+        "lemma":"kumbhāṇḍaka",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -2148,7 +2682,8 @@
         "lemma":"nṛtyaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:58",
@@ -2191,6 +2726,26 @@
         "lemma":"utkaṭa",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"prasannā",
+        "lemma":"prasannā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"trijaṭā",
+        "lemma":"trijaṭā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -2218,6 +2773,17 @@
         "unsandhied":"kaṅkālasukhapāragaḥ",
         "lemma":"kaṅkālasukhapāraga",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"trijaṭaḥ",
+        "lemma":"trijaṭa",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
       }
     ]
   },
@@ -2252,6 +2818,35 @@
         "lemma":"mukha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vidyunmukhī",
+        "lemma":"vidyunmukhī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"ghaṇṭāravā",
+        "lemma":"ghaṇṭāravā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"ulūka-mukhaḥ",
+        "lemma":"ulūka mukha",
+        "type":"DEITY",
+        "words":[
+          3,
+          5
+        ]
+      }
     ]
   },
   {
@@ -2265,14 +2860,16 @@
         "lemma":"tu",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:62",
     "original":"agnivaktrā mahādevī kṣetrapālo bhayānakaḥ \/",
     "analyzed":"          ",
     "folio":"p. 68",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:63",
@@ -2300,14 +2897,16 @@
         "lemma":"tejaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:64",
     "original":"karañjavāsinī tathā mahāghaṇṭā parā smṛtā \/",
     "analyzed":"karañjavāsinī tathā mahāghaṇṭā parā smṛtā ",
     "folio":"p. 69",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:65",
@@ -2345,7 +2944,8 @@
         "lemma":"śobhana",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:66",
@@ -2393,6 +2993,17 @@
         "lemma":"bala",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"guhya",
+        "lemma":"guhya",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      }
     ]
   },
   {
@@ -2436,6 +3047,17 @@
         "lemma":"bala",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"nādaḥ",
+        "lemma":"nāda",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -2474,7 +3096,8 @@
         "lemma":"yogavat",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:69",
@@ -2516,6 +3139,35 @@
         "unsandhied":"ākhyaḥ",
         "lemma":"ākhyā",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"caṇḍālinī",
+        "lemma":"caṇḍālinī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"ghorā",
+        "lemma":"ghorā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"jvalita",
+        "lemma":"jvalita",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2565,7 +3217,8 @@
         "lemma":"veṣaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:71",
@@ -2592,6 +3245,35 @@
         "unsandhied":"mahāmeruḥ",
         "lemma":"mahāmeru",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"lokamātā",
+        "lemma":"lokamātṛ",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"ūrdhvakeśā",
+        "lemma":"ūrdhvakeśā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"mahāmeruḥ",
+        "lemma":"mahāmeru",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2641,7 +3323,8 @@
         "lemma":"jighraka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:73",
@@ -2683,6 +3366,35 @@
         "unsandhied":"tathā",
         "lemma":"tathā",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhīmā",
+        "lemma":"bhīmā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"mahābalā",
+        "lemma":"mahābalā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"bhīmaḥ",
+        "lemma":"bhīma",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
       }
     ]
   },
@@ -2727,7 +3439,8 @@
         "lemma":"maṇḍaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:75",
@@ -2769,6 +3482,26 @@
         "unsandhied":"vrataḥ",
         "lemma":"vrata",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pūtanā",
+        "lemma":"pūtanā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vrataḥ",
+        "lemma":"vrata",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -2813,7 +3546,8 @@
         "lemma":"tatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:77",
@@ -2840,6 +3574,35 @@
         "unsandhied":"mahākarṇakaḥ",
         "lemma":"mahākarṇaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vipannāsā",
+        "lemma":"vipannāsā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"jhillīravā",
+        "lemma":"jhillīravā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"mahākarṇakaḥ",
+        "lemma":"mahākarṇaka",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -2883,6 +3646,17 @@
         "unsandhied":"syandanam",
         "lemma":"syandana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"jhillī-ravaḥ",
+        "lemma":"jhillī rava",
+        "type":"DEITY",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   },
@@ -2932,6 +3706,35 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"sahaja",
+        "lemma":"sahaja",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bhoga",
+        "lemma":"bhoga",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"mahāvīraḥ",
+        "lemma":"mahāvīra",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      }
     ]
   },
   {
@@ -2939,7 +3742,8 @@
     "original":"kṣetrapālaḥ sudurjayaḥ kaṅkālasukhagāhakaḥ \/",
     "analyzed":"kṣetrapālaḥ su durjayaḥ kaṅkāla sukha gāhakaḥ ",
     "folio":"p. 71",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:81",
@@ -2971,6 +3775,35 @@
         "unsandhied":"viśveśvaraḥ",
         "lemma":"viśveśvara",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sekā",
+        "lemma":"sekā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"puṃseśvaraḥ",
+        "lemma":"puṃseśvara",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"viśveśvaraḥ",
+        "lemma":"viśveśvara",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3015,7 +3848,8 @@
         "lemma":"icchaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:83",
@@ -3058,7 +3892,8 @@
         "lemma":"śaktika",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:84",
@@ -3101,7 +3936,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:85",
@@ -3149,7 +3985,8 @@
         "lemma":"hastaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:86",
@@ -3177,7 +4014,8 @@
         "lemma":"śṛṅkhalikā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:87",
@@ -3215,7 +4053,8 @@
         "lemma":"lāṅgalaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:88",
@@ -3258,7 +4097,8 @@
         "lemma":"mudgara",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:89",
@@ -3300,6 +4140,26 @@
         "unsandhied":"bhīṣaṇā",
         "lemma":"bhīṣaṇa",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"saumyamukhā",
+        "lemma":"saumyamukhā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"karālā",
+        "lemma":"karāla",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -3349,7 +4209,8 @@
         "lemma":"vara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:91",
@@ -3362,7 +4223,8 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:92",
@@ -3395,6 +4257,35 @@
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"karālā",
+        "lemma":"karāla",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"saṃmohakṣetrā",
+        "lemma":"saṃmohakṣetrā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"mahābhīmā",
+        "lemma":"mahābhīmā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3402,7 +4293,8 @@
     "original":"caṇḍāsyā ripunāśanī saṃmohakṣetrabhīmakā \/\/",
     "analyzed":"         ",
     "folio":"p. 73",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:94",
@@ -3455,7 +4347,8 @@
         "lemma":"nāśana",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:95",
@@ -3473,7 +4366,8 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:96",
@@ -3510,6 +4404,35 @@
         "unsandhied":"parā",
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"karālā",
+        "lemma":"karāla",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"raudrabhayā",
+        "lemma":"raudrabhayā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"piśitāsanā",
+        "lemma":"piśitāsanā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3559,7 +4482,8 @@
         "lemma":"kārya",
         "tag":"Case=Ablative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:98",
@@ -3572,7 +4496,8 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:99",
@@ -3620,7 +4545,8 @@
         "lemma":"pradāyaka",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:100",
@@ -3667,6 +4593,17 @@
         "unsandhied":"dā",
         "lemma":"da",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"bhīmā",
+        "lemma":"bhīmā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -3716,7 +4653,8 @@
         "lemma":"āvaha",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:102",
@@ -3759,7 +4697,8 @@
         "lemma":"bhayaṃkara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:103",
@@ -3796,6 +4735,26 @@
         "unsandhied":"parā",
         "lemma":"para",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"sarvacakrajayā",
+        "lemma":"sarvacakrajayā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bhayānakā",
+        "lemma":"bhayānakā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -3840,7 +4799,8 @@
         "lemma":"priyaṃkara",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:105",
@@ -3873,7 +4833,8 @@
         "lemma":"yathākramam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:106",
@@ -3916,6 +4877,26 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"aṭṭahāse",
+        "lemma":"aṭṭahāsa",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"kolagiryām",
+        "lemma":"kolagiri",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -3954,6 +4935,35 @@
         "lemma":"stha",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"varuṇyām",
+        "lemma":"varuṇī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"siddhiśimbalyām",
+        "lemma":"siddhiśimbalī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"devīkoṭe",
+        "lemma":"devīkoṭa",
+        "type":"PLACE",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -3991,6 +5001,26 @@
         "unsandhied":"sthitā",
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"virajāyām",
+        "lemma":"virajā",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"eraṇye",
+        "lemma":"eraṇya",
+        "type":"PLACE",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -4045,6 +5075,17 @@
         "lemma":"elāpura",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"elāpure",
+        "lemma":"elāpura",
+        "type":"PLACE",
+        "words":[
+          8,
+          9
+        ]
+      }
     ]
   },
   {
@@ -4093,6 +5134,26 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kaśmīre",
+        "lemma":"kaśmīra",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"maru-deśe",
+        "lemma":"maru deśa",
+        "type":"PLACE",
+        "words":[
+          4,
+          6
+        ]
+      }
     ]
   },
   {
@@ -4125,6 +5186,26 @@
         "unsandhied":"puṇḍravardhane",
         "lemma":"puṇḍravardhana",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"nagare",
+        "lemma":"nagara",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"puṇḍravardhane",
+        "lemma":"puṇḍravardhana",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -4169,6 +5250,26 @@
         "lemma":"sthā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jayantyām",
+        "lemma":"jayantī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"pṛṣṭhāpure",
+        "lemma":"pṛṣṭhāpura",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -4202,7 +5303,8 @@
         "lemma":"caritraka",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:114",
@@ -4244,6 +5346,17 @@
         "unsandhied":"upari",
         "lemma":"upari",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"māyāpure",
+        "lemma":"māyāpura",
+        "type":"PLACE",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -4287,6 +5400,17 @@
         "unsandhied":"rājagṛhe",
         "lemma":"rājagṛha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"rājagṛhe",
+        "lemma":"rājagṛha",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
       }
     ]
   },
@@ -4336,6 +5460,26 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhoṭa",
+        "lemma":"bhoṭa",
+        "type":"PLACE",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"mālave",
+        "lemma":"mālava",
+        "type":"PLACE",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -4374,7 +5518,8 @@
         "lemma":"prayoga",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:118",
@@ -4412,7 +5557,8 @@
         "lemma":"samutthā",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:119",
@@ -4455,7 +5601,8 @@
         "lemma":"paś",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:120",
@@ -4503,7 +5650,8 @@
         "lemma":"dhātuka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:121",
@@ -4546,7 +5694,8 @@
         "lemma":"ālaya",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:122",
@@ -4599,7 +5748,8 @@
         "lemma":"yogin",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:123",
@@ -4642,7 +5792,8 @@
         "lemma":"saṃhāraka",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:124",
@@ -4675,7 +5826,8 @@
         "lemma":"gatyāgati",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:125",
@@ -4713,7 +5865,8 @@
         "lemma":"ja",
         "tag":"Case=Nominative, Gender=Feminine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:126",
@@ -4756,7 +5909,8 @@
         "lemma":"guhyaka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:127",
@@ -4794,7 +5948,8 @@
         "lemma":"chedaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:128",
@@ -4837,7 +5992,8 @@
         "lemma":"tatas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:129",
@@ -4850,7 +6006,8 @@
         "lemma":"ca",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:130",
@@ -4897,6 +6054,17 @@
         "unsandhied":"tatas",
         "lemma":"tatas",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"pracaṇḍā",
+        "lemma":"pracaṇḍā",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
       }
     ]
   },
@@ -4946,7 +6114,8 @@
         "lemma":"sādhaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:132",
@@ -4989,7 +6158,8 @@
         "lemma":"pūjana",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:133",
@@ -5032,7 +6202,8 @@
         "lemma":"matsaka",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:134",
@@ -5070,7 +6241,8 @@
         "lemma":"para",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:135",
@@ -5103,7 +6275,8 @@
         "lemma":"darśay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:136",
@@ -5146,7 +6319,8 @@
         "lemma":"guha",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:137",
@@ -5184,7 +6358,8 @@
         "lemma":"catuṣpatha",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:138",
@@ -5227,7 +6402,8 @@
         "lemma":"taṭa",
         "tag":"Case=Locative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:139",
@@ -5260,6 +6436,26 @@
         "lemma":"samāśri",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular, VerbForm=Part"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇa-rudram",
+        "lemma":"kṛṣṇa rudra",
+        "type":"DEITY",
+        "words":[
+          0,
+          2
+        ]
+      },
+      {
+        "text":"mahārudram",
+        "lemma":"mahārudra",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -5287,6 +6483,44 @@
         "unsandhied":"vināyakā",
         "lemma":"vināyakā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kṛṣṇakarālī",
+        "lemma":"kṛṣṇakarālī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"bībhatsā",
+        "lemma":"bībhatsā",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"nandātītā",
+        "lemma":"nandātītā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"vināyakā",
+        "lemma":"vināyakā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -5331,6 +6565,35 @@
         "lemma":"mātṛ",
         "tag":"Case=Nominative, Gender=Feminine, Number=Dual"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"cāmuṇḍī",
+        "lemma":"cāmuṇḍī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"ghorarūpī",
+        "lemma":"ghorarūpin",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"umā",
+        "lemma":"umā",
+        "type":"DEITY",
+        "words":[
+          3,
+          4
+        ]
+      }
     ]
   },
   {
@@ -5374,6 +6637,44 @@
         "lemma":"aparājitā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"jayā",
+        "lemma":"jayā",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"vijayā",
+        "lemma":"vijayā",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      },
+      {
+        "text":"ajitā",
+        "lemma":"ajitā",
+        "type":"DEITY",
+        "words":[
+          5,
+          6
+        ]
+      },
+      {
+        "text":"aparājitā",
+        "lemma":"aparājitā",
+        "type":"DEITY",
+        "words":[
+          6,
+          7
+        ]
+      }
     ]
   },
   {
@@ -5407,6 +6708,35 @@
         "lemma":"yoginī",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"bhadrakālī",
+        "lemma":"bhadrakālī",
+        "type":"DEITY",
+        "words":[
+          0,
+          1
+        ]
+      },
+      {
+        "text":"mahākālī",
+        "lemma":"mahākālī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
+      },
+      {
+        "text":"sthūlakālī",
+        "lemma":"sthūlakālī",
+        "type":"DEITY",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -5414,14 +6744,16 @@
     "original":"indrī candrī ghorī duṣṭī lambakī tridaśeśvarī \/\/",
     "analyzed":"           ",
     "folio":"p. 81",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:145",
     "original":"kāmbojī dīpinī cūṣiṇyā grāmāvasthitayoginī \/",
     "analyzed":"          ",
     "folio":"p. 81",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:146",
@@ -5464,14 +6796,16 @@
         "lemma":"karālin",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:147",
     "original":"kapālamālinī devī khaṭvāṅgakaradhāriṇī \/",
     "analyzed":"             ",
     "folio":"p. 81",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:148",
@@ -5519,7 +6853,8 @@
         "lemma":"tathā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:149",
@@ -5532,7 +6867,8 @@
         "lemma":"sarva",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:150",
@@ -5575,6 +6911,17 @@
         "lemma":"tathā",
         "tag":""
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajreśvarī",
+        "lemma":"vajreśvarī",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -5613,7 +6960,8 @@
         "lemma":"śūnyatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:152",
@@ -5645,6 +6993,17 @@
         "unsandhied":"sarvatas",
         "lemma":"sarvatas",
         "tag":""
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vajreśvarīḥ",
+        "lemma":"vajreśvarī",
+        "type":"DEITY",
+        "words":[
+          1,
+          2
+        ]
       }
     ]
   },
@@ -5789,7 +7148,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:154",
@@ -5827,7 +7187,8 @@
         "lemma":"prīṇay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:155",
@@ -5860,7 +7221,8 @@
         "lemma":"sidh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:156",
@@ -5908,7 +7270,8 @@
         "lemma":"svāhā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:157",
@@ -5986,7 +7349,8 @@
         "lemma":"hā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:158",
@@ -6034,7 +7398,8 @@
         "lemma":"yojay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:159",
@@ -6077,7 +7442,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:160",
@@ -6115,7 +7481,8 @@
         "lemma":"karman",
         "tag":"Case=Nominative, Gender=Neuter, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:161",
@@ -6148,7 +7515,8 @@
         "lemma":"iṣṭadevatā",
         "tag":"Case=Accusative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:162",
@@ -6201,7 +7569,8 @@
         "lemma":"vā",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:163",
@@ -6234,7 +7603,8 @@
         "lemma":"samūhamelāpaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:164",
@@ -6277,7 +7647,8 @@
         "lemma":"ca",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:165",
@@ -6325,7 +7696,8 @@
         "lemma":"iṣ",
         "tag":"Tense=Present, Mood=Indicative, Voice=Passive, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:166",
@@ -6358,7 +7730,8 @@
         "lemma":"namra",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:167",
@@ -6406,7 +7779,8 @@
         "lemma":"devatā",
         "tag":"Case=Nominative, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:168",
@@ -6449,7 +7823,8 @@
         "lemma":"pūrvaka",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:169",
@@ -6492,7 +7867,8 @@
         "lemma":"varjay",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:170",
@@ -6505,7 +7881,8 @@
         "lemma":"samūhamelāpaka",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:171",
@@ -6538,7 +7915,8 @@
         "lemma":"prada",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:172",
@@ -6576,7 +7954,8 @@
         "lemma":"samāhita",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:173",
@@ -6609,7 +7988,8 @@
         "lemma":"viśeṣataḥ",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:174",
@@ -6652,7 +8032,8 @@
         "lemma":"dāpay",
         "tag":"Tense=Present, Mood=Optative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:175",
@@ -6700,7 +8081,8 @@
         "lemma":"yatna",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:176",
@@ -6733,7 +8115,8 @@
         "lemma":"anupūrvaśas",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:177",
@@ -6801,7 +8184,8 @@
         "lemma":"sādhaka",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:178",
@@ -6839,7 +8223,8 @@
         "lemma":"bheday",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular, VerbForm=Part"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:179",
@@ -6877,7 +8262,8 @@
         "lemma":"tala",
         "tag":"Case=Locative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:180",
@@ -6920,7 +8306,8 @@
         "lemma":"yatna",
         "tag":"Case=Ablative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:181",
@@ -6958,7 +8345,8 @@
         "lemma":"yathākramam",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:182",
@@ -7001,7 +8389,8 @@
         "lemma":"samākula",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:183",
@@ -7044,7 +8433,8 @@
         "lemma":"ālaya",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_K12_Ḍākārṇavatantra-50-3-Sugiki2018:184",
@@ -7082,6 +8472,17 @@
         "lemma":"tathāgata",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"vajraḍākaḥ",
+        "lemma":"vajraḍāka",
+        "type":"DEITY",
+        "words":[
+          4,
+          5
+        ]
+      }
     ]
   },
   {
@@ -7114,6 +8515,17 @@
         "unsandhied":"prakaraṇam",
         "lemma":"prakaraṇa",
         "tag":"Case=Nominative, Gender=Neuter, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"kaṅkāla-vidhiḥ",
+        "lemma":"kaṅkāla vidhi",
+        "type":"TEXT",
+        "words":[
+          1,
+          3
+        ]
       }
     ]
   }
