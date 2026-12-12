@@ -15,7 +15,8 @@
         "lemma":"yad",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:1",
@@ -37,6 +38,17 @@
         "unsandhied":"aham",
         "lemma":"mad",
         "tag":"Case=Nominative, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"abhidharma-arṇavāt",
+        "lemma":"abhidharma arṇava",
+        "type":"TEXT",
+        "words":[
+          0,
+          2
+        ]
       }
     ]
   },
@@ -66,7 +78,8 @@
         "lemma":"ādā",
         "tag":"VerbForm=Conv"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:3",
@@ -94,7 +107,8 @@
         "lemma":"anukampā",
         "tag":"Case=Instrumental, Gender=Feminine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:4",
@@ -122,7 +136,8 @@
         "lemma":"artha",
         "tag":"Case=Nominative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:5",
@@ -150,14 +165,16 @@
         "lemma":"iti",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:6",
     "original":"\/\/ 2 \/\/",
     "analyzed":"R ",
     "folio":"Blatt 2 V",
-    "full_analysis":[]
+    "full_analysis":[],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:7",
@@ -184,6 +201,17 @@
         "unsandhied":"vasumitra",
         "lemma":"vasumitra",
         "tag":"Case=Vocative, Gender=Masculine, Number=Singular"
+      }
+    ],
+    "named_entities":[
+      {
+        "text":"vasumitra",
+        "lemma":"vasumitra",
+        "type":"PERSON",
+        "words":[
+          3,
+          4
+        ]
       }
     ]
   },
@@ -223,6 +251,17 @@
         "lemma":"tu",
         "tag":"_"
       }
+    ],
+    "named_entities":[
+      {
+        "text":"pañcavastukam",
+        "lemma":"pañcavastuka",
+        "type":"TEXT",
+        "words":[
+          2,
+          3
+        ]
+      }
     ]
   },
   {
@@ -236,7 +275,8 @@
         "lemma":"a",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:10",
@@ -274,7 +314,8 @@
         "lemma":"iti",
         "tag":"_"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:11",
@@ -357,7 +398,8 @@
         "lemma":"bhrāj",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:12",
@@ -400,7 +442,8 @@
         "lemma":"śubh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:13",
@@ -418,7 +461,8 @@
         "lemma":"tu",
         "tag":""
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:14",
@@ -431,7 +475,8 @@
         "lemma":"śubh",
         "tag":"Tense=Present, Mood=Indicative, Person=3, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:15",
@@ -449,7 +494,8 @@
         "lemma":"vyākhyā",
         "tag":"Tense=Future, Mood=Indicative, Person=1, Number=Plural"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:16",
@@ -497,7 +543,8 @@
         "lemma":"āra",
         "tag":"Tense=Past, Mood=Indicative, Person=3, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:17",
@@ -565,7 +612,8 @@
         "lemma":"artha",
         "tag":"Case=Accusative, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:18",
@@ -618,7 +666,8 @@
         "lemma":"lakṣaṇa",
         "tag":"Case=Accusative, Gender=Neuter, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:19",
@@ -641,7 +690,8 @@
         "lemma":"vāyu",
         "tag":"Case=Instrumental, Gender=Masculine, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   },
   {
     "segmentnr":"SA_T07_pancavastukavibhasa:20",
@@ -659,6 +709,7 @@
         "lemma":"prakamp",
         "tag":"Tense=Past, Mood=Jus, Person=2, Number=Singular"
       }
-    ]
+    ],
+    "named_entities":[]
   }
 ]
