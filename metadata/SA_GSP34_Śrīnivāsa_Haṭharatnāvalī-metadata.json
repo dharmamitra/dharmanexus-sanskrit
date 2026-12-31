@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0640"
       }
     ],
+    "date": {
+      "not_before": 1582,
+      "not_after": 1699,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1640 CE",
+        "interval_95": "1582 CE – 1699 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Input by Jason Birch and James Mallinson, with their own notes (sources, emendations, HP parallels after '%').",
+      "edition_used": "M. L. Gharote, Parimal Devnath, Vijay Kant Jha (eds.), Haṭharatnāvalī of Śrīnivāsayogī (critical edition), Lonavla: Lonavla Yoga Institute, 2002."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

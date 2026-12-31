@@ -12,9 +12,21 @@
     "titles": {
       "original": "Devīpurāṇa"
     },
+    "date": {
+      "not_before": 434,
+      "not_after": 1201,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "820 CE",
+        "interval_95": "434 CE – 1201 CE"
+      }
+    },
     "edition": {
       "collection": "Purana / GP12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "A collaborative working file: chapters come from 'Bihani's e-text', the 'EFEO-PDY e-text' (EFEO Pondicherry, state of 28.1.2020), 'Shaman's e-text' and 'Sushmita's e-text'. Formatting questions in the header are answered by someone with the initials 'BS'. Some places are flagged for checking ('No clarity in the print. Checking is needed.').",
+      "edition_used": "Puṣpendra Kumāra Śarmā (saṃśodhaka and sampādaka), Mandana Miśra (pradhānasampādaka) (eds.), Devīpurāṇam: saṃśodhitam prathamaṃ devanāgarīsaṃskaraṇam / Devī Purāṇam: First Critical Devanāgarī Edition, New Delhi: Shri Lal Bahadur Shastri Kendriya Sanskrit Vidyapeeth, 1976."
     },
     "text_status": "etext",
     "tags": [
@@ -23,6 +35,7 @@
       "tradition:shakta"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

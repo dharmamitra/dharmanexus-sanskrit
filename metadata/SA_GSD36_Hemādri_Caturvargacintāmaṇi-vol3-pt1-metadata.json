@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0038"
       }
     ],
+    "date": {
+      "not_before": 1232,
+      "not_after": 1330,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1281 CE",
+        "interval_95": "1232 CE – 1330 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR of a scan of the 1985 Chaukhambha reprint (library stamps of the Asiatic Society, Calcutta, on the scanned copy); page markers [[page N-to-N]] are PDF pages, not printed pages.",
+      "edition_used": "Yajñeśvara Smṛtiratna, Kāmākhyānātha Tarkavāgīśa (eds.), Caturvargacintāmaṇi of Śrī Hemādri, Volume III: Pariśeṣakhaṇḍa, Part I: Śrāddhakalpa 1, Kashi Sanskrit Series 235, Varanasi: Chaukhambha Sanskrit Sansthan, 1985 (reprint; first published Calcutta: Asiatic Society of Bengal, Bibliotheca Indica), Volume III: Pariśeṣakhaṇḍa, Part I: Śrāddhakalpa 1."
     },
     "text_status": "etext",
     "tags": [
@@ -42,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0014"
       }
     ],
+    "date": {
+      "not_before": 1074,
+      "not_after": 1172,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1123 CE",
+        "interval_95": "1074 CE – 1172 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Not a scan of the GOS print: it is OCR of a re-typeset Devanāgarī PDF (library doc 2c03b17071bc18ef, 349 pp.) that keeps the GOS page numbers. Kengo's note calls it 'a clean e-text', but the OCR has errors (e.g. 'madhumāṃsaiya śāleya papamā' for madhumāṃsaiśca śālaiśca payasā; running head 'kumarūpatarī').",
+      "edition_used": "K. V. Rangaswami Aiyangar (ed.), Kṛtyakalpataru of Bhaṭṭa Lakṣmīdhara, Vol. IV: Śrāddhakāṇḍa, Gaekwad's Oriental Series 110, Baroda: Oriental Institute, 1950, Vol. IV."
     },
     "text_status": "etext",
     "tags": [
@@ -42,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

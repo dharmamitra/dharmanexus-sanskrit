@@ -19,6 +19,10 @@
   ],
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D4037",
+    "ids": {
+      "toh": "D4037"
+    },
     "titles": {
       "original": "Bodhisattvabhūmi"
     },
@@ -30,11 +34,15 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 303,
+      "not_after": 388,
+      "confidence": "high",
+      "kind": "record"
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T06",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Unrai Wogihara (ed.), Bodhisattvabhūmi: A Statement of Whole Course of the Bodhisattva (Being Fifteenth Section of Yogācārabhūmi), Tokyo: Seigo Kenkyūkai (reprint Sankibō Buddhist Book Store, 1971), 1930-1936."
     },
     "text_status": "etext",
     "tags": [
@@ -44,6 +52,7 @@
       "vehicle:mahayana"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

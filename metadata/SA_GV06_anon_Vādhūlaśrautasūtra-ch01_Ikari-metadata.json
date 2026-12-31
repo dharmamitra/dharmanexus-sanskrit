@@ -13,9 +13,21 @@
     "titles": {
       "original": "Vādhūlaśrautasūtra (chapter 1)"
     },
+    "date": {
+      "not_before": -687,
+      "not_after": 219,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "243 BCE",
+        "interval_95": "687 BCE – 219 CE"
+      }
+    },
     "edition": {
       "collection": "Veda / GV06",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Ikari's working file of manuscript collation (dated check notes 1994-1998), with ms. folio refs and variant readings in brackets; C = Caland's handwritten copy.",
+      "edition_used": "Yasuke Ikari (ed.), Vādhūla Śrautasūtra 1.1-1.6, working text corresponding to Y. Ikari's 'A New Critical Edition of the Vādhūla Śrautasūtra' I (1.1-1.4) and II (1.5-1.6), Zinbun: Annals of the Institute for Research in Humanities, Kyoto University 30 (1995), 31 (1997), Kyoto, 1995-1997."
     },
     "text_status": "etext",
     "tags": [
@@ -25,6 +37,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

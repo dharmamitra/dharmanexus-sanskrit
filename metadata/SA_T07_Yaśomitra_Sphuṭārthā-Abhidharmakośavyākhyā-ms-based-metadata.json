@@ -21,6 +21,10 @@
   "notes": "DharmaNexus has SA_T07_yabhkvyu (overlap 47%): other e-text",
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D4092",
+    "ids": {
+      "toh": "D4092"
+    },
     "titles": {
       "original": "Sphuṭārthā Abhidharmakośavyākhyā (manuscript-based e-text)"
     },
@@ -32,11 +36,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 642,
+      "not_after": 783,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "714 CE",
+        "interval_95": "642 CE – 783 CE"
+      }
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T07",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Exported from a word-processor file with a German table of contents ('Inhaltsverzeichnis', 'Kapitel 1 ... 8', 'ENDNOTEN'); chapter 4 lost its line breaks; based on manuscript readings, with notes where the MSS are lacking."
     },
     "text_status": "etext",
     "tags": [

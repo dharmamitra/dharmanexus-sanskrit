@@ -32,11 +32,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 699,
+      "not_after": 840,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "770 CE",
+        "interval_95": "699 CE – 840 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Chapters 1–17: Gaudiya Grantha Mandira input via GRETIL (inputter notes compare editions but name none). Chapter 18: different source, not named."
     },
     "text_status": "etext",
     "tags": [

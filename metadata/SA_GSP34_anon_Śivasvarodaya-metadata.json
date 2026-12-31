@@ -13,9 +13,21 @@
     "titles": {
       "original": "Śivasvarodaya"
     },
+    "date": {
+      "not_before": 570,
+      "not_after": 1410,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "993 CE",
+        "interval_95": "570 CE – 1410 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Transcribed by Lubomir Ondračka (spelled 'Ondrackha' in the file).",
+      "edition_used": "Swami Maheshananda et al. (ed.), Śivasvarodayaḥ: A Critical Edition (English Version), Lonavla: Kaivalyadhama S.M.Y.M. Samiti, 2015."
     },
     "text_status": "etext",
     "tags": [
@@ -25,6 +37,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

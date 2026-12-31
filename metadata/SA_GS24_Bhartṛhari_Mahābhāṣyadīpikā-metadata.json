@@ -31,7 +31,14 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 380,
+      "not_after": 520,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "452 CE",
+        "interval_95": "380 CE – 520 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GS24",

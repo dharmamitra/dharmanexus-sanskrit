@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0643"
       }
     ],
+    "date": {
+      "not_before": 1580,
+      "not_after": 1694,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1636 CE",
+        "interval_95": "1580 CE – 1694 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Chapters 1–2 typed by Jason Birch, proofread by Ramya; chapters 3–11 typed by Ramya for the Haṭha Yoga Project, not proofread. The header block is duplicated at the top of the file.",
+      "edition_used": "M. L. Gharote, V. K. Jha (eds.), Yuktabhavadeva of Bhavadeva Miśra, Lonavla: The Lonavla Yoga Institute, 2002."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

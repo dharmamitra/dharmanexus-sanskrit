@@ -30,9 +30,21 @@
         "id": "bdrc:P0SA0653"
       }
     ],
+    "date": {
+      "not_before": 1062,
+      "not_after": 1159,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1110 CE",
+        "interval_95": "1062 CE – 1159 CE"
+      }
+    },
     "edition": {
       "collection": "Rellit / GR12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "An annotated excerpt in the same format as the Tattvabodhavidhāyinī excerpt in this library: footnotes with variants from witnesses P and Bh and German comments ('das ist die Meinung Trilocanas; cf. J 304,10–17'). The preparer is not named.",
+      "edition_used": "Motīlāl Lādhājī (L. Motīlāl / M. L. Osvāl) (ed.), Śrīmad-Vādidevasūri-viracitaḥ Pramāṇanayatattvālokālaṅkāraḥ tadvyākhyā ca Syādvādaratnākaraḥ, Ārhatamataprabhākara 4, Poona, 1926–1930 (5 vols.; repr. Delhi: Bharatiya Book Corporation, 1988)."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:jain"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

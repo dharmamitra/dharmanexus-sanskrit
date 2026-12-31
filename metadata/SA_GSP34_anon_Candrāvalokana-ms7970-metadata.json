@@ -12,9 +12,20 @@
     "titles": {
       "original": "Candrāvalokana (MS No. 7970, with readings from GOML 4340)"
     },
+    "date": {
+      "not_before": 543,
+      "not_after": 1678,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1107 CE",
+        "interval_95": "543 CE – 1678 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "transcription of Candrāvalokana 'Ms. No. 7970' with additional readings from GOML 4340 (no printed edition)."
     },
     "text_status": "etext",
     "tags": [
@@ -25,6 +36,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

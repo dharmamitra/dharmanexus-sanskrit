@@ -32,11 +32,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 650,
+      "not_after": 749,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "698 CE",
+        "interval_95": "650 CE – 749 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "V. A. Ramaswami Sastri, K. A. Sivaramakrishna Sastri (eds.), Bhāvanāviveka of Maṇḍanamiśra with Viṣamagranthibhedikā by Nārāyaṇa, Annamalai University Sanskrit Series 15 or 16 (sources disagree), Annamalainagar: Annamalai University, 1952 (first serialised in the Journal of the Annamalai University from vol. XV, 1950)."
     },
     "text_status": "etext",
     "tags": [
@@ -45,6 +53,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

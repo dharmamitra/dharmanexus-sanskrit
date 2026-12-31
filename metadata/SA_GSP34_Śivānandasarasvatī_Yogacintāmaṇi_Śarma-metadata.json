@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0458"
       }
     ],
+    "date": {
+      "not_before": 1553,
+      "not_after": 1651,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1603 CE",
+        "interval_95": "1553 CE – 1651 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Transcribed by Ramya for the Hatha Yoga Project; not proofread.",
+      "edition_used": "Haridās Śarmā (ed.), Yogacintāmaṇi of Śivānandasarasvatī, Calcutta: Calcutta Oriental Press, n.d.."
     },
     "text_status": "etext",
     "tags": [
@@ -44,6 +56,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

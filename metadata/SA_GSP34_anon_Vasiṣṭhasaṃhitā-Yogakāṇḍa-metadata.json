@@ -13,9 +13,21 @@
     "titles": {
       "original": "Vasiṣṭhasaṃhitā (Yogakāṇḍa)"
     },
+    "date": {
+      "not_before": 601,
+      "not_after": 1446,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1017 CE",
+        "interval_95": "601 CE – 1446 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Input by James Mallinson, Jason Birch and Mark Singleton (SOAS Hatha Yoga Project), 2015; inputters added emendations and YY cross-references.",
+      "edition_used": "Swami Maheshananda, B. R. Sharma, G. S. Sahay, R. K. Bodhe (eds.), Vasiṣṭha Saṃhitā (Yoga Kāṇḍa), revised edition, Lonavla: Kaivalyadhama S.M.Y.M. Samiti, 2005."
     },
     "text_status": "etext",
     "tags": [
@@ -26,6 +38,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

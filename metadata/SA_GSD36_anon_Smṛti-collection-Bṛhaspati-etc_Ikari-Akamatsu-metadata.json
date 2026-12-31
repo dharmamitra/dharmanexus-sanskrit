@@ -13,9 +13,17 @@
     "titles": {
       "original": "Smṛti collection (Bṛhaspati and others)"
     },
+    "date": {
+      "not_before": 403,
+      "not_after": 634,
+      "confidence": "medium",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "All components are e-texts of the Kyoto Joint Seminar on Law (dharma) and Society in Classical India (Y. Ikari) as distributed by GRETIL; the file is a plain concatenation of their GRETIL headers and texts, each ending with 'EOF'.",
+      "edition_used": "not a single edition: concatenation of 17 GRETIL / Kyoto (Ikari project) smṛti e-text files, each based on its own edition (see contents)."
     },
     "text_status": "etext",
     "tags": [
@@ -23,6 +31,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

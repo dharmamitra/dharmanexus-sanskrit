@@ -31,11 +31,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 1004,
+      "not_after": 1102,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1053 CE",
+        "interval_95": "1004 CE – 1102 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP28",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Header line 'Nyaya RatnaMala of Parthasarathy Misra'; footnote reference numerals of a printed edition are kept inline (e.g. 'sarvamasarvañca1'); a table of prakaraṇas with page ranges 1-212 closes the file. No input credit."
     },
     "text_status": "etext",
     "tags": [

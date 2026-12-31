@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0656"
       }
     ],
+    "date": {
+      "not_before": 561,
+      "not_after": 1433,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1000 CE",
+        "interval_95": "561 CE – 1433 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "James Mallinson (ed.), The Khecarīvidyā of Ādinātha: A Critical Edition and Annotated Translation of an Early Text of Haṭhayoga, Routledge Studies in Tantric Traditions, London / New York: Routledge, 2007."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +54,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

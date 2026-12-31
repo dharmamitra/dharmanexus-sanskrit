@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0038"
       }
     ],
+    "date": {
+      "not_before": 1234,
+      "not_after": 1333,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1282 CE",
+        "interval_95": "1234 CE – 1333 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR of a scan of the 1985 Chaukhambha reprint (library stamps of the Asiatic Society, Calcutta, on the scanned copy); page markers [[page N-to-N]] are PDF pages, not printed pages.",
+      "edition_used": "Bharatacandra Śiromaṇi (ed.), Caturvargacintāmaṇi of Śrī Hemādri, Volume I: Dānakhaṇḍa, Kashi Sanskrit Series 235, Varanasi: Chaukhambha Sanskrit Sansthan, 1985 (reprint; first published Calcutta: Asiatic Society of Bengal, Bibliotheca Indica), Volume I: Dānakhaṇḍa."
     },
     "text_status": "etext",
     "tags": [
@@ -42,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

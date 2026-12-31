@@ -43,11 +43,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 724,
+      "not_after": 822,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "773 CE",
+        "interval_95": "724 CE – 822 CE"
+      }
     },
     "edition": {
       "collection": "Rellit / GR12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Input by Muneo Tokunaga (Kyoto University), December 2004, collating the Suali and Jain editions. Line prefixes mark sections: P (prastāvanā), B (Bauddha), N (Nyāya), S (Sāṃkhya), J (Jaina), V (Vaiśeṣika), L (Lokāyata/Mīmāṃsā), the number after it being a running paragraph number.",
+      "edition_used": "Luigi Suali, Mahendra Kumar Jain (eds.), Based on two editions: (1) Ṣaḍdarśanasamuccaya by Haribhadra with Guṇaratna's commentary Tarkarahasyadīpikā, ed. Luigi Suali; (2) Ṣaḍdarśanasamuccaya with Guṇaratna's Tarkarahasyadīpikā, Somatilaka Sūri's Laghuvṛtti and an anonymous Avacūrṇi, ed. Mahendra Kumar Jain, (1) Bibliotheca Indica; (2) Jñānapīṭha Mūrtidevī Jaina Granthamālā, Sanskrit Grantha (1) 167; (2) 36, (1) Calcutta; (2) Varanasi/Kāśī: (1) Asiatic Society of Bengal; (2) Bhāratīya Jñānapīṭha, (1) 1905–1914; (2) 1969/1970."
     },
     "text_status": "etext",
     "tags": [
@@ -57,6 +66,7 @@
       "tradition:jain"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

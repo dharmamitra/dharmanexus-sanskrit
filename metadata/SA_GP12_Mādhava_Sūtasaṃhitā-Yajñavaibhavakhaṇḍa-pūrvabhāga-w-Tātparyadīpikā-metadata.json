@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0687"
       }
     ],
+    "date": {
+      "not_before": 442,
+      "not_after": 1208,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "828 CE",
+        "interval_95": "442 CE – 1208 CE"
+      }
+    },
     "edition": {
       "collection": "Purana / GP12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Uncorrected Devanāgarī OCR converted to IAST, one [page N] marker per page of the scan.",
+      "edition_used": "Vāsudeva Lakṣmaṇa Śāstrī Paṇaśīkara (Panshikar) (ed.), Śrīmatskandapurāṇāntargatā Sūtasaṃhitā śrīmanmādhavācāryapraṇītatātparyadīpikākhyavyākhyāsametā, part 2 (dvitīyo vibhāgaḥ): Yajñavaibhavakhaṇḍa, pūrvabhāga, Ānandāśrama Sanskrit Series 25, Poona (Pune): Ānandāśrama Mudraṇālaya, not determined (1st ed. 1893; part 1 reissued 1924), part 2."
     },
     "text_status": "etext",
     "tags": [
@@ -44,6 +56,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

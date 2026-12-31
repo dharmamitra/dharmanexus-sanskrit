@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0127"
       }
     ],
+    "date": {
+      "not_before": 56,
+      "not_after": 175,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "115 CE",
+        "interval_95": "56 CE – 175 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GS40",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Vaidya Jādavaji Trikamji Āchārya (ed.), The Charakasaṃhitā of Agniveśa revised by Charaka and Dṛḍhabala, with the Āyurveda-dīpikā Commentary of Chakrapāṇidatta, Bombay: Nirnaya Sagar Press, 1941 (3rd ed.); 4th ed. New Delhi: Munshiram Manoharlal, 1981."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +54,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

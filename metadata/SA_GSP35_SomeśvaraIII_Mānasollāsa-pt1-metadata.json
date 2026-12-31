@@ -30,9 +30,20 @@
         "id": "bdrc:P0SA0635"
       }
     ],
+    "date": {
+      "not_before": 632,
+      "not_after": 1433,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1037 CE",
+        "interval_95": "632 CE – 1433 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP35",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Gajanan K. Shrigondekar (ed.), Mânasollâsa, Vol. I, Gaekwad's Oriental Series 28, Baroda: Central Library, 1925, vol. I."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +52,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

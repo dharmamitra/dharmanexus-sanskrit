@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0640"
       }
     ],
+    "date": {
+      "not_before": 1588,
+      "not_after": 1705,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1643 CE",
+        "interval_95": "1588 CE – 1705 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Not a printed edition: transcription of a manuscript, Oriental Institute Library, Baroda, Acc. No. 13118, from f. 12v l. 5."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

@@ -31,11 +31,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 960,
+      "not_after": 1056,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1008 CE",
+        "interval_95": "960 CE – 1056 CE"
+      }
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T11",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "E-texts assembled by Birgit Kellner (readme dated 1 June 1997) in the '@-convention'; KBhA originally typed by Tadashi Tani and converted to ASCII by Kyō Kanō; AR, SAC and VC partly corrected from the manuscripts (Kellner and Horst Lasic); further note and page table added by Motoi Ono, 21 Oct 1997.",
+      "edition_used": "Anantalal Thakur (ed.), Jñānaśrīmitranibandhāvali (Buddhist Philosophical Works of Jñānaśrīmitra), Tibetan Sanskrit Works Series 5, Patna: Kashi Prasad Jayaswal Research Institute, 1959."
     },
     "text_status": "etext",
     "tags": [
@@ -47,6 +56,7 @@
       "vehicle:mahayana"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

@@ -31,11 +31,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 343,
+      "not_after": 463,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "403 CE",
+        "interval_95": "343 CE – 463 CE"
+      }
     },
     "edition": {
       "collection": "Poetry / GK20",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Somadeva Vasudeva (ed.), The Recognition of Shakúntala by Kali·dasa (Kashmirian recension), Clay Sanskrit Library, New York: New York University Press & JJC Foundation, 2006."
     },
     "text_status": "etext",
     "tags": [
@@ -45,6 +53,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

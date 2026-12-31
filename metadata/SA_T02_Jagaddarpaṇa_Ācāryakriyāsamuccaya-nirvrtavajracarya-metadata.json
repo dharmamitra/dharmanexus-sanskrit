@@ -21,6 +21,10 @@
   "notes": "Three sections (Moriguchi ed.); some overlap with DN's Abhiṣekavidhi, mostly new.",
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D3305",
+    "ids": {
+      "toh": "D3305"
+    },
     "titles": {
       "original": "Kriyāsamuccaya (Nirvṛtavajrācārya)"
     },
@@ -32,7 +36,14 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 1175,
+      "not_after": 1271,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1224 CE",
+        "interval_95": "1175 CE – 1271 CE"
+      }
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T02",
@@ -40,6 +51,7 @@
     },
     "text_status": "etext",
     "tags": [
+      "genre:instruction",
       "genre:ritual",
       "genre:sastra",
       "tradition:indian-buddhist",

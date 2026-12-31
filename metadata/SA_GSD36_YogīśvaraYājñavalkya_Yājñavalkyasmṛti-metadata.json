@@ -30,9 +30,17 @@
         "id": "bdrc:P0AT0239"
       }
     ],
+    "date": {
+      "not_before": 1052,
+      "not_after": 1148,
+      "confidence": "high",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Kyoto e-text (Ikari project): input ('printed') by Muneo Tokunaga, checked by Yasuke Ikari, version 1 of 12 March 1991; analysed format (compounds split by '.', sandhi split by '^', verbs marked '('). Kengo's source field gives 'yajnavalkyadhs.txt' (GRETIL-type file).",
+      "edition_used": "Nārāyaṇ Rām Ācārya (ed.), Yājñavalkyasmṛti of Yogīśvara Yājñavalkya, with the commentary Mitākṣarā of Vijñāneśvara, notes, variant readings, etc. (mūla verses only), Bombay: Nirṇaya Sāgara Press, 1949."
     },
     "text_status": "etext",
     "tags": [
@@ -40,6 +48,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

@@ -12,9 +12,17 @@
     "titles": {
       "original": "Manusmṛti"
     },
+    "date": {
+      "not_before": 815,
+      "not_after": 1017,
+      "confidence": "high",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Kyoto e-text typed, analysed and proofread by M. Yano and Y. Ikari (1991-1996); this copy from Arlo Griffiths' collection (ManuSm.txt), with old encoding remnants (';s', ':n', '-' separators).",
+      "edition_used": "J. L. Shastri (ed.), Manusmṛti with the Sanskrit commentary Manvartha-Muktāvalī of Kullūka Bhaṭṭa (mūla verses only; base text K), with variants of Medhātithi's text (M), 1983."
     },
     "text_status": "etext",
     "tags": [
@@ -22,6 +30,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

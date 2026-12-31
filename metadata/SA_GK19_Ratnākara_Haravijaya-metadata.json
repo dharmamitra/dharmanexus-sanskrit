@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0637"
       }
     ],
+    "date": {
+      "not_before": 807,
+      "not_after": 904,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "856 CE",
+        "interval_95": "807 CE – 904 CE"
+      }
+    },
     "edition": {
       "collection": "Poetry / GK19",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Durgāprasāda (Dvivedī), Kāśīnātha Pāṇḍuraṅga Parab (eds.), The Haravijaya of Rājānaka Ratnākara with the commentary (Viṣamapadoddyota) of Rājānaka Alaka, Kāvyamālā 22, Bombay: Nirṇaya Sāgara Press, 1890."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +52,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

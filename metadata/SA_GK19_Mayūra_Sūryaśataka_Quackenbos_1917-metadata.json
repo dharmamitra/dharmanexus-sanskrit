@@ -30,9 +30,21 @@
         "id": "bdrc:P0SA0633"
       }
     ],
+    "date": {
+      "not_before": 581,
+      "not_after": 675,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "629 CE",
+        "interval_95": "581 CE – 675 CE"
+      }
+    },
     "edition": {
       "collection": "Poetry / GK19",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Kengo's note: sandhi was re-applied from '+' markers, i.e. the input had marked word divisions that were rejoined.",
+      "edition_used": "G. P. Quackenbos (ed.), The Sanskrit Poems of Mayūra, edited with a translation and notes and an introduction, together with the text and translation of Bāṇa's Caṇḍīśataka, Columbia University Indo-Iranian Series 9, New York, 1917."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +53,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

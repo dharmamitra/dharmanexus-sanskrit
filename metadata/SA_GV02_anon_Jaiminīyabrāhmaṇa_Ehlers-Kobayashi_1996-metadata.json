@@ -12,9 +12,20 @@
     "titles": {
       "original": "Jaiminīyabrāhmaṇa"
     },
+    "date": {
+      "not_before": -1163,
+      "not_after": -406,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "795 BCE",
+        "interval_95": "1163 BCE – 406 BCE"
+      }
+    },
     "edition": {
       "collection": "Veda / GV02",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Gerhard Ehlers (books 1-2), Masato Kobayashi (book 3) (eds.), Jaiminīya-Brāhmaṇam, provisional electronic edition, based on Raghu Vira / Lokesh Chandra, Jaiminīya-Brāhmaṇa of the Sāmaveda (Sarasvati Vihara Series 31, Nagpur 1954), Berlin (books 1-2) / Kyoto (book 3), 1996."
     },
     "text_status": "etext",
     "tags": [
@@ -22,6 +33,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

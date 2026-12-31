@@ -13,9 +13,21 @@
     "titles": {
       "original": "Śāṅkhāyanaśrautasūtra"
     },
+    "date": {
+      "not_before": -719,
+      "not_after": 61,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "321 BCE",
+        "interval_95": "719 BCE – 61 CE"
+      }
+    },
     "edition": {
       "collection": "Veda / GV06",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Typed by Muneo Tokunaga, finished 28 April 1995, in a dotted word-separated format (śśṣ<adhyāya>.<khaṇḍa>/.../<sūtra>/).",
+      "edition_used": "Alfred Hillebrandt (ed.), The Śāṅkhāyana Śrauta Sūtra together with the Commentary of Varadattasuta Ānartīya, Vol. I: Sūtra Text, Bibliotheca Indica Work No. 99, Calcutta: Asiatic Society of Bengal, 1888, vol. I (sūtra text)."
     },
     "text_status": "etext",
     "tags": [
@@ -25,6 +37,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

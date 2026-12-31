@@ -31,11 +31,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 365,
+      "not_after": 536,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "452 CE",
+        "interval_95": "365 CE – 536 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP28",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Noisy OCR (ś/śr confusions, Latin garbage such as 'Lo.. the', 'NAAAAAAAA'), of a different scan of the same volume.",
+      "edition_used": "Maheśacandra Nyāyaratna (ed.), The Mīmāṃsā Darśana with the Commentary of Śabara Svāmin, vol. 1 (adhyāyas 1-6), Bibliotheca Indica 45 (per DN SA_GSP28_msbh1-7u record), Calcutta: Asiatic Society of Bengal, 1873 (see SA_GSP28_Śabara_Śābarabhāṣya), vol. 1."
     },
     "text_status": "etext",
     "tags": [
@@ -45,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

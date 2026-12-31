@@ -30,9 +30,17 @@
         "id": "bdrc:P0SA0042"
       }
     ],
+    "date": {
+      "not_before": 199,
+      "not_after": 623,
+      "confidence": "medium",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Same Kyoto e-text (input M. Tokunaga, Ikari project), copy taken from Arlo Griffiths' collection of e-texts (file ParasaraSm.txt); old CSX-style encoding remnants (';s' for ś, ':n' for ṅ, '-' as separator).",
+      "edition_used": "Vāman Śāstrī Islāmpurkar (ed.), The Parāśara Dharma Saṃhitā or Parāśara Smṛti with the commentary of Sāyaṇa Mādhavācārya (mūla verses only), Bombay Sanskrit Series 47, 48, 59, 64, Bombay: Government Central Book Depot, 1893-1906 (GRETIL header: 1893-1919), Vol. I,1 (BSS 47): adhy. 1; Vol. I,2 (BSS 48): adhy. 2-3; Vol. II,1 (BSS 59): adhy. 4-11; Vol. II,2 (BSS 64): adhy. 12."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +49,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

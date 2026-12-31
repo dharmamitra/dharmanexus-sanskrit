@@ -30,9 +30,21 @@
         "id": "bdrc:P0SA0658"
       }
     ],
+    "date": {
+      "not_before": 1286,
+      "not_after": 1405,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1344 CE",
+        "interval_95": "1286 CE – 1405 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Hatha Yoga Project input: vv. 4258-4270 and 4426-4616 by Ramya, vv. 4271-4425 by James Mallinson; not proofread.",
+      "edition_used": "Peter Peterson (ed.), The Paddhati of Śārṅgadhara, Vol. I, Bombay Sanskrit Series 37, Bombay: Government Central Book Depot, 1888."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

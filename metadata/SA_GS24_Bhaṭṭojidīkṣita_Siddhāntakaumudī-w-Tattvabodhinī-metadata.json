@@ -38,9 +38,20 @@
         "id": "bdrc:P0SA0040"
       }
     ],
+    "date": {
+      "not_before": 1541,
+      "not_after": 1637,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1588 CE",
+        "interval_95": "1541 CE – 1637 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GS24",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Vasudev Lakshman Shastri Panashikar (ed.), Siddhāntakaumudī with the Tattvabodhinī of Jñānendra Sarasvatī and the Subodhinī Commentary of Jayakṛṣṇa, Vrajajivan Prachyabharati Granthamala 5, Bombay: Nirnaya Sagar Press, 1915 (reprint Delhi: Chaukhamba Sanskrit Pratishthan, 1985)."
     },
     "text_status": "etext",
     "tags": [
@@ -51,6 +62,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

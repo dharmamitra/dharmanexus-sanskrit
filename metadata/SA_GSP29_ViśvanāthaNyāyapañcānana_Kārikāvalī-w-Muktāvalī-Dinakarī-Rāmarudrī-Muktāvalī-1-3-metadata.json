@@ -45,9 +45,17 @@
         "id": "bdrc:P0SA0632"
       }
     ],
+    "date": {
+      "not_before": 1576,
+      "not_after": 1672,
+      "confidence": "medium",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSP29",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR with encoding residue (e.g. 'khaṇḍdtdh;', '#Â'); layer tags 'ie1>' (Muktāvalī), 'ie2>' (Dinakarī), 'ie3>' (Rāmarudrī) mark the commentary layer; the printed page was split by layer into separate files.",
+      "edition_used": "Ātmārām Nārāyaṇ Jere (Ātmārāmaśarmā) (ed.), Kārikāvalī of Viśvanātha Nyāyapañcānana Bhaṭṭācārya with the commentaries Muktāvalī, Dinakarī, Rāmarudrī, edited with foot-notes etc. (reprint of the Nirnaya Sagar Press, Bombay, edition)."
     },
     "text_status": "etext",
     "tags": [
@@ -57,6 +65,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

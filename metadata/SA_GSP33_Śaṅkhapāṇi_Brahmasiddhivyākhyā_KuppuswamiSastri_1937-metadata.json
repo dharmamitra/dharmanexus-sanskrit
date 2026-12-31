@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0657"
       }
     ],
+    "date": {
+      "not_before": 740,
+      "not_after": 1414,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1040 CE",
+        "interval_95": "740 CE – 1414 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Uncorrected Surya OCR 2 (2026-09-24) by K. Harimoto of the scan Brahmasiddhi_ed_Kuppuswami1937.pdf; about one OCR error per 10 lines; IAST converted from Devanāgarī with indic_transliteration",
+      "edition_used": "S. Kuppuswami Sastri (ed.), Brahmasiddhi by Ācārya Maṇḍanamiśra with commentary by Śaṅkhapāṇi, Madras Government Oriental Manuscripts Series 4, Madras, 1937 (reprint Delhi 1984), Part II (commentary)."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

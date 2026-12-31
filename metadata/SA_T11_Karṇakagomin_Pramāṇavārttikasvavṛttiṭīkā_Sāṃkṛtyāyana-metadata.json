@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0115"
       }
     ],
+    "date": {
+      "not_before": 751,
+      "not_after": 849,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "800 CE",
+        "interval_95": "751 CE – 849 CE"
+      }
+    },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T11",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Word-processor e-text (TOC with hyperlinks 'ad PV 1.11 ... on PV 1.226', German heading 'Inhaltsverzeichnis') with the inputter's endnotes: source identifications ('Ce PS 3.11', 'Ce VSū 2.9') and emendations ('puṃsas em. : paṃsas PVSVṬ'); inputter not named.",
+      "edition_used": "Rāhula Sāṅkṛtyāyana (ed.), Ācārya-Dharmakīrteḥ Pramāṇavārttikam (svārthānumānaparicchedaḥ) svopajñavṛttyā Karṇakagomi-viracitayā taṭṭīkayā ca sahitam, Allahabad (reprint Kyoto): Kitab Mahal (reprint: Rinsen Book Co., Rinsen Buddhist Text Series 1, as 'Karnakagomin's Commentary on the Pramāṇavārttikavṛtti of Dharmakīrti'), 1943 (reprint 1982)."
     },
     "text_status": "etext",
     "tags": [
@@ -44,6 +56,7 @@
       "vehicle:mahayana"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

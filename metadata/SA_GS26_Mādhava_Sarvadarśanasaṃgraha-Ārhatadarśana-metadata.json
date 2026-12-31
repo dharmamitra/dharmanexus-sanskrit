@@ -30,9 +30,21 @@
         "id": "bdrc:P0SA0011"
       }
     ],
+    "date": {
+      "not_before": 726,
+      "not_after": 1681,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1206 CE",
+        "interval_95": "726 CE – 1681 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GS26",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Input by an unnamed person working in Japanese: section headings were written in Japanese (JIS escape sequences survive as mojibake). Old-style transliteration uses '.' between words in compounds and 'h' for visarga.",
+      "edition_used": "Uma Shankar Sharma 'Ṛṣi' (ed.), Sarvadarśanasaṃgraha of Mādhavācārya, edited with an exhaustive Hindi commentary, Vidyabhawan Sanskrit Granthamala 113, Varanasi: Chowkhamba Vidyabhawan, 1964."
     },
     "text_status": "etext",
     "tags": [
@@ -42,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }
