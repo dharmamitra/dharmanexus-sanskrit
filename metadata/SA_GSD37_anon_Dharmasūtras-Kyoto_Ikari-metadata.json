@@ -13,9 +13,24 @@
     "titles": {
       "original": "Dharmasūtras (Kyoto e-text)"
     },
+    "people": [
+      {
+        "name": "Vasiṣṭha",
+        "role": "author",
+        "id": "psp:P0SA0191"
+      }
+    ],
+    "date": {
+      "not_before": -248,
+      "not_after": -14,
+      "confidence": "medium",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD37",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Joint Seminar on Law (dharma) and Society in Classical India, Y. Ikari, Institute for Research in Humanities (Jinbunken), Kyoto University, 1992-1994, distributed via GRETIL; the Gautama files are GRETIL conversions (one from Sansknet).",
+      "edition_used": "not a single edition: concatenation of Kyoto (Ikari project) / GRETIL dharmasūtra e-texts (see contents)."
     },
     "text_status": "etext",
     "tags": [
@@ -24,6 +39,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

@@ -30,9 +30,20 @@
         "id": "bdrc:P0SA0138"
       }
     ],
+    "date": {
+      "not_before": 714,
+      "not_after": 809,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "761 CE",
+        "interval_95": "714 CE – 809 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Kāśīnātha Śāstrī Āgāśe (ed.), Bṛhadāraṇyakopaniṣadbhāṣyavārtikam, Ānandagirikṛtaśāstraprakāśikākhyaṭīkāsaṃvalitam, Ānandāśrama Sanskrit Series (Ānandāśramasaṃskṛtagranthāvaliḥ) 16, Poona (Puṇyākhyapattana): Ānandāśrama Press (printed and published by Mahādeva Cimaṇājī Āpaṭe), 1892 (vol. 1), 1893 (vol. 2), Śaka 1815 (vol. 3), vol. 3 vols.."
     },
     "text_status": "etext",
     "tags": [
@@ -42,6 +53,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

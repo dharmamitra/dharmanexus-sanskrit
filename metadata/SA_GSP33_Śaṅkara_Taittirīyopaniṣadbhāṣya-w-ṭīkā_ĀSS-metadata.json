@@ -44,11 +44,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 693,
+      "not_after": 1446,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1074 CE",
+        "interval_95": "693 CE – 1446 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR with page markers [page N]; library stamp fragments in the OCR",
+      "edition_used": "Vāmanaśāstrī Islāmapurakara (ed.), Taittirīyopaniṣat saṭīkaśāṅkarabhāṣyopetā, tathā ca Śaṅkarānandakṛtā Taittirīyopaniṣaddīpikā, Vidyāraṇyakṛtā Taittirīyopaniṣaddīpikā, Ānandāśrama Sanskrit Series (Ānandāśramasaṃskṛtagranthāvaliḥ) 12, Poona (Puṇyākhyapattana): Ānandāśrama Press (Mahādeva Cimaṇājī Āpaṭe), 1889 (Śaka 1811)."
     },
     "text_status": "etext",
     "tags": [
@@ -59,6 +68,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

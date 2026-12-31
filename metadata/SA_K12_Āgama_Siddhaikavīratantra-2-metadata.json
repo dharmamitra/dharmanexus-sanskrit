@@ -9,22 +9,37 @@
   "notes": "Mañjuśrī tantra (Otsuka ed., 4 files); not on DN, only sādhanas share passages",
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D0544",
+    "ids": {
+      "toh": "D0544"
+    },
     "titles": {
       "original": "Siddhaikavīratantra (paṭala 2)"
     },
+    "date": {
+      "not_before": 318,
+      "not_after": 1344,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "825 CE",
+        "interval_95": "318 CE – 1344 CE"
+      }
+    },
     "edition": {
       "collection": "Buddhist_Scriptures / K12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Nobuo Otsuka (ed.), Siddhaikavīratantra, Chapter 2, in: Shōmonji Kenkyūkai and Mikkyō Seiten Kenkyūkai, Taishō Daigaku Sōgō Bukkyō Kenkyūjo (eds.), Bongo Butten no Kenkyū / Studies of the Buddhist Sanskrit Literature, Tokyo: Sankibō, 1995, vol. pp. 1-9."
     },
     "text_status": "etext",
     "tags": [
-      "genre:ritual",
       "genre:tantra",
       "tradition:indian-buddhist",
       "vehicle:mahayana",
       "vehicle:vajrayana"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

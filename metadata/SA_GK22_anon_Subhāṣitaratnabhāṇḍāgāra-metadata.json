@@ -12,9 +12,21 @@
     "titles": {
       "original": "Subhāṣitaratnabhāṇḍāgāra"
     },
+    "date": {
+      "not_before": 807,
+      "not_after": 1599,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1208 CE",
+        "interval_95": "807 CE – 1599 CE"
+      }
+    },
     "edition": {
       "collection": "Poetry / GK22",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Prepared by an unnamed editor writing in the first person. They added the source references next to the verses and a list of abbreviations, and they refer to 'the GGM' as another place where a text is available. The file was converted from a Word document (the footer reads 'Page PAGE 18').",
+      "edition_used": "Nārāyaṇa Rāma Ācārya Kāvyatīrtha (ed.), Subhāṣitaratnabhāṇḍāgāra, Chowkhamba Sanskrit Series 106, Varanasi: Chowkhamba Sanskrit Series Office, 1998 (reprint of the Nirnaya Sagar Press edition, last revised 1952)."
     },
     "text_status": "etext",
     "tags": [
@@ -22,6 +34,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

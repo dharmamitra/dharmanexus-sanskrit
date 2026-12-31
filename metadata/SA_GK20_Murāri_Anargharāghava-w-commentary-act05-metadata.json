@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0695"
       }
     ],
+    "date": {
+      "not_before": 785,
+      "not_after": 903,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "844 CE",
+        "interval_95": "785 CE – 903 CE"
+      }
+    },
     "edition": {
       "collection": "Poetry / GK20",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "B. R. Harinarayana Bhat (ed.), Viṣṇubhaṭṭaviracitā Anargharāghavapañcikā / The Commentary of Viṣṇubhaṭṭa on the Anargharāghava of Murāri, vol. 1 (The Commentary of Viṣṇubhaṭṭa), Publications du département d'indologie 82, Pondicherry: Institut Français de Pondichéry / École française d'Extrême-Orient, 1998, vol. 1."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +54,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

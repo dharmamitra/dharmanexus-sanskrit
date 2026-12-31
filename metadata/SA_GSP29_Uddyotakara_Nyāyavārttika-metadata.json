@@ -30,9 +30,21 @@
         "id": "bdrc:P0SA0650"
       }
     ],
+    "date": {
+      "not_before": 496,
+      "not_after": 647,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "570 CE",
+        "interval_95": "496 CE – 647 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP29",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Analysed e-text: every line prefixed with page.line of the printed edition, compounds hyphenated, sandhi resolved (e.g. 'pratipādayitṛ^ḥ'). Inputter not stated.",
+      "edition_used": "Vindhyeśvarī Prasād Dvivedin (ed.), Nyāya-Vārttikam of Uddyotakara, Bibliotheca Indica 113 (Muroya 2006, Preisendanz 2005; Acharya 2004 gives 133), Calcutta: Asiatic Society (of Bengal), 1887-1904/1914 (reprint Delhi: Eastern Book Linkers, 1986)."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

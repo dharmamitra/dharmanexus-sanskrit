@@ -31,11 +31,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 964,
+      "not_after": 1063,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1013 CE",
+        "interval_95": "964 CE – 1063 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP29",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Edited e-text of the mūla in passages, each headed by a locator; the first ~490 lines cite two editions 'B' and 'C' by page.line, later passages cite a single page.line sequence (up to 947). Numbered notes (e.g. ',336', '||519') point to an apparatus not included in the file. Input person/project not stated."
     },
     "text_status": "etext",
     "tags": [

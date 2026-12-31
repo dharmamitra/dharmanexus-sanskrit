@@ -12,9 +12,21 @@
     "titles": {
       "original": "Skandapurāṇa (Himavatkhaṇḍa)"
     },
+    "date": {
+      "not_before": 411,
+      "not_after": 1174,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "794 CE",
+        "interval_95": "411 CE – 1174 CE"
+      }
+    },
     "edition": {
       "collection": "Purana / GP12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Converted from TeX source files hkh1–29.mix.txt (a 'nepṣty' TeX critical edition attributed to Rob Adriaensen) by scripts extract_hkh.py and apply_sandhi.py; who ran the conversion is not stated.",
+      "edition_used": "Rob Adriaensen (ed.), Skandapurāṇa, Himavatkhaṇḍa, adhyāyas 1–29 (critical edition in TeX, apparently unpublished)."
     },
     "text_status": "etext",
     "tags": [
@@ -23,6 +35,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

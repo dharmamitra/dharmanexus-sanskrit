@@ -13,17 +13,30 @@
     "titles": {
       "original": "Saurapurāṇa"
     },
+    "date": {
+      "not_before": 405,
+      "not_after": 1175,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "789 CE",
+        "interval_95": "405 CE – 1175 CE"
+      }
+    },
     "edition": {
       "collection": "Purana / GP12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Uncorrected OCR of the ĀSS scan (doc bff5ae1b99b4cf76), IAST, with one [p. N] marker per page (1–298).",
+      "edition_used": "Kāśīnātha Śāstrī Lele (ed.), Saurapurāṇaṃ vyāsakṛtam, Ānandāśrama Sanskrit Series 18, Poona (Puṇyākhyapattana): Ānandāśrama Mudraṇālaya (printed by Vināyaka Gaṇeśa Āpaṭe), 1924 (Śaka 1846), 2nd edition (dvitīyeyam aṅkanāvṛttiḥ)."
     },
-    "text_status": "ocr",
+    "text_status": "etext",
     "tags": [
       "genre:epic-purana",
       "tradition:hindu",
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

@@ -30,9 +30,20 @@
         "id": "bdrc:P0SA0635"
       }
     ],
+    "date": {
+      "not_before": 691,
+      "not_after": 1513,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1099 CE",
+        "interval_95": "691 CE – 1513 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP35",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Gajanan K. Shrigondekar (ed.), Mānasollāsa, Vol. III, Gaekwad's Oriental Series 138, Baroda: Oriental Institute, 1961, vol. III."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +52,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

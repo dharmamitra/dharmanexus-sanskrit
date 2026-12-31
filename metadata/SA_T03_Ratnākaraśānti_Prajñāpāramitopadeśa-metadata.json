@@ -20,6 +20,10 @@
   "notes": "Searchable transcription without notes; not on DN.",
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D4079",
+    "ids": {
+      "toh": "D4079"
+    },
     "titles": {
       "original": "Prajñāpāramitopadeśa"
     },
@@ -31,17 +35,24 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 959,
+      "not_after": 1057,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1008 CE",
+        "interval_95": "959 CE – 1057 CE"
+      }
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T03",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Search copy made on 15 Feb 2012 by someone signing 'GS' from a pdf of an edition; footnotes and parallels removed; typos acknowledged; not checked against the pdf."
     },
     "text_status": "etext",
     "tags": [
       "genre:instruction",
       "genre:sastra",
-      "school:madhyamaka",
       "school:yogacara",
       "tradition:indian-buddhist",
       "vehicle:mahayana"

@@ -43,9 +43,21 @@
         "id": "bdrc:P0SA0636"
       }
     ],
+    "date": {
+      "not_before": 599,
+      "not_after": 1366,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "998 CE",
+        "interval_95": "599 CE – 1366 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR with page markers [page N] of the scan",
+      "edition_used": "Taittirīyopaniṣadbhāṣyavārtikaṃ Sureśvarācāryakṛtaṃ saṭīkam, Ānandāśrama Sanskrit Series (Ānandāśramasaṃskṛtagranthāvaliḥ) 13, Poona (Puṇyākhyapattana): Ānandāśrama Press (printed and published by Hari Nārāyaṇa Āpaṭe); edited by the Ānandāśrama paṇḍits, 1911 (second printing, Śaka 1833)."
     },
     "text_status": "etext",
     "tags": [
@@ -55,6 +67,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

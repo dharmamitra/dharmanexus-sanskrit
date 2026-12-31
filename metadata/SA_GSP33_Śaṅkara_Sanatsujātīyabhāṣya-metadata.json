@@ -31,11 +31,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 669,
+      "not_after": 1503,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1082 CE",
+        "interval_95": "669 CE – 1503 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR of the Vani Vilas scan; the [p. N] markers are scan (PDF) page numbers, not printed page numbers (contents page gives printed p. 171 for chapter 1)",
+      "edition_used": "The Works of Sri Sankaracharya, vol. 13: Sahasranāma and Sanatsujātīya Bhāṣyas, Srirangam: Sri Vani Vilas Press, 1910, vol. 13."
     },
     "text_status": "etext",
     "tags": [
@@ -45,6 +54,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

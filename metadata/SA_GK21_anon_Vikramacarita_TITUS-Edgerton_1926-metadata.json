@@ -12,9 +12,21 @@
     "titles": {
       "original": "Vikramacarita"
     },
+    "date": {
+      "not_before": 596,
+      "not_after": 1347,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "967 CE",
+        "interval_95": "596 CE – 1347 CE"
+      }
+    },
     "edition": {
       "collection": "Poetry / GK21",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Entered by Peter Olivier and Jost Gippert, corrected by Vidyanath Rao; TITUS version by Jost Gippert, Frankfurt a/M, 1997–2000 (TITUS Project copyright notice at the end).",
+      "edition_used": "Franklin Edgerton (ed.), Vikrama's Adventures or The Thirty-two Tales of the Throne, Part 2: Text, in Four Parallel Recensions, Harvard Oriental Series 27, Cambridge, Mass.: Harvard University Press, 1926, Part 2."
     },
     "text_status": "etext",
     "tags": [
@@ -22,6 +34,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

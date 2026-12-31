@@ -13,9 +13,17 @@
     "titles": {
       "original": "Dharmasūtras (Āpastamba, Gautama, Baudhāyana, Vasiṣṭha, Vaikhānasa)"
     },
+    "date": {
+      "not_before": -356,
+      "not_after": -178,
+      "confidence": "medium",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD37",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Lubin's 2021 Unicode plain-text conversion of the 1992 Kyoto/GRETIL inputs (analytical markers removed), CC BY 4.0.",
+      "edition_used": "Timothy Lubin (electronic edition) (ed.), Searchable Electronic Edition of the Dharmasūtras of Āpastamba, Gautama, Baudhāyana, Vasiṣṭha, and Vaikhānasa, Open Educational Resources for South Asian Language Research, Lexington, VA (Washington and Lee University): Washington and Lee University, 2021 (last updated October 2021)."
     },
     "text_status": "etext",
     "tags": [
@@ -24,6 +32,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

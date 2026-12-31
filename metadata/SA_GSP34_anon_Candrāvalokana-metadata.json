@@ -12,9 +12,21 @@
     "titles": {
       "original": "Candrāvalokana"
     },
+    "date": {
+      "not_before": 582,
+      "not_after": 1690,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1138 CE",
+        "interval_95": "582 CE – 1690 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Draft transcript by Whitney Cox and James Mallinson, with editorial notes (em., conj.) inside angle brackets",
+      "edition_used": "diplomatic transcription of Madras Government Oriental Manuscripts Library MS D-4345, ff. 46r–48v (no printed edition)."
     },
     "text_status": "etext",
     "tags": [
@@ -25,6 +37,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

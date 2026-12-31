@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0652"
       }
     ],
+    "date": {
+      "not_before": 847,
+      "not_after": 964,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "906 CE",
+        "interval_95": "847 CE – 964 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP27",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR of a scan of the 1933 print (library stamp 'Central Archaeological Library, New Delhi, Acc. No. 24021'); page markers [page N] are PDF pages.",
+      "edition_used": "M. Hiriyanna (ed.), Iṣṭa-siddhi of Vimuktātman, with extracts from the Vivaraṇa of Jñānottama, critically edited with introduction and notes, Gaekwad's Oriental Series 65, Baroda: Oriental Institute (printed at the Baptist Mission Press, Calcutta), 1933."
     },
     "text_status": "etext",
     "tags": [
@@ -44,6 +56,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

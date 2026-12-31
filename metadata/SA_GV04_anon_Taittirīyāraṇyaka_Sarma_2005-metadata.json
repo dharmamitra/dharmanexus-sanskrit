@@ -12,9 +12,20 @@
     "titles": {
       "original": "Taittirīyāraṇyaka"
     },
+    "date": {
+      "not_before": -1213,
+      "not_after": -424,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "813 BCE",
+        "interval_95": "1213 BCE – 424 BCE"
+      }
+    },
     "edition": {
       "collection": "Veda / GV04",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Subramania Sarma (ed.), Taittirīya-Āraṇyaka, proofread version of November 2005, searchable non-accented transliterated text, Chennai: sanskritweb.net (www.sanskritweb.net/yajurveda), 2005."
     },
     "text_status": "etext",
     "tags": [
@@ -22,6 +33,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

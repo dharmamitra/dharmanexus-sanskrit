@@ -31,11 +31,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 374,
+      "not_after": 544,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "456 CE",
+        "interval_95": "374 CE – 544 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP28",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Noisy OCR of a scan (scan page numbers 9-1184, several scan pages skipped in the markers).",
+      "edition_used": "Maheśacandra Nyāyaratna (ed.), The Mīmāṃsā Darśana with the Commentary of Śabara Svāmin, vol. 2 (uttaraṣaṭka, adhyāyas 7-12), Bibliotheca Indica 45 (per DN SA_GSP28_msbh1-7u record), Calcutta: Asiatic Society of Bengal, not determined (vol. 2 completed 1889 per DN msbh1-7u record '1863–1889'), vol. 2."
     },
     "text_status": "etext",
     "tags": [
@@ -45,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

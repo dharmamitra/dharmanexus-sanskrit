@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0014"
       }
     ],
+    "date": {
+      "not_before": 1076,
+      "not_after": 1172,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1124 CE",
+        "interval_95": "1076 CE – 1172 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR of a scan of the printed GOS volume (library stamps and accession slips of the scanned copy are in the text); page markers [[page N-to-N]] are PDF pages. The same PDF is in the research-literature library (Kengo NAS snapshot).",
+      "edition_used": "K. V. Rangaswami Aiyangar (ed.), Kṛtyakalpataru of Bhaṭṭa Lakṣmīdhara, Vol. XII: Vyavahārakāṇḍa, Gaekwad's Oriental Series 119, Baroda: Oriental Institute, 1958, Vol. XII."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +53,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

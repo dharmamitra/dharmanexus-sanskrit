@@ -31,11 +31,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 1010,
+      "not_after": 1147,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1078 CE",
+        "interval_95": "1010 CE – 1147 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR (filename suffix -ocr); no inputter named"
     },
     "text_status": "etext",
     "tags": [

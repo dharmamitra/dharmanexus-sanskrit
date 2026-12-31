@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0634"
       }
     ],
+    "date": {
+      "not_before": 614,
+      "not_after": 788,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "698 CE",
+        "interval_95": "614 CE – 788 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP28",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "S. Subrahmanya Sastri (ed.), Bṛhatī of Prabhākara Miśra [on the Mīmāṃsāsūtrabhāṣya of Śabarasvāmin] with the Ṛjuvimalāpañcikā of Śālikanātha, Part III, Madras University Sanskrit Series 24, Madras: University of Madras, 1962, Part III."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +54,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

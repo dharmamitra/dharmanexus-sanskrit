@@ -12,9 +12,17 @@
     "titles": {
       "original": "Viṣṇusmṛti (second e-text)"
     },
+    "date": {
+      "not_before": 701,
+      "not_after": 1026,
+      "confidence": "high",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Kyoto e-text (Ikari project): input by I. Shima, collated by T. Hayashi, August 1991; GRETIL-type analysed version (compounds '-', sandhi '^', verbs '\\'); passages marked '*' are emended by the inputters, with the Adyar reading in square brackets.",
+      "edition_used": "V. Krishnamacharya (ed.), Viṣṇusmṛti (with the commentary Keśavavaijayantī of Nandapaṇḍita; mūla only), Adyar Library Series 93, Madras: The Adyar Library and Research Centre, 1964, vol. 2 parts."
     },
     "text_status": "etext",
     "tags": [
@@ -23,6 +31,7 @@
       "tradition:vaishnava"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

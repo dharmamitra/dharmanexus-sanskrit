@@ -13,9 +13,21 @@
     "titles": {
       "original": "Purāṇapañcalakṣaṇa (Kirfel 1927, Textgruppe IIB, column 1)"
     },
+    "date": {
+      "not_before": 263,
+      "not_after": 1055,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "657 CE",
+        "interval_95": "263 CE – 1055 CE"
+      }
+    },
     "edition": {
       "collection": "Purana / GP12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Derived from the text layer of the GRETIL e-library PDF of Kirfel 1927 (doc 6697bc2e6484977b). Each Textgruppe and column was split into its own file and the apparatus was removed. The '#' header lines are notes from this processing.",
+      "edition_used": "Willibald Kirfel (ed.), Das Purāṇa Pañcalakṣaṇa: Versuch einer Textgeschichte, Bonn: Kurt Schroeder Verlag, 1927."
     },
     "text_status": "etext",
     "tags": [
@@ -23,6 +35,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

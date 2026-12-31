@@ -42,9 +42,20 @@
         "id": "bdrc:P0SA0655"
       }
     ],
+    "date": {
+      "not_before": 660,
+      "not_after": 758,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "710 CE",
+        "interval_95": "660 CE – 758 CE"
+      }
+    },
     "edition": {
       "collection": "Poetry / GK20",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "T. R. Ratnam Aiyar, S. Rangachariar, W. L. S. Paṇśīkar (revised by) (eds.), Mahāvīracarita of Bhavabhūti with the commentary of Vīrarāghava, Bombay: Nirṇaya Sāgara Press, vol. 4th edition."
     },
     "text_status": "etext",
     "tags": [
@@ -54,6 +65,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

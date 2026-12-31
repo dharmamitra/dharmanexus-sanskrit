@@ -21,6 +21,10 @@
   "notes": "DharmaNexus has SA_T07_vakobhau (overlap 19%): other e-text",
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D4089",
+    "ids": {
+      "toh": "D4090"
+    },
     "titles": {
       "original": "Abhidharmakośabhāṣya"
     },
@@ -32,24 +36,31 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 365,
+      "not_after": 511,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "423 CE",
+        "interval_95": "365 CE – 511 CE"
+      }
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T07",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Prahlad Pradhan (ed.), Abhidharmakośabhāṣyam of Vasubandhu, Tibetan Sanskrit Works Series 8, Patna: K. P. Jayaswal Research Institute, 1967 (first edition) or 1975 (revised second edition by Aruna Haldar); not distinguished."
     },
     "text_status": "etext",
     "tags": [
-      "genre:commentary",
       "genre:sastra",
       "school:abhidharma",
-      "school:sautrantika",
       "school:vaibhasika",
       "tradition:indian-buddhist",
       "tradition:sarvastivada",
       "vehicle:sravakayana"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

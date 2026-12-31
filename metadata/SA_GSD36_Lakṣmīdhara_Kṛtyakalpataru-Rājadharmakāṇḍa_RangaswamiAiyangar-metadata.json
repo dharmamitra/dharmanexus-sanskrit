@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0014"
       }
     ],
+    "date": {
+      "not_before": 1076,
+      "not_after": 1173,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1124 CE",
+        "interval_95": "1076 CE – 1173 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSD36",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "OCR of a scan of the 1942 Lahore print (library slips 'Archaeological ... Ass. No. ... Call No.' on the scanned copy).",
+      "edition_used": "Jagdish Lal Shastri (ed.), Rājadharmakāṇḍa of Kṛtyakalpataru: a hitherto unpublished treatise of Lakṣmīdharabhaṭṭa, a minister of the king Govindacandra of Kanauj, edited with a critical introduction, Lahore: Pt. Jagdish Lal Shastri (printed by Pt. Sri Krishna Dixit); reprinted from the Oriental College Magazine, 1942."
     },
     "text_status": "etext",
     "tags": [
@@ -41,6 +53,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

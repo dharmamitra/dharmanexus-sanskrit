@@ -31,11 +31,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 572,
+      "not_after": 1310,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "932 CE",
+        "interval_95": "572 CE – 1310 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Polakam Sri Rama Sastri, S. R. Krishnamurthi Sastri (eds.), Pātañjala-Yogasūtra-Bhāṣya-Vivaraṇa of Śaṅkara-Bhagavatpāda, Madras Government Oriental Series 94, Madras: Government Oriental Manuscripts Library, 1952."
     },
     "text_status": "etext",
     "tags": [
@@ -47,6 +55,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

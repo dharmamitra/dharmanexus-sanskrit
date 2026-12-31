@@ -31,9 +31,21 @@
         "id": "bdrc:P0SA0639"
       }
     ],
+    "date": {
+      "not_before": 1000,
+      "not_after": 1232,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1117 CE",
+        "interval_95": "1000 CE – 1232 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP28",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Uncorrected OCR of a scan from the Ganga Nath Jha Campus (Central Sanskrit University) collection, digitized by Sri Muthulakshmi Research Academy (CC-0); every page carries the scan watermark line.",
+      "edition_used": "Kishore Nath Jha (Kiśoranātha Jhā), Kamal Nayan Sharma (Kamalanayana Śarmā), Archana Chaturvedi (Arcanā Caturvedī) (eds.), Ajitā: Śrīparitoṣamiśrapraṇītā Tantravārttikavyākhyā, Part II (dvitīyo bhāgaḥ), Ganganatha Jha Kendriya Sanskrit Vidyapitha Text Series (Gaṅgānātha Jhā Kendrīyasaṃskṛtavidyāpīṭhagranthamālā), general editor G. C. Tripathi 24, Allahabad (Prayāga): Ganganatha Jha Kendriya Sanskrit Vidyapitha (for Rashtriya Sanskrit Sansthan, New Delhi), 1990 (English title page; the Sanskrit title page OCR reads '1660 ī0', an OCR error), Part II (dvitīyo bhāgaḥ)."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:hindu"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

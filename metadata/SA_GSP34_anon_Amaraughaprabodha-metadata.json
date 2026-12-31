@@ -12,9 +12,21 @@
     "titles": {
       "original": "Amaraughaprabodha"
     },
+    "date": {
+      "not_before": 492,
+      "not_after": 1506,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1004 CE",
+        "interval_95": "492 CE – 1506 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GSP34",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Input by James Mallinson, May 2008, from Mallik's edition; round brackets are the edition's, square brackets and % lines are the inputter's comments and emendations",
+      "edition_used": "Kalyani Mallik (ed.), The Siddha Siddhānta Paddhati and Other Works of Nath Yogis, Poona: Poona Oriental Book House, 1954."
     },
     "text_status": "etext",
     "tags": [
@@ -25,6 +37,7 @@
       "tradition:shaiva"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

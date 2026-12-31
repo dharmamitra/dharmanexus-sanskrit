@@ -20,6 +20,10 @@
   "notes": "Single chapter of the Vajrāvalī; probably overlaps the abhiṣeka file in the main Vajrāvalī work (4_rellit_abhayakaragupta_vajravali).",
   "attributes": {
     "schema": 1,
+    "work_id": "toh:D3140",
+    "ids": {
+      "toh": "D3140"
+    },
     "titles": {
       "original": "Vajrāvalī (abhiṣeka chapter)"
     },
@@ -31,11 +35,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 1051,
+      "not_after": 1149,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1100 CE",
+        "interval_95": "1051 CE – 1149 CE"
+      }
     },
     "edition": {
       "collection": "Buddhist_Non-Scriptures / T02",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Masahide Mori (ed.), The Vajrāvalī of Abhayākaragupta: A Critical Study, Sanskrit Edition of Selected Chapters and Complete Tibetan Version (PhD thesis), Part II: Sanskrit version, sections III-VI 'Consecration ceremony (1)-(4)', London: School of Oriental and African Studies, University of London, 1997."
     },
     "text_status": "etext",
     "tags": [
@@ -45,6 +57,7 @@
       "vehicle:mahayana"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

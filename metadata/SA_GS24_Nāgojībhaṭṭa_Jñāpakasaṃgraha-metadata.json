@@ -32,11 +32,19 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 1655,
+      "not_after": 1752,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1704 CE",
+        "interval_95": "1655 CE – 1752 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GS24",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "N. S. Rāmānuja Tātācārya (ed.), Jñāpakasaṃgraha of Nāgeśabhaṭṭa with the Vivṛti of N. S. Rāmānuja Tātācārya, Tirupati: Kendrīya Saṃskṛta Vidyāpīṭha (publisher V. S. Veṅkaṭarāghavācārya, Principal); printed at Bhāratī Vijayam Press, Madras-5, 1972 (first edition; preface dated 15-12-72)."
     },
     "text_status": "etext",
     "tags": [
@@ -46,6 +54,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

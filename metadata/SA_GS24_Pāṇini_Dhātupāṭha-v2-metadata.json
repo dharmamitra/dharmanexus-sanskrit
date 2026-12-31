@@ -32,11 +32,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 833,
+      "not_after": 1607,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1222 CE",
+        "interval_95": "833 CE – 1607 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GS24",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Entered in Unicode Devanāgarī by Mihas Bayaryn (readme Version 1.0); accented with Vedic svara marks, anubandhas marked with anunāsika, variants of other editions in round brackets. The readme calls it not a professionally revised version.",
+      "edition_used": "Composite text based on three printed or digital editions (not a single edition)."
     },
     "text_status": "etext",
     "tags": [
@@ -46,6 +55,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

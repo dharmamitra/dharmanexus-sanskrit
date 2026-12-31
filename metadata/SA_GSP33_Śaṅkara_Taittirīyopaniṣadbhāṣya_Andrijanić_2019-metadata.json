@@ -32,11 +32,20 @@
       }
     ],
     "date": {
-      "kind": "author lifetime"
+      "not_before": 698,
+      "not_after": 837,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "767 CE",
+        "interval_95": "698 CE – 837 CE"
+      }
     },
     "edition": {
       "collection": "Treatises / GSP33",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Data entry Ivan Andrijanić (GRETIL TEI, 2019-06-27); local revision 2026-09-16 by K. Harimoto with Claude Code: 195 readings corrected after automatic collation against the Advaita Sharada (Sringeri) text, Tesseract OCR of ĀnSS 12 (1889) and Chandra OCR of Works of Sri Sankaracharya vol. 6 (Vani Vilas 1910); 506 further divergences listed, unchanged",
+      "edition_used": "Ten Principal Upaniṣads with Śaṅkarabhāṣya (Works of Śaṅkarācārya in original Sanskrit, vol. 1), Delhi: Motilal Banarsidass, 1964 (reprint 2007), vol. 1."
     },
     "text_status": "etext",
     "tags": [
@@ -46,6 +55,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

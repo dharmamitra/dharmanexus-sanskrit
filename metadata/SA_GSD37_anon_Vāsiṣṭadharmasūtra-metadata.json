@@ -12,9 +12,24 @@
     "titles": {
       "original": "Vāsiṣṭadharmasūtra"
     },
+    "people": [
+      {
+        "name": "Vasiṣṭha",
+        "role": "author",
+        "id": "psp:P0SA0191"
+      }
+    ],
+    "date": {
+      "not_before": -145,
+      "not_after": 126,
+      "confidence": "medium",
+      "kind": "record"
+    },
     "edition": {
       "collection": "Treatises / GSD37",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Harry Falk's e-text (Berlin 1996), TITUS version by Jost Gippert (Frankfurt, 1.6.1996). Falk notes it was not fully proofread and that a new critical edition differing considerably was near completion. Diacritics in this copy are mis-converted (e.g. 'ṭhesaurus īndogermanischer').",
+      "edition_used": "Alois Anton Führer (base edition), Harry Falk (e-text editor) (eds.), Vāsiṣṭha-Dharmaśāstra, TITUS internet edition by Harry Falk (generally reproduces the reading of Führer's edition), TITUS (Thesaurus Indogermanischer Text- und Sprachmaterialien), Indica-Vedica, Berlin / Frankfurt a. M.: TITUS, 1996 (TITUS version 1.6.1996; last line dated Frankfurt, 19.8.97)."
     },
     "text_status": "etext",
     "tags": [
@@ -23,6 +38,7 @@
       "tradition:vedic"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

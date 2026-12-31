@@ -31,9 +31,20 @@
         "id": "bdrc:P0SA0648"
       }
     ],
+    "date": {
+      "not_before": 1039,
+      "not_after": 1156,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1096 CE",
+        "interval_95": "1039 CE – 1156 CE"
+      }
+    },
     "edition": {
       "collection": "Treatises / GS24",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "edition_used": "Bruno Liebich (ed.), Kṣīrataraṅgiṇī. Kṣīrasvāmin's Kommentar zu Pāṇini's Dhātupāṭha, Indische Forschungen 8/9, Breslau: M. & H. Marcus, 1930."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +54,7 @@
       "tradition:secular"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }

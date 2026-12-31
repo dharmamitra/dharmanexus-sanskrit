@@ -30,9 +30,21 @@
         "id": "bdrc:P0SA0641"
       }
     ],
+    "date": {
+      "not_before": 1022,
+      "not_after": 1120,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1071 CE",
+        "interval_95": "1022 CE – 1120 CE"
+      }
+    },
     "edition": {
       "collection": "Rellit / GR12",
-      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)",
+      "e_text": "Converted from a word-processor document: it keeps Word index fields (XE \"[cf. PVin II 37,15 ~ PVSV 23,26]\", INDEX \\e) and German-language source notes (e.g. 'Derselbe Text findet sich in Vyom I 105,22–106,16', '{zur folgenden Stelle cf. TSP 52,16ff}'). The person who prepared it is not named.",
+      "edition_used": "Sukhlāl Saṅghavī, Becardās Dośī (eds.), Ācārya-śrī-Siddhasena-Divākara-praṇītaṃ Sammatitarkaprakaraṇam ... śrīmad-Abhayadevasūri-nirmitayā Tattvabodhavidhāyinyā vyākhyayā vibhūṣitam, Gujarāt Purātattvamandira Granthāvalī, Ahmedabad: Gujarāt Purātattvamandira, 1924–1931 (5 parts; repr. Kyoto: Rinsen, 1984, Rinsen Buddhist Text Series 6)."
     },
     "text_status": "etext",
     "tags": [
@@ -43,6 +55,7 @@
       "tradition:jain"
     ],
     "provenance": {
+      "edition.edition_used": "LLM research with cited evidence (e-text, parallels, research literature), spot-checked",
       "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
     }
   }
