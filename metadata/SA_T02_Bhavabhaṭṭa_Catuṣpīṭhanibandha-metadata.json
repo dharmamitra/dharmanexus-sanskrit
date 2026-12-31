@@ -16,5 +16,49 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Catuṣpīṭhanibandha",
+      "aka": [
+        "Catuṣpīṭhadīpikā",
+        "Catuṣpīṭhatantranibandha"
+      ]
+    },
+    "people": [
+      {
+        "name": "Bhavabhaṭṭa",
+        "role": "author",
+        "id": "bdrc:P4CZ10526"
+      }
+    ],
+    "date": {
+      "not_before": 893,
+      "not_after": 1036,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "962 CE",
+        "interval_95": "893 CE – 1036 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Critical and working edition based on Oxford DPhil thesis (2012, vol. 2) and manuscript collations."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,42 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3787",
+    "titles": {
+      "original": "Abhisamayālaṃkāravṛtti (abhisamaya 1)"
+    },
+    "people": [
+      {
+        "name": "Ārya Vimuktisena",
+        "role": "author",
+        "id": "bdrc:P4CZ15637"
+      }
+    ],
+    "date": {
+      "not_before": 450,
+      "not_after": 600,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T03 (Prajñāpāramitā)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The editor's paragraph headings (in Italian), the references to manuscript and Tibetan folios, note numbers and notes are omitted; the editor's integrations in angle brackets are kept without brackets. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Corrado Pensa, *L'Abhisamayālaṃkāravṛtti di Ārya-Vimuktisena: Primo Abhisamaya. Testo e note critiche*, Serie Orientale Roma 37, Roma: Istituto Italiano per il Medio ed Estremo Oriente, 1967."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:madhyamaka",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

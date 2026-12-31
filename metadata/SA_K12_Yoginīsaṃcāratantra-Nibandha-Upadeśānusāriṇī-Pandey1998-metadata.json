@@ -24,5 +24,43 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Yoginīsaṃcāratantra with Nibandha and Upadeśānusāriṇī"
+    },
+    "people": [
+      {
+        "name": "Tathāgatarakṣita",
+        "role": "author",
+        "id": "bdrc:P00KG02663"
+      },
+      {
+        "name": "Alakakalaśa",
+        "role": "author",
+        "id": "bdrc:P0SA0620"
+      }
+    ],
+    "date": {
+      "not_before": 850,
+      "not_after": 1200,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Scriptures / K12 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. Root text and both commentaries are given in the printed sequence (each verse group followed by the Nibandha and the Upadeśānusāriṇī). Variant readings, note numbers, the editor's headings, the Hindi introduction, the appendix, the Tibetan text and the indices are omitted; the editor's corrections in round brackets and additions in square brackets are kept as printed. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Janardan Shastri Pandey (ed.), *Yoginīsañcāratantram with Nibandha of Tathāgatarakṣita and Upadeśānusāriṇīvyākhyā of Alakakalaśa*, Rare Buddhist Texts Series 21, Sarnath, Varanasi: Central Institute of Higher Tibetan Studies, 1998."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

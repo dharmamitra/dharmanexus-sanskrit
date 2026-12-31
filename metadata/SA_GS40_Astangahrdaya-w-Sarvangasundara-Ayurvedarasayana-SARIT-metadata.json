@@ -31,5 +31,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Aṣṭāṅgahṛdaya with Sarvāṅgasundarā and Āyurvedarasāyana"
+    },
+    "people": [
+      {
+        "name": "Vāgbhaṭa",
+        "role": "author",
+        "id": "bdrc:P6951"
+      },
+      {
+        "name": "Aruṇadatta",
+        "role": "author",
+        "id": "bdrc:P0SA0670"
+      },
+      {
+        "name": "Hemādri",
+        "role": "author",
+        "id": "bdrc:P0SA0038"
+      }
+    ],
+    "date": {
+      "not_before": 669,
+      "not_after": 1007,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Treatises / GS40 (GS40 Ayurveda, alchemy (Śāstra 7))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`arunadatta-sarvangasundara.xml`): created by researchers at the AVP Research Foundation, Coimbatore, 2013. CC BY-SA 3.0.",
+      "edition_used": "Anant Moreśvar Kuṃṭe, Kṛṣṇaśāstrī Navare and Hariśāstrī Parāḍkar (eds.), Aṣṭāṅgahṛdayam with the Sarvāṅgasundarā of Aruṇadatta and the Āyurvedarasāyana of Hemādri, Varanasi: Chaukhambha Orientalia, 2002 (Jaikrishnadas Ayurveda Series 52); first published Bombay: Nirṇaya Sāgara Press, 1939."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:hindu",
+      "tradition:indian-buddhist",
+      "tradition:secular",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

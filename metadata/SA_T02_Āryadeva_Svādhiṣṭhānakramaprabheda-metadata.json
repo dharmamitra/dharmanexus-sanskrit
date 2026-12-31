@@ -16,5 +16,50 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1805",
+    "titles": {
+      "original": "Svādhiṣṭhānakramaprabheda",
+      "aka": [
+        "Svādhiṣṭhānaprabheda",
+        "bDag byin gyis brlab pa'i rim pa rab tu dbye ba"
+      ]
+    },
+    "people": [
+      {
+        "name": "Āryadeva",
+        "role": "author",
+        "id": "bdrc:P0SA0032"
+      }
+    ],
+    "date": {
+      "not_before": 745,
+      "not_after": 920,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "832 CE",
+        "interval_95": "745 CE – 920 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "'s working collation of Janardan Pandey's editio princeps ('Svādhiṣṭhānakramaprabhedaḥ', Dhīḥ: Durlabha Bauddha Grantha Śodha Patrikā 10, 1990, pp. 20–24, based on National Archives Kathmandu MS 3/366) with Tokyo University Library MS 517."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

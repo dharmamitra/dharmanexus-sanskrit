@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Kriyāsamuccaya (Svastyayana section)",
+      "aka": [
+        "Kriyāsamuccaya",
+        "Kriyāsamuccaye Svastyayanavidhiḥ",
+        "Bya ba bsdus pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1191,
+      "not_after": 1309,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1249 CE",
+        "interval_95": "1191 CE – 1309 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and collation based on Kaiser Library (Kathmandu) MS no. 110, supplemented from Lokesh Chandra's facsimile edition (Kriyāsamuccaya, Śata-Piṭaka Series 237, New Delhi, 1977), collated with Derge Tanjur D 3305."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

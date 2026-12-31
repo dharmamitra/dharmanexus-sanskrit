@@ -24,5 +24,53 @@
       "attribution": "secure"
     }
   ],
-  "source": "Bagchi"
+  "source": "Bagchi",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Dohākoṣa with Mekhalāṭīkā",
+      "aka": [
+        "Kāṇhapādadohākoṣa",
+        "Kāṇhasya Dohākoṣaḥ",
+        "Dohākoṣamekhalāṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Kāṇha",
+        "role": "author",
+        "id": "bdrc:P3299"
+      }
+    ],
+    "date": {
+      "not_before": 889,
+      "not_after": 1060,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "976 CE",
+        "interval_95": "889 CE – 1060 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Prabodh Chandra Bagchi (ed.), Dohākoṣa: Apabhraṃśa Texts of the Sahajayāna School, Part I: Text and Commentaries. Calcutta Sanskrit Series, no. 25-C. Calcutta: Metropolitan Printing & Publishing House, 1938, pp. 149ff."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:song",
+      "school:mahamudra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

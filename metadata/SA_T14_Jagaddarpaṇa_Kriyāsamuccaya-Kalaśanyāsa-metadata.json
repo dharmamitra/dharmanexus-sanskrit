@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3305",
+    "titles": {
+      "original": "Kriyāsamuccaya (Kalaśanyāsa section)",
+      "aka": [
+        "Vajrācāryakriyāsamuccaya",
+        "Kalaśanyāsavidhi",
+        "Bya ba bsdus pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1193,
+      "not_after": 1308,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1250 CE",
+        "interval_95": "1193 CE – 1308 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working edition / critical transcription, based on Kathmandu manuscripts: Kaiser Library no. 110, supplemented by NAK 4-123 (NGMPP B 31/5, fols. 103v–104v) and parallel readings from Abhayākaragupta's Vajrāvalī, alongside the Tibetan translation from the Derge Tengyur (D 3305, fols. 112b7–113b2)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

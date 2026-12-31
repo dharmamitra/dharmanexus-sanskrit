@@ -24,5 +24,48 @@
       "attribution": "secure"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Kāvyalakṣaṇa with Ratnaśrī",
+      "aka": [
+        "Kāvyādarśa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Daṇḍin",
+        "role": "author",
+        "id": "bdrc:P5787"
+      },
+      {
+        "name": "Ratnaśrījñāna",
+        "role": "author",
+        "id": "bdrc:P0SA0668"
+      }
+    ],
+    "date": {
+      "not_before": 641,
+      "not_after": 739,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Poetry / GK16 (GK16 Alaṃkāra (Poetry 1))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`ratnasritika-dn.xml`): data entry by SWIFT Information Technologies, Mumbai; prepared for SARIT by Andrew Ollett. CC BY-SA 3.0.",
+      "edition_used": "Anantalal Thakur and Upendra Jha (eds.), Kāvyalakṣaṇa of Daṇḍin (also known as Kāvyādarśa) with Commentary Called Ratnaśrī of Ratnaśrījñāna, Darbhanga: Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1957."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:hindu",
+      "tradition:secular"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

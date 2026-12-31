@@ -31,5 +31,53 @@
       "attribution": "secure"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Daśarūpaka with Avaloka and Laghuṭīkā",
+      "aka": [
+        "Daśarūpa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Dhanañjaya",
+        "role": "author",
+        "id": "bdrc:P0AT0156"
+      },
+      {
+        "name": "Dhanika",
+        "role": "author",
+        "id": "bdrc:P0SA0673"
+      },
+      {
+        "name": "Bhaṭṭanṛsiṃha",
+        "role": "author",
+        "id": "bdrc:P0SA0671"
+      }
+    ],
+    "date": {
+      "not_before": 935,
+      "not_after": 1032,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Poetry / GK18 (GK18 Nāṭya (Poetry 1))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`dasarupaka.xml`): data entry by SWIFT Information Technologies, Mumbai; prepared for SARIT by Andrew Ollett and Dheepa Sundaram, 2015–2018. CC BY-SA 4.0.",
+      "edition_used": "T. Venkatacharya (ed.), The Daśarūpaka of Dhanaṃjaya with the Commentary Avaloka by Dhanika and the Sub-Commentary Laghuṭīkā by Bhaṭṭanṛsiṃha, Adyar: The Adyar Library and Research Centre, 1969."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:hindu",
+      "tradition:secular"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

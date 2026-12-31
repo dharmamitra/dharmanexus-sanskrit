@@ -17,5 +17,50 @@
       "attribution": "disputed"
     }
   ],
-  "source": "Hahn 1987"
+  "source": "Hahn 1987",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Buddhabhaṭṭārakasya daṇḍakavṛttena stotram",
+      "aka": [
+        "Buddhabhaṭṭārakadaṇḍakastotra",
+        "Buddhabhaṭṭārakastotra",
+        "Sangs rgyas rje btsun la gtsug lag gi dbyangs kyis bstod pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Nāgārjuna",
+        "role": "author",
+        "id": "bdrc:P4954"
+      }
+    ],
+    "date": {
+      "not_before": 351,
+      "not_after": 1469,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "896 CE",
+        "interval_95": "351 CE – 1469 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Michael Hahn, edition of the Buddhabhaṭṭārakastotra (1987), revised 2014."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

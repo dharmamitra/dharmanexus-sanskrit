@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3305",
+    "titles": {
+      "original": "Kriyāsamuccaya (Bhūmiparigrahavidhi)",
+      "aka": [
+        "Vajrācāryakriyāsamuccaya",
+        "Bhūmiparigrahavidhi"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1190,
+      "not_after": 1309,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1250 CE",
+        "interval_95": "1190 CE – 1309 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription / edition based primarily on Kathmandu Kaiser Library MS 110, with lacunae supplied from Lokesh Chandra's facsimile edition of the Kriyāsamuccaya (Śata-Piṭaka Series 237, 1977), collated with the Tibetan translation (Degé Tengyur D 3305)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

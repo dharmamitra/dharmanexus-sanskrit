@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Abhidharmasamuccayakārikā (chapter 1: Āyatanasamuccaya)",
+      "aka": [
+        "Āyatanasamuccaya",
+        "Abhidharmasamuccaya"
+      ]
+    },
+    "people": [
+      {
+        "name": "Saṅghatrāta",
+        "role": "author",
+        "id": "bdrc:P0SA0074"
+      }
+    ],
+    "date": {
+      "not_before": -66,
+      "not_after": 1078,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "504 CE",
+        "interval_95": "66 BCE – 1078 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T07",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Francesco Sferra (ed.), 2020. Based on Sanskrit manuscript materials."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "school:vaibhasika",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

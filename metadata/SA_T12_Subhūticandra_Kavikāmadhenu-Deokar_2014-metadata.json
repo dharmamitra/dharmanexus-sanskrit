@@ -24,5 +24,44 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Amarakośa with Kavikāmadhenu (1.1.1–1.4.8)"
+    },
+    "people": [
+      {
+        "name": "Amarasiṃha",
+        "role": "author",
+        "id": "bdrc:P7413"
+      },
+      {
+        "name": "Subhūticandra",
+        "role": "author",
+        "id": "bdrc:P0AT0374"
+      }
+    ],
+    "date": {
+      "not_before": 1050,
+      "not_after": 1173,
+      "confidence": "medium",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T12 (Śabdavidyā)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The opening of the commentary on AK 1.1.1, which is lost in Sanskrit and given by the editor in English translation from the Tibetan, is omitted; the Sanskrit begins in the commentary on 1.1.1. The editor's lemma headings, the verse numbers, the numbers of the cited grammatical rules, the manuscript folio references, the apparatus and notes, the introduction, the Tibetan text and the indices are omitted. The Amarakośa verses are printed by the editor in square brackets before the commentary on them. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Lata Mahesh Deokar (ed.), *Subhūticandra's Kavikāmadhenu Commentary on the Amarakośa 1.1.1–1.4.8, together with Si tu Paṇ chen's Tibetan Translation*, Marburg: Indica et Tibetica Verlag, 2014."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:indian-buddhist",
+      "tradition:secular",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

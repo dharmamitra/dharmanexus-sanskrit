@@ -17,5 +17,40 @@
       "attribution": "traditional"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mahābhārata, Sastri-Vavilla edition (book 2: Sabhāparvan)"
+    },
+    "people": [
+      {
+        "name": "Vyāsa",
+        "role": "author",
+        "id": "bdrc:P0SA0012"
+      }
+    ],
+    "date": {
+      "not_before": -274,
+      "not_after": 135,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Epic / GE07 (GE07 Mahābhārata (Epic 1))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "MAHE-DPRC Mahābhārata Digital Concordance, Sastri-Vavilla (SV) re-proofed e-recension, Srinivasa Kumar N. Acharya and the research project members of the Dvaita Philosophy Resource Centre, Manipal Academy of Higher Education, 2016–2022 (from the dvaipayana.net transcription by A. Harindranath); TEI in SARIT (`mahabharata_digital_concordance-sastri-vavilla.xml`). CC BY-SA 4.0.",
+      "edition_used": "P. P. S. Sastri (ed.), The Mahābhārata (Southern Recension), Madras: V. Ramaswamy Sastrulu & Sons, 1931–1933 (the ‘Sastri-Vavilla’ edition)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:epic-purana",
+      "tradition:hindu",
+      "tradition:vedic"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

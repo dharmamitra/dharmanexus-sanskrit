@@ -17,5 +17,45 @@
       "attribution": "pseudepigraphic"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tridaṇḍamālā (verses 17.1.5–30 on śīla)"
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 97,
+      "not_after": 1011,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "498 CE",
+        "interval_95": "97 CE – 1011 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Kazunobu Matsuda (松田和信), 'Daichidoron ni okeru Ashuvagōsha: Kairon ni umekomareta Shōgongyōron' 大智度論におけるアシュヴァゴーシャ：戒論に埋め込まれた荘厳経論 [Lost Stanzas on Śīla in Aśvaghoṣa's Sūtrālaṃkāra Quoted in the *Mahāprajñāpāramitopadeśa Translated by Kumārajīva], Indogaku Bukkyōgaku Kenkyū 70.1 (2021), pp. 462–454 (DOI 10.4259/ibk.70.1_462); based on the sPos khang Tridaṇḍamālā manuscript (Tucci photographs)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

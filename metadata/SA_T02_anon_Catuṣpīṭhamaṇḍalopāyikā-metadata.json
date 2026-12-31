@@ -16,5 +16,49 @@
       "role": "author",
       "attribution": "traditional"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1613",
+    "titles": {
+      "original": "Catuṣpīṭhamaṇḍalopāyikā",
+      "aka": [
+        "Sarvayoganṛtyageyapūjāvidhivistaramaṇḍalopāyikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Caryāvratin",
+        "role": "author",
+        "id": "bdrc:P0SA0627"
+      }
+    ],
+    "date": {
+      "not_before": 572,
+      "not_after": 1425,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1006 CE",
+        "interval_95": "572 CE – 1425 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "'Catuṣpīṭhamaṇḍalopāyikā - Draft Edition -', unpublished critical draft edition based on manuscripts A, B, C, D, T (Balliol College, Oxford)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

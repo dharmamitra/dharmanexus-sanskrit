@@ -17,5 +17,48 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mahāsaṃvartanīkathā (chapters 1–2)",
+      "aka": [
+        "Vivartasaṃvartakathā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Sarvarakṣita",
+        "role": "author",
+        "id": "bdrc:P0SA0075"
+      }
+    ],
+    "date": {
+      "not_before": 1087,
+      "not_after": 1206,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1145 CE",
+        "interval_95": "1087 CE – 1206 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Okano, Kiyoshi. 2013. Sarvarakṣitas Mahāsaṃvartanīkathā: Ein Sanskrit-Kāvya über die buddhistische Kosmologie. Sendai: Tohoku University (Indological Studies, 3)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

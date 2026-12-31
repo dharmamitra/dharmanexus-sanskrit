@@ -16,5 +16,49 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mitapadāpañjikā (on Catuṣpīṭhatantra 1.1–3.4; with lacunae)",
+      "aka": [
+        "Mitapadā",
+        "Catuṣpīṭhatantramitapadāpañjikā",
+        "Catuṣpīṭhapañjikā Mitapadā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Durjayacandra",
+        "role": "author",
+        "id": "bdrc:P3287"
+      }
+    ],
+    "date": {
+      "not_before": 965,
+      "not_after": 1061,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1012 CE",
+        "interval_95": "965 CE – 1061 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Formatted diplomatic edition (unpublished; LaTeX/ledmac) of the codex unicus Kathmandu, National Archives, MS 3-336 = NGMPP B 23/14, palm-leaf, copied by the bhikṣu Suvarṇabhadra of Southern Patan in NS 261 (1 April 1141 CE) under Narendradeva. The Tucci paper apograph (Sferra/Saccone images) is a copy of it and adds no text."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

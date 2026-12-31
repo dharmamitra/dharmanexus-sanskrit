@@ -16,5 +16,52 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1351",
+    "titles": {
+      "original": "Sekoddeśaṭīkā",
+      "aka": [
+        "Sekoddeśaṭīkā of Nāḍapāda",
+        "Paramārthasaṃgraha nāma Sekoddeśaṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Nāropā",
+        "role": "author",
+        "id": "bdrc:P3085"
+      }
+    ],
+    "date": {
+      "not_before": 976,
+      "not_after": 1074,
+      "confidence": "high",
+      "kind": "record",
+      "estimate": {
+        "median": "1025 CE",
+        "interval_95": "976 CE – 1074 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra OCR / input based on Gaekwad's Oriental Series vol. 90.",
+      "edition_used": "Mario E. Carelli (ed.), Sekoddeśaṭīkā of Nāḍapāda (Nāropā), Being a Commentary of the Sekoddeśa Section of the Kālacakra Tantra, Gaekwad's Oriental Series no. 90, Baroda: Oriental Institute, 1941."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

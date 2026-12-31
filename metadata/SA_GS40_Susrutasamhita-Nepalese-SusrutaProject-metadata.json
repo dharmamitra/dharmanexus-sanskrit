@@ -17,5 +17,38 @@
       "attribution": "traditional"
     }
   ],
-  "source": "Suśruta Project"
+  "source": "Suśruta Project",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Suśrutasaṃhitā (Nepalese version)"
+    },
+    "people": [
+      {
+        "name": "Suśruta",
+        "role": "author",
+        "id": "bdrc:P0SA0207"
+      }
+    ],
+    "date": {
+      "not_before": 199,
+      "not_after": 598,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Treatises / GS40 (GS40 Ayurveda, alchemy (Śāstra 7))",
+      "source": "The Suśruta Project (Dominik Wujastyk et al.), provisional edition on Saktumiva",
+      "link": "https://github.com/sushrutaproject1/Sushrutasamhita_Saktumiva1",
+      "e_text": "TEI XML of the Suśruta Project repository (sushrutaproject1/Sushrutasamhita_Saktumiva1). One segment per edition paragraph or verse (`folio` = the edition's paragraph id, e.g. SS.1.14.3); long paragraphs split at daṇḍas. Apparatus, editorial notes and the cross-references to the 1938 vulgate are not included.",
+      "edition_used": "The Suśruta Project, The Nepalese Version of the Suśrutasaṃhitā: provisional edition based on the Nepalese manuscripts K (Kathmandu, Kaiser Library 699), N (National Archives Kathmandu 1-1079) and H (National Archives Kathmandu 5-333), ed. Dominik Wujastyk and collaborators, 2020–2025 (saktumiva.org, TEI files `provisional-edition_*.txt`). CC BY-SA 3.0."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:secular"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

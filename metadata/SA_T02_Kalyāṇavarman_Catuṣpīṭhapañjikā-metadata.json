@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1608",
+    "titles": {
+      "original": "Catuṣpīṭhapañjikā",
+      "aka": [
+        "Catuṣpīṭhāloka",
+        "Gūḍhagranthivibodhanī",
+        "Gdan bzhi pa'i dka' 'grel"
+      ]
+    },
+    "people": [
+      {
+        "name": "Kalyāṇavarman",
+        "role": "author",
+        "id": "bdrc:P4CZ15174"
+      }
+    ],
+    "date": {
+      "not_before": 867,
+      "not_after": 1002,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "939 CE",
+        "interval_95": "867 CE – 1002 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Kalyāṇavarman's Catuṣpīṭhapañjikā: Formatted Diplomatic Edition, edited from codex unicus NAK 3-360 (NGMPP B 30/37) (unpublished e-text, Dharmamitra corpus, 2026)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

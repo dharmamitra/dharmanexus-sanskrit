@@ -17,5 +17,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "Finot 1934"
+  "source": "Finot 1934",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Śmaśānavidhi",
+      "aka": [
+        "Aṣṭaśmaśānavidhi"
+      ]
+    },
+    "people": [
+      {
+        "name": "Lūyīpāda",
+        "role": "author",
+        "id": "bdrc:P8891"
+      }
+    ],
+    "date": {
+      "not_before": 827,
+      "not_after": 925,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "876 CE",
+        "interval_95": "827 CE – 925 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Louis Finot, 'Manuscrits sanskrits de sādhana’s retrouvés en Chine', Journal Asiatique 225 (1934), pp. 1–86 (text at pp. 49–51)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

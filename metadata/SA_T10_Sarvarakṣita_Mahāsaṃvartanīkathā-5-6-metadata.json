@@ -17,5 +17,45 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mahāsaṃvartanīkathā (chapters 4.3–6)"
+    },
+    "people": [
+      {
+        "name": "Sarvarakṣita",
+        "role": "author",
+        "id": "bdrc:P0SA0075"
+      }
+    ],
+    "date": {
+      "not_before": 1085,
+      "not_after": 1201,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1144 CE",
+        "interval_95": "1085 CE – 1201 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Okano, Kiyoshi. 2015. Sarvarakṣitas Mahāsaṃvartanīkathā: Ein Sanskrit-Kāvya über die buddhistische Kosmologie. Tokyo: Sankibo Busshorin."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

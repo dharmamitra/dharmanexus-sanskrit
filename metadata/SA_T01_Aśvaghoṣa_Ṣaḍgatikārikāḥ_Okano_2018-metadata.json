@@ -17,5 +17,52 @@
       "attribution": "pseudepigraphic"
     }
   ],
-  "source": "Okano 2018"
+  "source": "Okano 2018",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4179",
+    "titles": {
+      "original": "Ṣaḍgatikārikā",
+      "aka": [
+        "Ṣaḍgatikārikāḥ",
+        "Ṣaḍgatidīpikā",
+        "Rgyud drug gi tshigs su bcad pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 42,
+      "not_after": 397,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "320 CE",
+        "interval_95": "42 CE – 397 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Kiyoshi Okano, edition of the Ṣaḍgatikārikā in his research on the Saddharmasmṛtyupasthānasūtra (2018)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

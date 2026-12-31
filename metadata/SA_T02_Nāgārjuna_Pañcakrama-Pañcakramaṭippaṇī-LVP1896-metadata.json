@@ -24,5 +24,43 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Pañcakrama with Parahitarakṣita's Pañcakramaṭippaṇī"
+    },
+    "people": [
+      {
+        "name": "Nāgārjuna",
+        "role": "author",
+        "id": "bdrc:P0SA0030"
+      },
+      {
+        "name": "Parahitarakṣita",
+        "role": "author",
+        "id": "bdrc:P0SA0623"
+      }
+    ],
+    "date": {
+      "not_before": 790,
+      "not_after": 1160,
+      "confidence": "medium",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The French preface, the list of corrections and the notes and variant readings of the manuscripts (pp. 50–56) are omitted, as are the footnotes and the folio references of the manuscript. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Louis de La Vallée Poussin (ed.), *Études et textes tantriques: Pañcakrama*, Recueil de travaux publiés par la Faculté de philosophie et lettres de l'Université de Gand 16, Gand: H. Engelcke / Louvain: J.-B. Istas, 1896, pp. 1–49."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

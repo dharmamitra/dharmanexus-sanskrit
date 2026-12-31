@@ -17,5 +17,42 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4227",
+    "titles": {
+      "original": "Pramāṇaviniścayaṭīkā (chapter 3)"
+    },
+    "people": [
+      {
+        "name": "Dharmottara",
+        "role": "author",
+        "id": "bdrc:P9950"
+      }
+    ],
+    "date": {
+      "not_before": 740,
+      "not_after": 800,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T11 (Pramāṇa)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Apparatus, testimonia, notes, running heads, line numbers and marginal references are omitted. Sigla are resolved as follows: akṣaras deleted in the manuscript ({ }, {{ }}, {{{ }}}) are omitted; insertions (< >, << >>) and unclear akṣaras (( )) are given without brackets; illegible akṣaras as '...'; virāma signs, string holes, gap-filling signs, kākapadas, the editors' marginal column and the references to the Tibetan translation are omitted; stylized final t is t. The edition breaks words at the manuscript's line ends without marking whether a word continues; such breaks were joined or kept apart by word frequency in the Sanskrit corpus, so a few joins may be wrong. Glosses are not included. The folio field gives the manuscript folio. Readings, apparatus and testimonia are only in the printed edition.",
+      "edition_used": "Pascale Hugon, in collaboration with Takashi Iwata and Toshikazu Watanabe, *Dharmottara's Pramāṇaviniścayaṭīkā Chapter 3: Diplomatic Edition*, Sanskrit Texts from the Tibetan Autonomous Region 21, Beijing / Vienna: China Tibetology Publishing House / Austrian Academy of Sciences Press, 2020."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:pramana",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

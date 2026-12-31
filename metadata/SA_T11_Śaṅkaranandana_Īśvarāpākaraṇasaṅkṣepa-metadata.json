@@ -17,5 +17,38 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Īśvarāpākaraṇasaṅkṣepa"
+    },
+    "people": [
+      {
+        "name": "Śaṅkaranandana",
+        "role": "author",
+        "id": "bdrc:P9952"
+      }
+    ],
+    "date": {
+      "not_before": 940,
+      "not_after": 1020,
+      "confidence": "medium",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T11 (Pramāṇa)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The apparatus, the marginal references to the manuscript lines, the German section headings and the verse numbers are omitted; the editor's full stops are given as daṇḍas. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Helmut Krasser (ed.), *Śaṅkaranandanas Īśvarāpākaraṇasaṅkṣepa mit einem anonymen Kommentar und weiteren Materialien zur buddhistischen Gottespolemik, Teil 1: Texte*, Sitzungsberichte der philosophisch-historischen Klasse 689, Vienna: Verlag der Österreichischen Akademie der Wissenschaften, 2002, pp. 1–7."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

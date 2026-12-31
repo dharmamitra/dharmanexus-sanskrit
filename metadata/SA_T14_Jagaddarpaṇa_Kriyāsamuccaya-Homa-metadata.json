@@ -17,5 +17,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Kriyāsamuccaya (homa section)",
+      "aka": [
+        "Ācāryakriyāsamuccaya",
+        "Homavidhi"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1177,
+      "not_after": 1275,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1225 CE",
+        "interval_95": "1177 CE – 1275 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished critical transcription, based on Kaiser Library MS 110 (Kathmandu) collated with the Tibetan translation from the Degé Tengyur (D 3305, rgyud, tsi, fols. 208b3–215b1)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

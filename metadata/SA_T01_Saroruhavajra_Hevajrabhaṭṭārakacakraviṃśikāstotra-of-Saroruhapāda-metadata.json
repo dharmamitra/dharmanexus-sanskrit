@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1225",
+    "titles": {
+      "original": "Hevajrabhaṭṭārakacakraviṃśikāstotra",
+      "aka": [
+        "Hevajrabhaṭṭārakasya Cakraviṃśikāstotra",
+        "Hevajracakraviṃśikāstotra",
+        "Kye'i rdo rje rje btsun gyi 'khor lo'i bstod pa nyi shu pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Saroruhavajra",
+        "role": "author",
+        "id": "bdrc:P8335"
+      }
+    ],
+    "date": {
+      "not_before": 844,
+      "not_after": 959,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "900 CE",
+        "interval_95": "844 CE – 959 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working edition and transcription, based primarily on the Ṅor codex (NSUG Xc 14/39, HSS §34) and collated against Tibetan translations."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

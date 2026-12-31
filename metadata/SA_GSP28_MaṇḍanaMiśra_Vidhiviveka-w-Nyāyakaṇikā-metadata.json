@@ -25,5 +25,41 @@
     }
   ],
   "source": "Source: SARIT, vidhiviveka-and-nyayakanika.xml (TEI; data entry Aurorachana, Auroville; prepared by Liudmila Olalde; SARIT/DFG-NEH ), CC BY-SA .",
-  "notes": "Contains DharmaNexus SA_GSP33_vidhivi (lib_in_dn 0.17, dn_in_lib 1) | DN has the Vidhiviveka alone; the Goswami edition file adds the Nyāyakaṇikā, which DN lacks."
+  "notes": "Contains DharmaNexus SA_GSP33_vidhivi (lib_in_dn 0.17, dn_in_lib 1) | DN has the Vidhiviveka alone; the Goswami edition file adds the Nyāyakaṇikā, which DN lacks.",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Vidhiviveka with Nyāyakaṇikā"
+    },
+    "people": [
+      {
+        "name": "Maṇḍanamiśra",
+        "role": "author",
+        "id": "bdrc:P0AT0232"
+      },
+      {
+        "name": "Vācaspati Miśra",
+        "role": "author",
+        "id": "bdrc:P0AT0236"
+      }
+    ],
+    "date": {
+      "kind": "author lifetime"
+    },
+    "edition": {
+      "collection": "Treatises / GSP28",
+      "source": "Kengo Harimoto's e-text library (Etexts_202610)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:debate",
+      "genre:sastra",
+      "school:mimamsa",
+      "tradition:hindu"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

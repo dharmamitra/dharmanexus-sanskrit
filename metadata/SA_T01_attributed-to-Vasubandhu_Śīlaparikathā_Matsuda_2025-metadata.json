@@ -17,5 +17,51 @@
       "attribution": "traditional"
     }
   ],
-  "source": "Matsuda 2025"
+  "source": "Matsuda 2025",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4164",
+    "titles": {
+      "original": "Śīlaparikathā",
+      "aka": [
+        "Tshul khrims kyi gtam"
+      ]
+    },
+    "people": [
+      {
+        "name": "Vasubandhu",
+        "role": "author",
+        "id": "bdrc:P6119"
+      }
+    ],
+    "date": {
+      "not_before": 370,
+      "not_after": 1031,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "723 CE",
+        "interval_95": "370 CE – 1031 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Kazunobu Matsuda et al., 2025 (forthcoming/published Sanskrit text identification/edition from manuscript or anthology sources; see verse concordances to 'TDM'); transcribed/."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:letter",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

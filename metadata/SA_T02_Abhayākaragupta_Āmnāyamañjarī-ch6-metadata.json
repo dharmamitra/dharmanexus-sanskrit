@@ -17,5 +17,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Āmnāyamañjarī (chapter 6)",
+      "aka": [
+        "Śrīsaṃpuṭatantrarājaṭīkāmnāyamañjarī",
+        "Saṃpuṭatantrapañjikāmnāyamañjarī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1050,
+      "not_after": 1148,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1099 CE",
+        "interval_95": "1050 CE – 1148 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished transcription based on the facsimile of the Sanskrit manuscript of the Āmnāyamañjarī."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1305",
+    "titles": {
+      "original": "Amṛtaprabhāsādhanopāyikā",
+      "aka": [
+        "Amṛtaprabhā nāma sādhanopāyikā",
+        "Amṛtaprabhā",
+        "Nairātmyāsādhana"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ḍombīheruka",
+        "role": "author",
+        "id": "bdrc:P3292"
+      }
+    ],
+    "date": {
+      "not_before": 742,
+      "not_after": 862,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "803 CE",
+        "interval_95": "742 CE – 862 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Manuscript transcription of MS Matsunaga 307 IV collated with the printed edition by Benoytosh Bhattacharyya (ed.), Sādhanamālā, Vol. II, Baroda: Oriental Institute, 1928 (Gaekwad's Oriental Series, No. 41), sādhanam no. 228, pp. 443–447."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

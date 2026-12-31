@@ -17,5 +17,45 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mahāsaṃvartanīkathā (chapters 3–4)"
+    },
+    "people": [
+      {
+        "name": "Sarvarakṣita",
+        "role": "author",
+        "id": "bdrc:P0SA0075"
+      }
+    ],
+    "date": {
+      "not_before": 1084,
+      "not_after": 1201,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1143 CE",
+        "interval_95": "1084 CE – 1201 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Kiyoshi Okano, edition of chapters 3 and 4 of Sarvarakṣita's Mahāsaṃvartanīkathā, 2014."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

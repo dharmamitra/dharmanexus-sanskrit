@@ -16,5 +16,52 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1538",
+    "titles": {
+      "original": "Samvarodayānāmamaṇḍalopāyikā",
+      "aka": [
+        "Samvarodayā nāma maṇḍalopāyikā",
+        "Cakrasamvarodaya-nāma-maṇḍalavidhi",
+        "Dpal 'khor lo bde mchog 'byung ba zhes bya ba'i dkyil 'khor gyi cho ga",
+        "Svarodayāmaṇḍalopāyikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Bhūvācārya",
+        "role": "author",
+        "id": "bdrc:P3260"
+      }
+    ],
+    "date": {
+      "not_before": 977,
+      "not_after": 1075,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1027 CE",
+        "interval_95": "977 CE – 1075 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and working edition based on Tokyo University Library MS New 450 (Old 296; palm leaf, Newari script, dated Nepāla Saṃvat 174/176/178 [ca. 1054–1058 CE] under King Baladeva) with reference to the Tibetan Tanjur translation (Toh 1538)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

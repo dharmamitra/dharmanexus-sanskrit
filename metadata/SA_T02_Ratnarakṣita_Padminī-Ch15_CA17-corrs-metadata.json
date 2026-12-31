@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1420",
+    "titles": {
+      "original": "Padminī (chapter 15: Pātralakṣaṇa)",
+      "aka": [
+        "Saṃvarodayatantrapañjikā Padminī",
+        "Śrīsaṃvarodayatantrapañjikā Padminī",
+        "Padminīnāma Saṃvarodayatantrapañjikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnarakṣita",
+        "role": "author",
+        "id": "bdrc:P8265"
+      }
+    ],
+    "date": {
+      "not_before": 1141,
+      "not_after": 1258,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1199 CE",
+        "interval_95": "1141 CE – 1258 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working edition and transcription, based on Cambridge University Library MS Add. 1698 (CA17, ff. 24v6–25r3), Oriental Institute Baroda MS 13426 (ff. 43v10–44v3), and National Archives Kathmandu MS 5-203 (NGMPP reel B 113/8, pp. 105.13–107.10)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

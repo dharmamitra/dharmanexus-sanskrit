@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mahāmāyātantra with Guṇavatī",
+      "aka": [
+        "Mahāmāyātantraṭīkā Guṇavatī",
+        "Guṇavatī mahāmāyāṭīkā",
+        "Śrīmahāmāyātantra"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnākaraśānti",
+        "role": "author",
+        "id": "bdrc:P00EGS1016642"
+      }
+    ],
+    "date": {
+      "not_before": 406,
+      "not_after": 1033,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "807 CE",
+        "interval_95": "406 CE – 1033 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Scriptures / K12 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (digital text extraction from Damron 2014)",
+      "edition_used": "Ryan Damron, 'The Mahāmāyā Tantra with the Commentary Guṇavatī by Ratnākaraśānti: A Critical Edition and Translation', M.A. thesis, Department of South and Southeast Asian Studies, University of California, Berkeley, 2014."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:tantra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

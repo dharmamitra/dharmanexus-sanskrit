@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Sakurai"
+  "source": "Sakurai",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1887",
+    "titles": {
+      "original": "Saṃkṣiptābhiṣekavidhi",
+      "aka": [
+        "Saṃkṣiptābhiṣekavidhi Sāmājika",
+        "Sāmājika-Saṃkṣiptābhiṣekavidhi",
+        "Toh 1802"
+      ]
+    },
+    "people": [
+      {
+        "name": "Vāgīśvarakīrti",
+        "role": "author",
+        "id": "bdrc:P8946"
+      }
+    ],
+    "date": {
+      "not_before": 976,
+      "not_after": 1075,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1025 CE",
+        "interval_95": "976 CE – 1075 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Sakurai, Munenobu (桜井宗信). Indo mikkyō kyōri no kenkyū: Hevajratantra o chūshin to shite (インド密教教理の研究 : ヘーヴァジュラ・タントラを中心として) [A Study of Indian Esoteric Buddhist Thought: Centering on the Hevajratantra]. Kyoto: Rinsen Shoten (臨川書店), 1996, appendix edition, pp. 409–422."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

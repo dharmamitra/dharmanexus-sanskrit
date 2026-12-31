@@ -17,5 +17,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Kriyāsamuccaya (Puṣkariṇyādipratiṣṭhāvidhi section)",
+      "aka": [
+        "Kriyāsamuccaya: Puṣkariṇīvāpīkūpādipratiṣṭhāvidhi",
+        "Puṣkariṇyādipratiṣṭhāvidhi"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1189,
+      "not_after": 1309,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1250 CE",
+        "interval_95": "1189 CE – 1309 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished critical transcription/edition, based on Nepalese manuscripts (including Kaiser Library ms. 110) collated with the Tibetan translation (Degé Tanjur, D 3305, fol. 179b–181a)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

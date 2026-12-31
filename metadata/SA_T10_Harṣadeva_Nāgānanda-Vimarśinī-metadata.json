@@ -24,5 +24,44 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Nāgānanda with Vimarśinī"
+    },
+    "people": [
+      {
+        "name": "Harṣadeva",
+        "role": "author",
+        "id": "bdrc:P7374"
+      },
+      {
+        "name": "Śivarāma",
+        "role": "author",
+        "id": "bdrc:P0SA0663"
+      }
+    ],
+    "date": {
+      "not_before": 1250,
+      "not_after": 1850,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10 (Lekha)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The Prakrit speeches of the play are omitted (a few short Prakrit phrases remain where they share a line with Sanskrit); the editor's Sanskrit chāyā of them and all Sanskrit passages of the play, including speaker names and stage directions, are kept together with the commentary. The editor's preface (nivedanā), the variant readings in the footnotes and the verse index are omitted. The folio field gives the page of the printed edition. OCR by Dharmamitra. Readings and apparatus are only in the printed edition.",
+      "edition_used": "T. Gaṇapati Śāstrī (ed.), *The Nāgānanda of Śrī Harṣa Deva with the Commentary Vimarśinī of Śivarāma*, Trivandrum Sanskrit Series 59, Trivandrum: Government Press, 1917."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:indian-buddhist",
+      "tradition:secular",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

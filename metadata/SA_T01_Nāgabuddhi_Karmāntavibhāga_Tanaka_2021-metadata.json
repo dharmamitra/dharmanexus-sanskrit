@@ -17,5 +17,50 @@
       "attribution": "secure"
     }
   ],
-  "source": "Tanaka 2021"
+  "source": "Tanaka 2021",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1811",
+    "titles": {
+      "original": "Karmāntavibhāga (Sanskrit fragments and Tibetan text)",
+      "aka": [
+        "Las kyi mtha' rnam par 'byed pa",
+        "Karmāntavibhāganāma"
+      ]
+    },
+    "people": [
+      {
+        "name": "Nāgabuddhi",
+        "role": "author",
+        "id": "bdrc:P0AT0018"
+      }
+    ],
+    "date": {
+      "not_before": 737,
+      "not_after": 912,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "823 CE",
+        "interval_95": "737 CE – 912 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Tanaka, Kimiaki. 2021. Appendix II, pp. 90–91 (Sanskrit fragments of the Karmāntavibhāga from the Vajrācāryanayottama collated with Degé Tengyur D 1811); with emendations."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

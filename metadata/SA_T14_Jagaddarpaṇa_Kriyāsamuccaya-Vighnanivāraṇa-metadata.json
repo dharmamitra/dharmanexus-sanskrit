@@ -17,5 +17,50 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3305",
+    "titles": {
+      "original": "Kriyāsamuccaya (Vighnanivāraṇavidhi)",
+      "aka": [
+        "Ācāryakriyāsamuccaya"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1114,
+      "not_after": 1317,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1213 CE",
+        "interval_95": "1114 CE – 1317 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and parallel Tibetan alignment based on Kathmandu, Kaiser Library MS 110 (fol. 290r) and Derge Tanjur D 3305 (fol. 230b3–230b6). Unpublished e-text, Kolozsvár, 2025."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

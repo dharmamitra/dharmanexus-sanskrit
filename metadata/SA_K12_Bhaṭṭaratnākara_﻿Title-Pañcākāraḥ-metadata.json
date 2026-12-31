@@ -16,5 +16,46 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Pañcākāra (verses 4–14)"
+    },
+    "people": [
+      {
+        "name": "Bhaṭṭaratnākara",
+        "role": "author",
+        "id": "bdrc:P0SA0616"
+      }
+    ],
+    "date": {
+      "not_before": 273,
+      "not_after": 1396,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "829 CE",
+        "interval_95": "273 CE – 1396 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Scriptures / K12",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Bauddhalaghugranthasaṃgraha, ed. J. S. Negi, Sarnath: Central Institute of Higher Tibetan Studies, pp. 151–152; collated with manuscript NAK 1-1697 (NGMPP B 31/6, fols. 2r1–3r3)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

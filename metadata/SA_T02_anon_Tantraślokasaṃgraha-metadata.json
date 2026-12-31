@@ -16,5 +16,45 @@
       "role": "compiler",
       "attribution": "traditional"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tantraślokasaṃgraha"
+    },
+    "people": [
+      {
+        "name": "Jīvaharṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0625"
+      }
+    ],
+    "date": {
+      "not_before": 583,
+      "not_after": 1501,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1049 CE",
+        "interval_95": "583 CE – 1501 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic manuscript transcription based on London, Royal Asiatic Society, MS Hodgson 52 (paper, 13 ff., Nepālākṣara)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

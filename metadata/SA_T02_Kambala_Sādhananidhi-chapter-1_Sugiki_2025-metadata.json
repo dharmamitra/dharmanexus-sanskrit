@@ -17,5 +17,50 @@
       "attribution": "secure"
     }
   ],
-  "source": "Sugiki 2025"
+  "source": "Sugiki 2025",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1401",
+    "titles": {
+      "original": "Sādhananidhi (chapter 1)",
+      "aka": [
+        "Sādhananidhipañjikā",
+        "Śrīherukābhidhānasādhananidhi",
+        "Śrīcakrasaṃvarābhidhānasādhananidhipañjikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Kambala",
+        "role": "author",
+        "id": "bdrc:P7752"
+      }
+    ],
+    "date": {
+      "not_before": 696,
+      "not_after": 930,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "811 CE",
+        "interval_95": "696 CE – 930 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Tsunehiko Sugiki (2025), edition of chapter 1 of Kambala's Sādhananidhi."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

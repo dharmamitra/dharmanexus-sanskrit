@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Buddhacarita (canto 15)",
+      "aka": [
+        "Buddhacarita canto 15",
+        "Dharmacakrapravartana",
+        "Tridaṇḍamālā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P7612"
+      }
+    ],
+    "date": {
+      "not_before": 71,
+      "not_after": 167,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "118 CE",
+        "interval_95": "71 CE – 167 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Kazunobu Matsuda, edition of Buddhacarita Canto 15 from the Tridaṇḍamālā manuscript (2020)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

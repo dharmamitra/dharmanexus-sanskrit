@@ -16,5 +16,49 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Sāramañjarī",
+      "aka": [
+        "Caturaṅgasādhanaṭīkā Sāramañjarī",
+        "Caturaṅgasādhanavyākhyā Sāramañjarī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Samantabhadra",
+        "role": "author",
+        "id": "bdrc:P4CZ10559"
+      }
+    ],
+    "date": {
+      "not_before": 758,
+      "not_after": 1090,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "950 CE",
+        "interval_95": "758 CE – 1090 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working edition / diplomatic transcript of the 'Pāla recension' from a 45-folio palm-leaf manuscript (counterpart to Tibetan canonical translation Toh. 1869)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

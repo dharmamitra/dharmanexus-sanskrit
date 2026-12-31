@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1625",
+    "titles": {
+      "original": "Mahāmāyāpañjikā (incomplete)",
+      "aka": [
+        "Śrīmahāmāyānāmapañjikā",
+        "Śrīmahāmāyāpañjikā",
+        "Dpal sgyu ma chen mo zhes bya ba'i dka' 'grel"
+      ]
+    },
+    "people": [
+      {
+        "name": "Śrībhūṣaṇa",
+        "role": "author",
+        "id": "bdrc:P4CZ15181"
+      }
+    ],
+    "date": {
+      "not_before": 454,
+      "not_after": 1579,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1018 CE",
+        "interval_95": "454 CE – 1579 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working transcription of the palm-leaf fragment in the Tokyo University Library (TUL) Sanskrit manuscript collection (6 folios, Māgadhī/Proto-Bengali script, undated, perhaps 11th century; bundle not identified in the Matsunami catalogue), aligned with the Tibetan translation Derge Tōh. 1625. No printed edition of the Sanskrit text used."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

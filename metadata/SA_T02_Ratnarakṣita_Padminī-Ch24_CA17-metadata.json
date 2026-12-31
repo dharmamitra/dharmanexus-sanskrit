@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1420",
+    "titles": {
+      "original": "Padminī (chapter 24)",
+      "aka": [
+        "Saṃvarodayapañjikā Padminī",
+        "Padminīnāmasamvarodayapañjikā",
+        "dPal bde mchog 'byung ba'i dka' 'grel padma can"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnarakṣita",
+        "role": "author",
+        "id": "bdrc:P8265"
+      }
+    ],
+    "date": {
+      "not_before": 1143,
+      "not_after": 1255,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1199 CE",
+        "interval_95": "1143 CE – 1255 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and collation from manuscript Nagoya University Library, Takaoka Collection CA 17, fol. 39v4–10, with Tibetan canonical text (input 9 March 2025, Kolozsvár; unpublished e-text, Dharmamitra corpus)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

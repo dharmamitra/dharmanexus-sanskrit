@@ -16,5 +16,48 @@
       "role": "author",
       "attribution": "disputed"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Śrīśākyasiṃhastotra",
+      "aka": [
+        "Cūḍābhikṣuṇīkṛta-Śrīśākyasiṃhastotra"
+      ]
+    },
+    "people": [
+      {
+        "name": "Cūḍā",
+        "role": "author",
+        "id": "bdrc:P0SA0618"
+      }
+    ],
+    "date": {
+      "not_before": 348,
+      "not_after": 1460,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "890 CE",
+        "interval_95": "348 CE – 1460 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription from Nepalese manuscript BDRC I1NPL38."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

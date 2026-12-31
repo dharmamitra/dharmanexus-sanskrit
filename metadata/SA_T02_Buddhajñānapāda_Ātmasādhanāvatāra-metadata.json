@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1860",
+    "titles": {
+      "original": "Ātmasādhanāvatāra",
+      "aka": [
+        "Bdag sgrub pa la 'jug pa",
+        "Bdag grub par 'byung ba"
+      ]
+    },
+    "people": [
+      {
+        "name": "Buddhajñānapāda",
+        "role": "author",
+        "id": "bdrc:P4CZ15358"
+      }
+    ],
+    "date": {
+      "not_before": 753,
+      "not_after": 862,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "804 CE",
+        "interval_95": "753 CE – 862 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working diplomatic transcription based on an unedited Sanskrit manuscript collated with the Tibetan canonical version (Toh 1860, Degé Tengyur rgyud, di, 52b2–62a7)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "pseudepigraphic"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Vajraḍākastotradaṇḍaka",
+      "aka": [
+        "Śrīcakrasaṃvaradaṇḍakastuti",
+        "Śrīvajraḍākasya stotradaṇḍaka",
+        "Dpal rdo rje mkha' 'gro'i bstod pa rgyun chags",
+        "Bde mchog gi bstod pa rgyun chags"
+      ]
+    },
+    "people": [
+      {
+        "name": "Dharmakīrti",
+        "role": "author",
+        "id": "bdrc:P0SA0173"
+      }
+    ],
+    "date": {
+      "not_before": 406,
+      "not_after": 1513,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "962 CE",
+        "interval_95": "406 CE – 1513 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished transcription from two Cambridge University Library manuscripts: Or. 722.4 (single-folio fragment) and Add. 1697.7 (complete; Nepalese, described by Bendall 1883 as containing a stotra 'in 4 numbered sections' ending 'śrīcakrasambaradaṇḍakastuti samāpta'). It is collated with the Tibetan translation in the Derge Tanjur, Tôh. 1442, vol. WA, fols. 242r4–243v6."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,31 @@
       "attribution": "pseudepigraphic"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Vajrasūcī"
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 500,
+      "not_after": 1000,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T11 (Pramāṇa)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The note numbers, the editor's notes with parallel passages (pp. 118–130), the Tibetan, Hindi and English translations, the verse numbers and the appendices are omitted; the editor's paragraph letters (ka), (kha) etc. are kept. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Losang Norbu Shastri and Lobsang Dorjee Rabling (eds.), *Ācārya Aśvaghoṣa's Vajrasūcī*, Bibliotheca Indo-Tibetica Series 63, Sarnath, Varanasi: Central Institute of Higher Tibetan Studies, 2006, pp. 107–117."
+    },
+    "text_status": "etext"
+  }
 }

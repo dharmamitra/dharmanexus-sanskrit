@@ -17,5 +17,40 @@
       "attribution": "traditional"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Mahābhārata, Kumbhakonam edition (book 4: Virāṭaparvan)"
+    },
+    "people": [
+      {
+        "name": "Vyāsa",
+        "role": "author",
+        "id": "bdrc:P0SA0012"
+      }
+    ],
+    "date": {
+      "not_before": -325,
+      "not_after": 142,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Epic / GE07 (GE07 Mahābhārata (Epic 1))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`mahabharata-devanagari.xml`), TEI e-text of the Kumbhakonam edition. CC BY-SA 3.0.",
+      "edition_used": "T. R. Krishnacharya and T. R. Vyasacharya (eds.), Śrīmanmahābhāratam: A New Edition Mainly Based on the South Indian Texts, with Footnotes and Readings, 17 vols., Bombay: Nirṇaya Sāgara Press (for the Madhvavilāsa Book Depot, Kumbhakonam), 1906–1910 (the ‘Kumbhakonam edition’)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:epic-purana",
+      "tradition:hindu",
+      "tradition:vedic"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

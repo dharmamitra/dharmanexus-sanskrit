@@ -17,5 +17,42 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "taisho:T1541",
+    "titles": {
+      "original": "Prakaraṇa (fragments)"
+    },
+    "people": [
+      {
+        "name": "Vasumitra",
+        "role": "author",
+        "id": "bdrc:P0AT0325"
+      }
+    ],
+    "date": {
+      "not_before": -150,
+      "not_after": 150,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T07 (Abhidharma)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan (Gemini 3.8 Flash); the edited Sanskrit was then extracted page by page without translation, notes or parallels, and every word was checked against the OCR. Sigla are resolved as follows: text preserved in the manuscript and the editor's restorations of lost akṣaras are given without brackets; lost or illegible stretches are given as '...'; string holes, line and folio markers and the editors' word-boundary signs ('=') and compound hyphens are omitted. The folio field gives the manuscript leaf or fragment. Readings, restorations and the apparatus are only in the printed edition.",
+      "edition_used": "(1) Junkichi Imanishi 今西順吉, 「品類足論の原文について」, 北海道大學文學部紀要 25.2, 1977, pp. 1–37 (fragments of SHT 599, chapters 2 智品 and 6 辯攝等品, pp. 4–15); (2) Lambert Schmithausen, “Zwei Fragmente aus dem Prakaraṇa”, in a Festschrift volume of 2000, pp. 481–492; (3) Lambert Schmithausen, “Ein weiteres Fragment aus dem Prakaraṇa: SHT VII 1697”, *Wiener Zeitschrift für die Kunde Südasiens* 46, 2002, pp. 51–102."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "school:vaibhasika",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

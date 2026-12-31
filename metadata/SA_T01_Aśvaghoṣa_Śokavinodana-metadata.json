@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "pseudepigraphic"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4177",
+    "titles": {
+      "original": "Śokavinodana",
+      "aka": [
+        "Mya ngan bsal ba"
+      ]
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 581,
+      "not_after": 794,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "684 CE",
+        "interval_95": "581 CE – 794 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Szántó Péter-Dániel. 2022. 'Aśvaghoṣa. Gyászbeszéd.' Keletkutatás 2022 tavasz: 5–20."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:letter",
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

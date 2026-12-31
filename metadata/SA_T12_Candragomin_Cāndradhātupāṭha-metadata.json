@@ -17,5 +17,42 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4277",
+    "titles": {
+      "original": "Cāndradhātupāṭha"
+    },
+    "people": [
+      {
+        "name": "Candragomin",
+        "role": "author",
+        "id": "bdrc:P7599"
+      }
+    ],
+    "date": {
+      "not_before": 576,
+      "not_after": 629,
+      "confidence": "medium",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T12 (Śabdavidyā)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The running numbers of the roots, the bracketed concordance numbers referring to Böhtlingk's Pāṇinian Dhātupāṭha, the German footnotes and the index of roots are omitted; the closing words 'dhātupāṭhaḥ samāptaḥ', an addition of the editor, are left out. The two printed columns are read left column first. The folio field gives the page of the printed edition (starred pagination). Readings and apparatus are only in the printed edition.",
+      "edition_used": "Bruno Liebich (ed.), *Cāndra-Vyākaraṇa: Die Grammatik des Candragomin. Sūtra, Uṇādi, Dhātupāṭha*, Leipzig: F. A. Brockhaus, 1902 (Dhātupāṭha, pp. 1*–34*)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:lexicon-grammar",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "tradition:secular",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }
