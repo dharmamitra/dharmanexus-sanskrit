@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1198",
+    "titles": {
+      "original": "Āmnāyamañjarī (chapter 2)",
+      "aka": [
+        "Śrīsaṃpuṭatantrarājaṭīkāmnāyamañjarī",
+        "Āmnāyamañjarīnāma-saṃpuṭatantraṭīkā",
+        "Saṃpuṭatantraṭīkā Āmnāyamañjarī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1062,
+      "not_after": 1160,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1111 CE",
+        "interval_95": "1062 CE – 1160 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription / working edition based on the facsimile of the bilingual Sanskrit-Tibetan palm-leaf manuscript preserved in the Tibet Autonomous Region."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

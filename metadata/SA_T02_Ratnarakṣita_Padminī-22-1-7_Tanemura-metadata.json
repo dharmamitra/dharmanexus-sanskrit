@@ -16,5 +16,48 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Padminī (chapter 22.1–7)",
+      "aka": [
+        "Saṃvarodayatantrapañjikā Padminī",
+        "Saṃvarodayapañjikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnarakṣita",
+        "role": "author",
+        "id": "bdrc:P8265"
+      }
+    ],
+    "date": {
+      "not_before": 1127,
+      "not_after": 1246,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1182 CE",
+        "interval_95": "1127 CE – 1246 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Ryugen Tanemura (2016), edition of Ratnarakṣita's Padminī ad Saṃvarodayatantra 22.1–7."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

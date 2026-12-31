@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3305",
+    "titles": {
+      "original": "Kriyāsamuccaya (Śiṣyasaṃgrahavidhi)",
+      "aka": [
+        "Kriyāsamuccaya",
+        "Bya ba bsdus pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1192,
+      "not_after": 1311,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1250 CE",
+        "interval_95": "1192 CE – 1311 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished critical transcription / working edition (Kolozsvár, 2025), based on Kathmandu Kaiser Library MS 110, supplemented from Lokesh Chandra's facsimile reproduction (1977) and Abhayākaragupta's Vajrāvalī, aligned with Degé Tanjur D 3305."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

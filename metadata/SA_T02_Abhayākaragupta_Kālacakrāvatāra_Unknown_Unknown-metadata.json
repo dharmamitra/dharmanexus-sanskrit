@@ -16,5 +16,49 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1383",
+    "titles": {
+      "original": "Kālacakrāvatāra"
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1052,
+      "not_after": 1149,
+      "confidence": "high",
+      "kind": "record",
+      "estimate": {
+        "median": "1099 CE",
+        "interval_95": "1052 CE – 1149 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Vijayarāja Vajrācārya / CUTS Sarnath (Dharmamitra)",
+      "edition_used": "Kālacakrāvatāra of Abhayākaragupta, unpublished diplomatic transcription by Vijayarāja Vajrācārya from Asiatic Society (Kolkata) MS G. 10764, Central University of Tibetan Studies (CUTS), Sarnath."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:sastra",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

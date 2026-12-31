@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "Li 2015"
+  "source": "Li 2015",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Bodhisattvasaṃvaraviṃśikā (Sanskrit testimonia and Tibetan)",
+      "aka": [
+        "Bodhisattvasaṃvaraviṃśatikā",
+        "Bodhisattvasaṃvaraviṃśikā",
+        "Byang chub sems dpa'i sdom pa nyi shu pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Candragomin",
+        "role": "author",
+        "id": "bdrc:P7599"
+      }
+    ],
+    "date": {
+      "not_before": 597,
+      "not_after": 1426,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "906 CE",
+        "interval_95": "597 CE – 1426 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Compiled from Kazuo Kano, Xuezhu Li, and Shaoyong Ye (2015) for the Sanskrit testimonia, and Takayuki Fujita's edition of the Tibetan canonical version (Derge Tanjur D4081)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sastra",
+      "genre:vinaya",
+      "school:yogacara",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

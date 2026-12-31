@@ -24,5 +24,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4155",
+    "titles": {
+      "original": "Bodhisattvāvadānakalpalatā (pallavas 50–92, 94–108)"
+    },
+    "people": [
+      {
+        "name": "Kṣemendra",
+        "role": "author",
+        "id": "bdrc:P7847"
+      },
+      {
+        "name": "Somendra",
+        "role": "author",
+        "id": "bdrc:P0SA0667"
+      }
+    ],
+    "date": {
+      "not_before": 976,
+      "not_after": 1070,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T09 (Jātaka)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. Pallava 93 (pp. 526–534) is omitted because it is already in the corpus from the same edition. The footnotes, the table of contents and the index of names are omitted. The folio field gives the page of the printed edition. OCR by Dharmamitra. Readings and apparatus are only in the printed edition.",
+      "edition_used": "P. L. Vaidya (ed.), *Avadāna-Kalpalatā of Kṣemendra*, vol. II, Buddhist Sanskrit Texts 23, Darbhanga: Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1959."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:hindu",
+      "tradition:indian-buddhist",
+      "tradition:secular",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

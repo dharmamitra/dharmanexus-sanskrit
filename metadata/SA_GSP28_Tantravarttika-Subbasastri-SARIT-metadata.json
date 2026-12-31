@@ -17,5 +17,39 @@
       "attribution": "secure"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tantravārttika"
+    },
+    "people": [
+      {
+        "name": "Kumārila Bhaṭṭa",
+        "role": "author",
+        "id": "bdrc:P0AT0197"
+      }
+    ],
+    "date": {
+      "not_before": 627,
+      "not_after": 725,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Treatises / GSP28 (GSP28 Philosophy Mīmāṃsā (Śāstra 3))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`kumarila-tantravarttika.xml`): data entry by SWIFT Information Technologies, Mumbai; prepared for SARIT by Andrew Ollett, 2014–2018. CC BY-SA 4.0. Only the Tantravārttika is encoded, not the Bhāṣya.",
+      "edition_used": "Subbāśāstrī (ed.), Mīmāṃsādarśanam, vols. 1–3 (with Śabara's Bhāṣya and Kumārila's Tantravārttika), Puṇe: Ānandāśrama, 1929–1933 (Ānandāśrama Sanskrit Series 97)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:hindu"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

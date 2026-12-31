@@ -16,5 +16,53 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1308",
+    "titles": {
+      "original": "Nairātmyāprakāśa",
+      "aka": [
+        "Nairātmyāsādhana",
+        "Bdag med ma'i rab tu gsal ba"
+      ]
+    },
+    "people": [
+      {
+        "name": "Advayavajra",
+        "role": "author",
+        "id": "bdrc:P8147"
+      }
+    ],
+    "date": {
+      "not_before": 997,
+      "not_after": 1093,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1044 CE",
+        "interval_95": "997 CE – 1093 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished draft edition by Ryan Conlon based on the palm-leaf manuscript preserved at Ngor monastery; distributed (Dharmamitra)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:ritual",
+      "school:mahamudra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

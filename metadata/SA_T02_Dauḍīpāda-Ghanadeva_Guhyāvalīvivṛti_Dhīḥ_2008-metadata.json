@@ -23,5 +23,54 @@
       "role": "vṛtti",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Guhyāvalī with Guhyāvalīvivṛti",
+      "aka": [
+        "Dauḍīpādīyā Guhyāvalī",
+        "Guhyāvalīṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Dauḍīpāda",
+        "role": "author",
+        "id": "bdrc:P0SA0111"
+      },
+      {
+        "name": "Ghanadeva",
+        "role": "author",
+        "id": "bdrc:P0SA0353"
+      }
+    ],
+    "date": {
+      "not_before": 554,
+      "not_after": 1181,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "959 CE",
+        "interval_95": "554 CE – 1181 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra OCR / CIHTS transcription project",
+      "edition_used": "Guhyāvalī vivṛtisahitā, ed. in Dhīḥ: Journal of Rare Buddhist Texts Research Unit, vol. 45 or 46, Sarnath, Varanasi: Central Institute of Higher Tibetan Studies (CIHTS), 2008."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

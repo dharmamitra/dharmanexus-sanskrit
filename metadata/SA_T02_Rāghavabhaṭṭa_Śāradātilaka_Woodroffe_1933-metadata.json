@@ -23,5 +23,56 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Śāradātilaka with Padārthādarśa (chapters 1–7, incomplete)",
+      "aka": [
+        "Śāradātilakatantra",
+        "Sāradātilaka",
+        "Padārthādarśaṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Lakṣmaṇadeśikendra",
+        "role": "author",
+        "id": "bdrc:P0SA0152"
+      },
+      {
+        "name": "Rāghavabhaṭṭa",
+        "role": "author",
+        "id": "bdrc:P0SA0122"
+      }
+    ],
+    "date": {
+      "not_before": 1429,
+      "not_after": 1526,
+      "confidence": "high",
+      "kind": "record",
+      "estimate": {
+        "median": "1477 CE",
+        "interval_95": "1429 CE – 1526 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "OCR of the archive.org scan of Tantrik Texts vol. 16, processed for Dharmamitra/DharmaNexus.",
+      "edition_used": "Arthur Avalon (John Woodroffe) (ed.), Śāradā-Tilaka Tantram [of Lakṣmaṇadeśikendra] with the commentary Padārthādarśa of Rāghavabhaṭṭa, Text with Introduction, Tantrik Texts vol. 16 (Part I, chapters 1–7), Calcutta: Āgamānusandhāna Samiti / London: Luzac, 1933 (vol. 17 contains chapters 8–25, not in this e-text)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:ritual",
+      "genre:tantra",
+      "tradition:shaiva",
+      "tradition:shakta"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

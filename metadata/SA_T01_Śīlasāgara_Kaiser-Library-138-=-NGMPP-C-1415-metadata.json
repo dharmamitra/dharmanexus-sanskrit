@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Carpaṭistutiṭippaṇī",
+      "aka": [
+        "Carpaṭipādastotraṭīkā",
+        "Avalokiteśvarastotraṭīkā",
+        "Devamanuṣyāsuranatacaraṇastotraṭippaṇī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Śīlasāgara",
+        "role": "author",
+        "id": "bdrc:P0SA0619"
+      }
+    ],
+    "date": {
+      "not_before": 260,
+      "not_after": 1356,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "800 CE",
+        "interval_95": "260 CE – 1356 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic manuscript transcription based on Kathmandu, Kaiser Library MS 138 (microfilmed as NGMPP reel C 14/15)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:prayer",
+      "tradition:indian-buddhist",
+      "tradition:jain",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

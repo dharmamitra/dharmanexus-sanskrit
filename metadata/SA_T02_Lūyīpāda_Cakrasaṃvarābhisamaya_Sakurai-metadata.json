@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "Sakurai"
+  "source": "Sakurai",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1427",
+    "titles": {
+      "original": "Cakrasaṃvarābhisamaya",
+      "aka": [
+        "Śrīcakrasaṃvarābhisamaya",
+        "Raudrāḍambarasaṃvarābhisamaya",
+        "dpal 'khor lo sdom pa'i mngon par rtogs pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Lūyīpāda",
+        "role": "author",
+        "id": "bdrc:P8891"
+      }
+    ],
+    "date": {
+      "not_before": 826,
+      "not_after": 926,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "876 CE",
+        "interval_95": "826 CE – 926 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Munenobu Sakurai (桜井宗信), 'Cakrasaṃvarābhisamaya研究(2)', Mikkyō Zuzō (Journal of Buddhist Iconography / 密教図像), vol. 16, Dec 1997 (often cited 1998), pp. 1–16 (edition on pp. 3–13)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

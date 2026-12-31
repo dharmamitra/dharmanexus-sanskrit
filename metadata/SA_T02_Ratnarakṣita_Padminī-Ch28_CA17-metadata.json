@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1420",
+    "titles": {
+      "original": "Padminī (chapter 28)",
+      "aka": [
+        "Padminīnāmasaṃvarodayapañjikā",
+        "Saṃvarodayatantrapañjikā Padminī",
+        "sDom pa 'byung ba'i dka' 'grel padma can"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnarakṣita",
+        "role": "author",
+        "id": "bdrc:P8265"
+      }
+    ],
+    "date": {
+      "not_before": 1139,
+      "not_after": 1258,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1198 CE",
+        "interval_95": "1139 CE – 1258 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription based on manuscript Nagoya University Library, Takaoka Collection CA 17 (folios 42r2–42r8), collated with the Tibetan Tengyur (D 86a7–86b5)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

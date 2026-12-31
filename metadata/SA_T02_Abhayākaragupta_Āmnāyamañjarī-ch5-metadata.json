@@ -17,5 +17,50 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1198",
+    "titles": {
+      "original": "Āmnāyamañjarī (chapter 5)",
+      "aka": [
+        "Āmnāyamañjarīnāmasampuṭatantrarājaṭīkā",
+        "Saṃpuṭatantrapañjikā Āmnāyamañjarī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1072,
+      "not_after": 1159,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1113 CE",
+        "interval_95": "1072 CE – 1159 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished transcript with silent emendations, based on a manuscript facsimile (fols. 173r–214r)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

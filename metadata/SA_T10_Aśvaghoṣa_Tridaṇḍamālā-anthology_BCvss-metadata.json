@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Buddhacarita (selected verses from the Tridaṇḍamālā)",
+      "aka": [
+        "Tridaṇḍamālā",
+        "Buddhacarita anthology"
+      ]
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P7612"
+      }
+    ],
+    "date": {
+      "not_before": 73,
+      "not_after": 168,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "120 CE",
+        "interval_95": "73 CE – 168 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Matsuda Kazunobu 松田和信, 「ブッダチャリタ・アンソロジー：失われた詩を梵文三啓集写本に求めて」 [Buddhacarita anthology: searching for lost verses in the Sanskrit manuscript of the Tridaṇḍamālā], 佛教大学仏教学部論集 (Bukkyō Daigaku Bukkyō Gakubu ronshū) 107 (March 2023), pp. 65–84. Edition from the unique Tridaṇḍamālā manuscript, with Japanese translation."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

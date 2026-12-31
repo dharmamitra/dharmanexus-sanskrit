@@ -16,5 +16,52 @@
       "role": "ṭīkā",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Laghutantraṭīkā (end missing)",
+      "aka": [
+        "Sphuṭakuliśapadānveṣikā",
+        "Lakṣābhidhānād uddhṛtalaghutantrapiṇḍārthavivaraṇa",
+        "Laghutantrapiṇḍārthavivaraṇa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Vajrapāṇi",
+        "role": "author",
+        "id": "bdrc:P0AT0317"
+      }
+    ],
+    "date": {
+      "not_before": 977,
+      "not_after": 1039,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1017 CE",
+        "interval_95": "977 CE – 1039 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR of the printed edition)",
+      "edition_used": "Claudio Cicuzza (ed.), The Laghutantraṭīkā by Vajrapāṇi: A Critical Edition of the Sanskrit Text. Serie Orientale Roma 86. Roma: Istituto Italiano per l'Africa e l'Oriente, 2001 (169 pp.; based on six Sanskrit manuscripts and the Tibetan translation)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

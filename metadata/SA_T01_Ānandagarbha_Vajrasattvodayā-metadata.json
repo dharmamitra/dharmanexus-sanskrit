@@ -16,5 +16,52 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D2517",
+    "titles": {
+      "original": "Vajrasattvodayā (fragment)",
+      "aka": [
+        "Vajrasattvodaya",
+        "Vajrasattvodayanāmasādhanopāyikā",
+        "Vajrasattvodayanāmasādhana",
+        "rDo rje sems dpa' 'byung ba zhes bya ba'i sgrub pa'i thabs"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ānandagarbha",
+        "role": "author",
+        "id": "bdrc:P7166"
+      }
+    ],
+    "date": {
+      "not_before": 785,
+      "not_after": 1020,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "902 CE",
+        "interval_95": "785 CE – 1020 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription based on Kathmandu, National Archives MS NAK 5-86 (NGMPP reel B 24/34), folios 1v–2r."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

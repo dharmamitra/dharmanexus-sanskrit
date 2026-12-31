@@ -17,5 +17,49 @@
       "attribution": "pseudepigraphic"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tridaṇḍamālā (chapters 27.1–2)",
+      "aka": [
+        "Tridaṇḍamālā ch. 27"
+      ]
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 108,
+      "not_after": 1111,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "540 CE",
+        "interval_95": "108 CE – 1111 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Jens-Uwe Hartmann and Kazunobu Matsuda, edition of Tridaṇḍamālā chapter 27 (2022)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

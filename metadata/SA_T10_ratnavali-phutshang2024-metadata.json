@@ -17,5 +17,43 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4158",
+    "titles": {
+      "original": "Ratnāvalī"
+    },
+    "people": [
+      {
+        "name": "Nāgārjuna",
+        "role": "author",
+        "id": "bdrc:P4954"
+      }
+    ],
+    "date": {
+      "not_before": 146,
+      "not_after": 263,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10 (Lekha)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026, from an OCR of the printed edition in which most diacritics had been lost or garbled (the letters themselves are largely correct). The Sanskrit verses were extracted page by page and their diacritics restored with Gemini 3.8 Flash; a check required each restored verse to keep the OCR's letters (only diacritics may differ), and the four verses that failed it were checked by hand. Compared with the verses in the older e-texts of the Ratnāvalī (Vaidya, Tucci), the median character agreement is 0.98, the remaining differences being mostly real variants of the Xizang manuscript. Diacritic errors remain possible. Manuscript folio references, the Tibetan and Chinese versions and the apparatus are omitted. One segment per verse; the folio field gives chapter and verse. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Phutshang (普仓), 《梵文写本〈宝鬘论颂〉校勘与研究》 (*Ratnāvalī: Critical Edition of the Sanskrit Manuscript from Xizang*), Lhasa: Xizang Tibetan Ancient Books Publishing House, 2024."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:letter",
+      "genre:sastra",
+      "school:madhyamaka",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

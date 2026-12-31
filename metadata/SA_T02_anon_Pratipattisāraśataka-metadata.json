@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "traditional"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D2334",
+    "titles": {
+      "original": "Pratipattisāraśataka (second half)",
+      "aka": [
+        "Go bar byed pa snying po brgya pa",
+        "Pratipattisāra"
+      ]
+    },
+    "people": [
+      {
+        "name": "Āryadeva",
+        "role": "author",
+        "id": "bdrc:P0SA0032"
+      }
+    ],
+    "date": {
+      "not_before": 508,
+      "not_after": 1443,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1054 CE",
+        "interval_95": "508 CE – 1443 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and working edition from Kathmandu, National Archives of Nepal (NAK) ms. 1-1697 (vi bauddhastotra 14) / NGMPP reel B 24/27 (palm-leaf, 3 ff. [4–6], Gauḍīya script)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:sastra",
+      "school:madhyamaka",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

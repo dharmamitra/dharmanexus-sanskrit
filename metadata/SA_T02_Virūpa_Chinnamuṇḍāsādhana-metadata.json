@@ -16,5 +16,50 @@
       "role": "author",
       "attribution": "traditional"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1555",
+    "titles": {
+      "original": "Chinnamuṇḍāsādhana (fragment)",
+      "aka": [
+        "Chinnamuṇḍāvajravārāhīsādhana",
+        "dBu bcad ma'i sgrub thabs"
+      ]
+    },
+    "people": [
+      {
+        "name": "Virūpa",
+        "role": "author",
+        "id": "bdrc:P0SA0703"
+      }
+    ],
+    "date": {
+      "not_before": 695,
+      "not_after": 1139,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "942 CE",
+        "interval_95": "695 CE – 1139 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic edition and transcription of Kathmandu, Kaiser Library MS 139 (two folios) collated with the Tibetan Tengyur translation (Toh 1555 / D 1555)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

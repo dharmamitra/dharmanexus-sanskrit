@@ -17,5 +17,43 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1351",
+    "titles": {
+      "original": "Sekoddeśaṭīkā (Paramārthasaṃgraha)"
+    },
+    "people": [
+      {
+        "name": "Nāropā",
+        "role": "author",
+        "id": "bdrc:P3085"
+      }
+    ],
+    "date": {
+      "not_before": 956,
+      "not_after": 1040,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantric śāstra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Apparatus, notes, running heads, line numbers and marginal references are omitted. Devanāgarī is transliterated to IAST; verse numbers and manuscript folio markers are omitted. The folio field gives the section of the edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Francesco Sferra (Sanskrit) and Stefania Merzagora (Tibetan), *The Sekoddeśaṭīkā by Nāropā (Paramārthasaṃgraha): Critical Edition of the Sanskrit Text and of the Tibetan Translation*, Serie Orientale Roma XCIX, Rome: Istituto Italiano per l'Africa e l'Oriente, 2006 (Sanskrit text)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

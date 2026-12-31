@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1924",
+    "titles": {
+      "original": "Yamāritantramaṇḍalopāyikā",
+      "aka": [
+        "Yamārimaṇḍalopāyikā",
+        "Śrīyamamārimaṇḍalavidhi",
+        "Kṛṣṇayamārimaṇḍalavidhi"
+      ]
+    },
+    "people": [
+      {
+        "name": "Sādhuputra Śrīdharānanda",
+        "role": "author",
+        "id": "bdrc:P3209"
+      }
+    ],
+    "date": {
+      "not_before": 918,
+      "not_after": 1096,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1039 CE",
+        "interval_95": "918 CE – 1096 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Semi-critical edition/transcript based on MS Kathmandu, National Archives of Nepal (NAK 5-85 / vi. bauddhatantra 64 = NGMPP reel no. B 31/26, palm-leaf, dated reign of Indradeva) and Kenichi Kuranishi's collation/edition."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

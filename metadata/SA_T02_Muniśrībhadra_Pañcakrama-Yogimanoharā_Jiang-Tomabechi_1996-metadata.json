@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1813",
+    "titles": {
+      "original": "Pañcakramaṭippaṇī Yogimanoharā",
+      "aka": [
+        "Yogimanoharā",
+        "Pañcakramaṭippaṇī",
+        "Dhīramanoharā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Muniśrībhadra",
+        "role": "author",
+        "id": "bdrc:P0SA0355"
+      }
+    ],
+    "date": {
+      "not_before": 1059,
+      "not_after": 1158,
+      "confidence": "high",
+      "kind": "record",
+      "estimate": {
+        "median": "1109 CE",
+        "interval_95": "1059 CE – 1158 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra / OCR digitization",
+      "edition_used": "Zhongxin Jiang & Tōru Tomabechi (eds.), The Pañcakramaṭippaṇī of Muniśrībhadra: Introduction and Romanized Sanskrit Text, Schweizer Asiatische Studien / Études asiatiques suisses, Monographie 23, Bern: Peter Lang, 1996."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

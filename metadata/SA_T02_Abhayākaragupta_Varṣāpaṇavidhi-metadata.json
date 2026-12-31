@@ -16,5 +16,44 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Varṣāpaṇavidhi"
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1068,
+      "not_after": 1148,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1101 CE",
+        "interval_95": "1068 CE – 1148 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished synoptic manuscript transcription from two composite codices preserved in the Tokyo University Library: MS 936 (new no. 307 V, palm leaf, dated NS 589 / 1469 CE, fol. 25r1) and MS 1016 (old no. 293, paper, dated NS 901 / 1781 CE, fols. 209v5–211v3)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

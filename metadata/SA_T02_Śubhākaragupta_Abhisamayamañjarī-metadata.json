@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "disputed"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1582",
+    "titles": {
+      "original": "Abhisamayamañjarī",
+      "aka": [
+        "Śrīvajrayoginīsādhana Abhisamayamañjarī",
+        "Vajrayoginyabhisamayamañjarī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Śubhākaragupta",
+        "role": "author",
+        "id": "bdrc:P4003"
+      }
+    ],
+    "date": {
+      "not_before": 1089,
+      "not_after": 1205,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1149 CE",
+        "interval_95": "1089 CE – 1205 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Samdhong Rinpoche & Vrajvallabh Dwivedi (eds.), Abhisamayamañjarī of Śubhākaragupta. Rare Buddhist Text Series, no. 11. Sarnath, Varanasi: Central Institute of Higher Tibetan Studies (CIHTS), 1993."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

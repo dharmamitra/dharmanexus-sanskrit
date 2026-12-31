@@ -17,5 +17,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "La Vallée Poussin 1896"
+  "source": "La Vallée Poussin 1896",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Piṇḍīkramaṭippaṇī",
+      "aka": [
+        "Piṇḍīkramapañjikā",
+        "bsDus pa'i rim pa'i dka' 'grel"
+      ]
+    },
+    "people": [
+      {
+        "name": "Parahitarakṣita",
+        "role": "author",
+        "id": "bdrc:P0SA0623"
+      }
+    ],
+    "date": {
+      "not_before": 986,
+      "not_after": 1160,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1074 CE",
+        "interval_95": "986 CE – 1160 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Louis de La Vallée Poussin (ed.), Études et textes tantriques. I. Pañcakrama, Gand: H. Engelcke / Louvain: J.-B. Istas, 1896 (Recueil de travaux publiés par la Faculté de Philosophie et Lettres de l'Université de Gand, fasc. 16), pp. 15–17."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

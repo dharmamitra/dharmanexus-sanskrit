@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "DSBC"
+  "source": "DSBC",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Cakrasaṃvaratantra with Cakrasaṃvaravivṛti",
+      "aka": [
+        "Śrīherukābhidhāna",
+        "Herukābhidhānatantra",
+        "Cakrasaṃvarapañjikā",
+        "Śrīcakrasaṃvaravivṛti"
+      ]
+    },
+    "people": [
+      {
+        "name": "Bhavabhaṭṭa",
+        "role": "author",
+        "id": "bdrc:P4CZ10526"
+      }
+    ],
+    "date": {
+      "not_before": 851,
+      "not_after": 918,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "870 CE",
+        "interval_95": "851 CE – 918 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Digital Sanskrit Buddhist Canon (DSBC), keyed from Pandey's 2002 Sarnath edition.",
+      "edition_used": "Janardan Shastri Pandey (ed.), Śrīherukābhidhānam Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa, 2 vols., Rare Buddhist Texts Series 26, Sarnath, Varanasi: Central Institute of Higher Tibetan Studies, 2002."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:tantra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

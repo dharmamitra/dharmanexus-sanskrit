@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Ṣaṭsāhasrikāhevajraṭīkā (Sanskrit incomplete, with Tibetan translation)",
+      "aka": [
+        "Ṣaṭsāhasrikā Hevajraṭīkā",
+        "Hevajrapiṇḍārthaṭīkā",
+        "Ṣaṭsāhasrikākhyā Hevajratantrapiṇḍārthaṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Vajragarbha",
+        "role": "author",
+        "id": "bdrc:P4CZ10523"
+      }
+    ],
+    "date": {
+      "not_before": 981,
+      "not_after": 1076,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1027 CE",
+        "interval_95": "981 CE – 1076 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR of the printed edition)",
+      "edition_used": "Malati J. Shendge (ed.), Ṣaṭsāhasrikā-Hevajra-Ṭīkā: A Critical Edition. Delhi: Pratibha Prakashan, 2004 (ISBN 81-7702-065-X), with Sanskrit text from two incomplete manuscripts, Tibetan text and English translation."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

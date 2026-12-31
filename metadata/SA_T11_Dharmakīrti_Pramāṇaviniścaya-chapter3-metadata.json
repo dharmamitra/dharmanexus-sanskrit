@@ -17,5 +17,42 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4211",
+    "titles": {
+      "original": "Pramāṇaviniścaya (chapter 3)"
+    },
+    "people": [
+      {
+        "name": "Dharmakīrti",
+        "role": "author",
+        "id": "bdrc:P6120"
+      }
+    ],
+    "date": {
+      "not_before": 600,
+      "not_after": 660,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T11 (Pramāṇa)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. The critical apparatus, the testimonia, the marginal references to the manuscripts, the Tibetan translation and the section numbers, the verse numbers, the introduction, appendices and indices are omitted. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Pascale Hugon and Toru Tomabechi (eds.), *Dharmakīrti's Pramāṇaviniścaya, Chapter 3*, Sanskrit Texts from the Tibetan Autonomous Region 8, Beijing: China Tibetology Publishing House / Vienna: Austrian Academy of Sciences Press, 2011."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:pramana",
+      "school:yogacara",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

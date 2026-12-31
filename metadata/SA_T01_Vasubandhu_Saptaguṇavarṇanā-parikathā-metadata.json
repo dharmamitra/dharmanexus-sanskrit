@@ -16,5 +16,54 @@
       "role": "author",
       "attribution": "traditional"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4163",
+    "titles": {
+      "original": "Saptaguṇavarṇanāparikathā",
+      "aka": [
+        "Saptaguṇaparikathā",
+        "Saptaguṇavarṇanākathā",
+        "Yon tan bdun yongs su brjod pa'i gtam"
+      ]
+    },
+    "people": [
+      {
+        "name": "Vasubandhu",
+        "role": "author",
+        "id": "bdrc:P6119"
+      }
+    ],
+    "date": {
+      "not_before": 379,
+      "not_after": 1036,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "750 CE",
+        "interval_95": "379 CE – 1036 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Hu (2024);."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:letter",
+      "genre:poetry",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

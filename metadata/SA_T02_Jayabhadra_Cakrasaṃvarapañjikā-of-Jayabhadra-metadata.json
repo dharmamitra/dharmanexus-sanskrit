@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1406",
+    "titles": {
+      "original": "Cakrasaṃvarapañjikā",
+      "aka": [
+        "Śrīcakrasaṃvarapañjikā",
+        "Cakrasaṃvaratantrapañjikā",
+        "Herukābhidhānapañjikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jayabhadra",
+        "role": "author",
+        "id": "bdrc:P4CZ15134"
+      }
+    ],
+    "date": {
+      "not_before": 789,
+      "not_after": 886,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "837 CE",
+        "interval_95": "789 CE – 886 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Tsunehiko Sugiki, 'On the making of Śrīcakrasaṃvaratantra: With a critical sanskrit text of Jayabhadra's Śrīcakrasaṃvarapañjikā', Chisan Gakuhō (智山学報) 50, 2001, pp. 105–140, incorporating Sugiki's unpublished revised version."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

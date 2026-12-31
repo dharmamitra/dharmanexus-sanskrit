@@ -16,5 +16,54 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1809",
+    "titles": {
+      "original": "Vyavastholi (incomplete, ends at fol. 27v1 of the manuscript)",
+      "aka": [
+        "Vyavastholikā",
+        "Samājasādhanavyavastholi",
+        "Samājasādhanavyavasthānakrama",
+        "'Dus pa'i sgrub pa'i thabs rnam par gzhag pa'i rim pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Nāgabuddhi",
+        "role": "author",
+        "id": "bdrc:P0AT0018"
+      }
+    ],
+    "date": {
+      "not_before": 744,
+      "not_after": 917,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "830 CE",
+        "interval_95": "744 CE – 917 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription of the codex unicus preserved only in Rāhula Sāṅkṛtyāyana's photographs, Göttingen, Niedersächsische Staats- und Universitätsbibliothek, Xc 14/30, fols. 21v2–27v1, with reference to the Tibetan translation (Tōh. 1809)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

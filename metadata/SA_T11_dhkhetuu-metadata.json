@@ -17,5 +17,41 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D4213",
+    "titles": {
+      "original": "Hetubindu"
+    },
+    "people": [
+      {
+        "name": "Dharmakīrti",
+        "role": "author",
+        "id": "bdrc:P6120"
+      }
+    ],
+    "date": {
+      "not_before": 600,
+      "not_after": 660,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T11 (Pramāṇa)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Apparatus, testimonia, notes, running heads, line numbers and marginal references are omitted. Devanāgarī is transliterated to IAST; the manuscript's small secondary daṇḍas (', ,) are dropped. The folio field gives the page of the edition. Readings, apparatus and testimonia are only in the printed edition.",
+      "edition_used": "Ernst Steinkellner (ed.), *Dharmakīrti's Hetubindu*, critically edited on the basis of preparatory work by Helmut Krasser, with a diplomatic edition of the Gilgit fragment by Klaus Wille, Sanskrit Texts from the Tibetan Autonomous Region 19, Beijing / Vienna: China Tibetology Publishing House / Austrian Academy of Sciences Press, 2016, pp. 1–41 (critical edition)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:pramana",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

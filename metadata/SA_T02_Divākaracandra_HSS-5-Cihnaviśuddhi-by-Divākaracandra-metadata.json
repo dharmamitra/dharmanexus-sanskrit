@@ -16,5 +16,45 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Cihnaviśuddhi"
+    },
+    "people": [
+      {
+        "name": "Divākaracandra",
+        "role": "author",
+        "id": "bdrc:P0SA0148"
+      }
+    ],
+    "date": {
+      "not_before": 1002,
+      "not_after": 1098,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1049 CE",
+        "interval_95": "1002 CE – 1098 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working transcription by Harunaga Isaacson and based on manuscript Göttingen, Niedersächsische Staats- und Universitätsbibliothek (NSUG) Cod. MS. sanscr. Xc 14/39, fols. 61v–62v."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:instruction",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

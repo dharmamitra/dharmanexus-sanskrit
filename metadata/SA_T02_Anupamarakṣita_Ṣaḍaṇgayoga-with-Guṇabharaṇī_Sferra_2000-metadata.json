@@ -23,5 +23,57 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Ṣaḍaṅgayoga with Guṇabharaṇī",
+      "aka": [
+        "Guṇabharaṇīnāmaṣaḍaṅgayogaṭippaṇī",
+        "Ṣaḍaṅgayogaṭippaṇī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Anupamarakṣita",
+        "role": "author",
+        "id": "bdrc:P4CZ15101"
+      },
+      {
+        "name": "Raviśrījñāna",
+        "role": "author",
+        "id": "bdrc:P4CZ15093"
+      }
+    ],
+    "date": {
+      "not_before": 1114,
+      "not_after": 1211,
+      "confidence": "high",
+      "kind": "record",
+      "estimate": {
+        "median": "1164 CE",
+        "interval_95": "1114 CE – 1211 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Francesco Sferra (ed.), The Ṣaḍaṅgayoga by Anupamarakṣita, with Raviśrījñāna's Guṇabharaṇīnāmaṣaḍaṅgayogaṭippaṇī: Text and Annotated Translation. Roma: Istituto Italiano per l'Africa e l'Oriente (IsIAO), 2000 (Serie Orientale Roma, vol. LXXXV)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:sastra",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

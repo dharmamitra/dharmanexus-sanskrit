@@ -17,5 +17,50 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Kriyāsamuccaya (Kalaśādhivāsana section)",
+      "aka": [
+        "Kalaśādhivāsanavidhi",
+        "Kriyāsamuccaye Kalaśādhivāsanavidhiḥ",
+        "Bum pa lhag par gnas pa'i cho ga"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1192,
+      "not_after": 1307,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1249 CE",
+        "interval_95": "1192 CE – 1307 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic/working edition of the Kalaśādhivāsana section of Jagaddarpaṇa's Kriyāsamuccaya, based on Kathmandu Kaiser Library MS 110, supplemented from Lokesh Chandra's facsimile edition (1977) and collated with Degé Tanjur D 3305, Kolozsvár, 28–30 June 2025."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

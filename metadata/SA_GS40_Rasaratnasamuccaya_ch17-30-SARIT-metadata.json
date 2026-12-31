@@ -17,5 +17,40 @@
       "attribution": "traditional"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Rasaratnasamuccaya (chapters 17–30)"
+    },
+    "people": [
+      {
+        "name": "Vāgbhaṭa",
+        "role": "author",
+        "id": "bdrc:P0SA0155"
+      }
+    ],
+    "date": {
+      "not_before": 1172,
+      "not_after": 1345,
+      "confidence": "medium",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Treatises / GS40 (GS40 Ayurveda, alchemy (Śāstra 7))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`vagbhata-rasaratnasamuccaya-comms.xml`), chapters 17–30: data entry by Aurorachana, Auroville; TEI encoding by Liudmila Olalde (parts of chapters 17 and 22 input by Oliver Hellwig). CC BY-SA 3.0.",
+      "edition_used": "Āśubodha Vidyābhūṣaṇa and Nityabodha Vidyāratna (eds.), Saṭīkaḥ Rasaratnasamuccayaḥ (Prācīnarasagranthaḥ), with the commentary Rasaratnasamuccayabodhinī, Kalikātā, 1927."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:hindu",
+      "tradition:secular"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

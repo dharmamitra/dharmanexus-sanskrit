@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3305",
+    "titles": {
+      "original": "Kriyāsamuccaya (excerpt)",
+      "aka": [
+        "Vajrācāryakriyāsamuccaya",
+        "Kriyāsamuccaya-ṭhikkarī-vaḍabhī-dhyānāgāra",
+        "Bya ba bsdus pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1136,
+      "not_after": 1313,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1216 CE",
+        "interval_95": "1136 CE – 1313 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and collation based on Kaiser Library (Kathmandu) MS 110, fols. 313v–315r, and Degé Tengyur D 3305, rgyud, dzi 245b6–246b4 (unpublished e-text, Kolozsvár, 7 July 2025)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,52 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3305",
+    "titles": {
+      "original": "Kriyāsamuccaya (Khaṭikāsūtrapātana section)",
+      "aka": [
+        "Khaṭikāsūtrapātanavidhi",
+        "Ācāryakriyāsamuccaya",
+        "Vajrācāryakriyāsamuccaya"
+      ]
+    },
+    "people": [
+      {
+        "name": "Jagaddarpaṇa",
+        "role": "author",
+        "id": "bdrc:P3217"
+      }
+    ],
+    "date": {
+      "not_before": 1194,
+      "not_after": 1310,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1251 CE",
+        "interval_95": "1194 CE – 1310 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T14",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic working edition/transcription based on Kathmandu, Kaiser Library MS 110, supplemented from Lokesh Chandra's facsimile reproduction (Śata-Piṭaka Series 237, 1977) and Abhayākaragupta's Vajrāvalī, aligned with the Tibetan translation in Tanjur D 3305."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

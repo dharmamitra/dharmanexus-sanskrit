@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Hahn 1986"
+  "source": "Hahn 1986",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Chandoratnākara with Svopajñavṛtti",
+      "aka": [
+        "Chandoratnākarasvopajñavṛtti",
+        "Chandoratnākara",
+        "Chandoratnākaravṛtti"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnākaraśānti",
+        "role": "author",
+        "id": "bdrc:P00EGS1016642"
+      }
+    ],
+    "date": {
+      "not_before": 972,
+      "not_after": 1070,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1022 CE",
+        "interval_95": "972 CE – 1070 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T12",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription and provisional text (Kolozsvár, 13–15 January 2026), prepared from National Archives Kathmandu MS 5-325 / NGMPP reel A 20/9 (dated NS 179 / ca. 1059 CE, missing folio 1), supplemented by Michael Hahn's 1986 edition for chapter 1 and Jagdishwar Pandey's transcript of the complete Patna manuscript."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:lexicon-grammar",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

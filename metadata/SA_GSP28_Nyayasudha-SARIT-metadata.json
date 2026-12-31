@@ -17,5 +17,39 @@
       "attribution": "secure"
     }
   ],
-  "source": "SARIT"
+  "source": "SARIT",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Nyāyasudhā",
+      "aka": [
+        "Rāṇaka",
+        "Sarvānavadyakāriṇī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Someśvara",
+        "role": "author",
+        "id": "bdrc:P0SA0669"
+      }
+    ],
+    "date": {
+      "not_before": 1200,
+      "not_after": 1300,
+      "confidence": "medium",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Treatises / GSP28 (GSP28 Philosophy Mīmāṃsā (Śāstra 3))",
+      "source": "SARIT (Search and Retrieval of Indic Texts)",
+      "link": "https://github.com/wujastyk/SARIT-corpus",
+      "e_text": "SARIT (`nyayasudha.xml`): data entry by SWIFT Information Technologies, Mumbai; prepared for SARIT by Andrew Ollett, 2017–2018. CC BY-SA 4.0.",
+      "edition_used": "Mukunda Śāstrī (ed.), Nyāyasudhā: A Commentary on Tantravārtika by Paṇḍit Someśvara Bhaṭṭa, 2 vols., Benares: Chowkhambhā Sanskṛit Book-Depôt, 1909."
+    },
+    "text_status": "etext",
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked"
+    }
+  }
 }

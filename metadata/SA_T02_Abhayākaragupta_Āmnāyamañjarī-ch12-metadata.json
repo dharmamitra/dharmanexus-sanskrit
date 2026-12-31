@@ -17,5 +17,51 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1198",
+    "titles": {
+      "original": "Āmnāyamañjarī (chapter 12)",
+      "aka": [
+        "Śrīsaṃpuṭatantrarājaṭīkāmnāyamañjarī",
+        "Saṃpuṭaṭīkā Āmnāyamañjarī",
+        "Āmnāyamañjarīnāma-śrīsaṃpuṭaṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1061,
+      "not_after": 1158,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1110 CE",
+        "interval_95": "1061 CE – 1158 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription / e-text based on a facsimile manuscript of the Āmnāyamañjarī."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,55 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Caryāgīti with Munidatta's Caryāgītikoṣavṛtti",
+      "aka": [
+        "Caryāgītikoṣa",
+        "Caryāgīti-koṣa of Buddhist Siddhas",
+        "Caryāpada",
+        "Āścaryacaryācaya",
+        "Caryāgītikoṣavṛtti"
+      ]
+    },
+    "people": [
+      {
+        "name": "Munidatta",
+        "role": "author",
+        "id": "bdrc:P0AT0030"
+      }
+    ],
+    "date": {
+      "not_before": 933,
+      "not_after": 1216,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1074 CE",
+        "interval_95": "933 CE – 1216 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Caryāgīti-koṣa of Buddhist Siddhas, edited by Prabodh Chandra Bagchi and Śānti Bhikṣu Śāstrī, Santiniketan: Viśva-Bhāratī, 1956."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:song",
+      "school:mahamudra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

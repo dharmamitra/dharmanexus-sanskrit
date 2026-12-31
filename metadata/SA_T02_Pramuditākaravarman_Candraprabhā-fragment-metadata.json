@@ -16,5 +16,50 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Candraprabhā (fragment)",
+      "aka": [
+        "Śrīcandraprabhā",
+        "Zla ba'i 'od zer",
+        "Toh 1852"
+      ]
+    },
+    "people": [
+      {
+        "name": "Pramuditākaravarman",
+        "role": "author",
+        "id": "bdrc:P0AT0284"
+      }
+    ],
+    "date": {
+      "not_before": 463,
+      "not_after": 1560,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1019 CE",
+        "interval_95": "463 CE – 1560 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished diplomatic transcription based on 6 leaves in the Giuseppe Tucci photograph collection."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

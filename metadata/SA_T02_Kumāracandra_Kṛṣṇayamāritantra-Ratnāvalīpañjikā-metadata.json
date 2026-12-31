@@ -17,5 +17,38 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Kṛṣṇayamāritantra with Ratnāvalīpañjikā"
+    },
+    "people": [
+      {
+        "name": "Kumāracandra",
+        "role": "author",
+        "id": "bdrc:P4CZ15285"
+      }
+    ],
+    "date": {
+      "not_before": 800,
+      "not_after": 1100,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. Root text and commentary are given in the printed sequence, including the separately printed longer commentary on chapter 18 from manuscript Gha and the scribal colophon. Variant readings, note numbers, the editors' introductions, the Apabhraṃśa appendix and the indices are omitted; the editors' corrections in round brackets are kept as printed. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Samdhong Rinpoche and Vrajvallabh Dwivedi (eds.), *Kṛṣṇayamāritantram with Ratnāvalī Pañjikā of Kumāracandra*, Rare Buddhist Texts Series 9, Sarnath, Varanasi: Central Institute of Higher Tibetan Studies, 1992."
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

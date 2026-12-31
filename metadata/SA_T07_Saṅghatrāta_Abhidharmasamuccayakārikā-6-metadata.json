@@ -17,5 +17,50 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Abhidharmasamuccayakārikā (chapter 6: Mārgasamuccaya)",
+      "aka": [
+        "Abhidharmasamuccaya"
+      ]
+    },
+    "people": [
+      {
+        "name": "Saṅghatrāta",
+        "role": "author",
+        "id": "bdrc:P0SA0074"
+      }
+    ],
+    "date": {
+      "not_before": -11,
+      "not_after": 1015,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "498 CE",
+        "interval_95": "11 BCE – 1015 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T07",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Edition by Francesco Sferra (2025); transcribed/ (April 2026)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "school:vaibhasika",
+      "tradition:indian-buddhist",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

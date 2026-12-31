@@ -17,5 +17,42 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3141",
+    "titles": {
+      "original": "Niṣpannayogāvalī"
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1075,
+      "not_after": 1125,
+      "confidence": "high",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan three times (Gemini 3.8 Flash, at different resolutions); the readings were combined by character-level majority vote, and the remaining three-way disagreements were decided against the page image. Devanāgarī is transliterated to IAST. Variant readings, note numbers, the editor's bracketed chapter headings, the English introduction and the indices are omitted; chapter colophons and the editor's additions in square brackets are kept as printed. The last lines of chapter 25 (printed p. 82: the end of the mantras and the colophon of the Ṣaṭcakravartimaṇḍala) are missing in this version. The folio field gives the page of the printed edition. Readings and apparatus are only in the printed edition.",
+      "edition_used": "Benoytosh Bhattacharyya (ed.), *Niṣpannayogāvalī of Mahāpaṇḍita Abhayākaragupta*, Gaekwad's Oriental Series 109, Baroda: Oriental Institute, 1949."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

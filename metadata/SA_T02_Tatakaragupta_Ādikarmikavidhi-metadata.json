@@ -16,5 +16,49 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Ādikarmikavidhi (incomplete)",
+      "aka": [
+        "Ādikarmakṛti",
+        "Ādikarmapradīpa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Tatakaragupta",
+        "role": "author",
+        "id": "bdrc:P0SA0624"
+      }
+    ],
+    "date": {
+      "not_before": 607,
+      "not_after": 1519,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "1062 CE",
+        "interval_95": "607 CE – 1519 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription and working edition based on National Archives Kathmandu MS 3/363 (NGMPP reel no. A 1165/7)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

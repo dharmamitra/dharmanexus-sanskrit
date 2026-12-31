@@ -24,5 +24,53 @@
       "attribution": "secure"
     }
   ],
-  "source": "Hahn 2001"
+  "source": "Hahn 2001",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Vidagdhavismāpana with Vidagdhavismāpanaṭippita",
+      "aka": [
+        "Vidagdhavismāpanakāvya"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnākaraśānti",
+        "role": "author",
+        "id": "bdrc:P00EGS1016642"
+      },
+      {
+        "name": "Aśoka",
+        "role": "author",
+        "id": "bdrc:P0ER0011"
+      }
+    ],
+    "date": {
+      "not_before": 961,
+      "not_after": 1058,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1011 CE",
+        "interval_95": "961 CE – 1058 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Michael Hahn, 2001 (verses 1–60 and miscellaneous verses), supplemented by manuscript transcription (verses 61–178)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:poetry",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

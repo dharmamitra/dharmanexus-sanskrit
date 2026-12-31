@@ -23,5 +23,55 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tattvajñānasaṃsiddhi with Mahāsukhaprakāśikā (incomplete: breaks off in the appended Mantroddhāra)",
+      "aka": [
+        "Tattvajñānasaṃsiddhivivṛti",
+        "Tattvajñānasaṃsiddhiṭīkā Mahāsukhaprakāśikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Śūnyatāsamādhivajra",
+        "role": "author",
+        "id": "bdrc:P4CZ10577"
+      },
+      {
+        "name": "Jñānacandra",
+        "role": "author",
+        "id": "bdrc:P0SA0352"
+      }
+    ],
+    "date": {
+      "not_before": 993,
+      "not_after": 1107,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1049 CE",
+        "interval_95": "993 CE – 1107 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra OCR (TEI file with the 'DharmodayaSabha_1956' tag in its name)",
+      "edition_used": "Tattvajñānasaṃsiddhiḥ Mahāsukhaprakāśikā (Ṭīkāsahitā), Dharmodayagranthamālā 37, Kathmandu: Dharmodaya Sabhā, Vikrama Saṃvat 2013 (= 1956/57 CE)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:instruction",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

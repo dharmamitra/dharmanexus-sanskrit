@@ -16,5 +16,50 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1421",
+    "titles": {
+      "original": "Katipayākṣarā Herukābhyudayapañjikā (chapters 1–28 and opening of 29)",
+      "aka": [
+        "Katipayākṣarā",
+        "Katipayākṣarā Pañjikā",
+        "Śrīherukābhyudayamahāyoginītantrarājakatipayākṣarapañjikā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Kumāracandra",
+        "role": "author",
+        "id": "bdrc:P4CZ15285"
+      }
+    ],
+    "date": {
+      "not_before": 574,
+      "not_after": 1186,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "985 CE",
+        "interval_95": "574 CE – 1186 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Working text of the Katipayākṣarā, transcribed from Kaiser Library (Kathmandu) MS 229 (NGMPP C 26/2; palm-leaf, copied at Vikramaśīla) and collated with the editio princeps in Dhīḥ 37 (2004), pp. 149–170. Unpublished in this form."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

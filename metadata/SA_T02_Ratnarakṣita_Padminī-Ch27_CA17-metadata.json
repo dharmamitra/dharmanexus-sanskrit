@@ -16,5 +16,49 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Padminī (chapter 27)",
+      "aka": [
+        "Śrīsaṃvarodayatantrapañjikā Padminī",
+        "Saṃvarodayapañjikā Padminī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnarakṣita",
+        "role": "author",
+        "id": "bdrc:P8265"
+      }
+    ],
+    "date": {
+      "not_before": 1144,
+      "not_after": 1257,
+      "confidence": "medium",
+      "kind": "record",
+      "estimate": {
+        "median": "1199 CE",
+        "interval_95": "1144 CE – 1257 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic manuscript transcription and parallel Tibetan alignment (Kolozsvár, 9 March 2025), based on manuscript Nagoya Takaoka CA17, fols. 41v2–42r2."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

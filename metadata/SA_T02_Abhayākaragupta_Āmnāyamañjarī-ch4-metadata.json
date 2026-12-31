@@ -17,5 +17,49 @@
       "attribution": "secure"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Āmnāyamañjarī (chapter 4)",
+      "aka": [
+        "Śrīsaṃpuṭatantrarājaṭīkāmnāyamañjarī",
+        "Saṃpuṭatantraṭīkā Āmnāyamañjarī"
+      ]
+    },
+    "people": [
+      {
+        "name": "Abhayākaragupta",
+        "role": "author",
+        "id": "bdrc:P4004"
+      }
+    ],
+    "date": {
+      "not_before": 1064,
+      "not_after": 1162,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1111 CE",
+        "interval_95": "1064 CE – 1162 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished transcript/edition based on a bilingual Sanskrit-Tibetan manuscript facsimile witness preserved in Tibet."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

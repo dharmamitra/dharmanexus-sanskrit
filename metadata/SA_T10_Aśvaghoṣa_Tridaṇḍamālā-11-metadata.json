@@ -17,5 +17,46 @@
       "attribution": "pseudepigraphic"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tridaṇḍamālā (chapter 11)"
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 125,
+      "not_after": 1072,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "564 CE",
+        "interval_95": "125 CE – 1072 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Matsuda, Kazunobu et al. (eds.). 2024. Edition of Tridaṇḍamālā chapter 11."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

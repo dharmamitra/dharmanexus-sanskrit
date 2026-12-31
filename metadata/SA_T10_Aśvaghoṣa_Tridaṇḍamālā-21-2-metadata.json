@@ -17,5 +17,49 @@
       "attribution": "pseudepigraphic"
     }
   ],
-  "source": "Szántó"
+  "source": "Szántó",
+  "attributes": {
+    "schema": 1,
+    "titles": {
+      "original": "Tridaṇḍamālā (section 21.2: Śivapathikāsūtra)",
+      "aka": [
+        "Śivapathikāsūtra",
+        "Tridaṇḍamālā 21.2"
+      ]
+    },
+    "people": [
+      {
+        "name": "Aśvaghoṣa",
+        "role": "author",
+        "id": "bdrc:P0SA0008"
+      }
+    ],
+    "date": {
+      "not_before": 95,
+      "not_after": 1030,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "478 CE",
+        "interval_95": "95 CE – 1030 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T10",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Matsuda, Kazunobu. 2022. Edition of the Tridaṇḍamālā / Śivapathikāsūtra."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

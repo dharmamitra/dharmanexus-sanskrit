@@ -16,5 +16,53 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1810",
+    "titles": {
+      "original": "Samājamaṇḍalopāyikā",
+      "aka": [
+        "Viṃśatividhi",
+        "Śrīguhyasamājamaṇḍalopāyikāviṃśatividhi",
+        "Guhyasamājamaṇḍalaviṃśatividhi",
+        "Samājamaṇḍalavidhiviṃśati"
+      ]
+    },
+    "people": [
+      {
+        "name": "Nāgabuddhi",
+        "role": "author",
+        "id": "bdrc:P0AT0018"
+      }
+    ],
+    "date": {
+      "not_before": 745,
+      "not_after": 918,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "830 CE",
+        "interval_95": "745 CE – 918 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcription from a palm-leaf manuscript preserved in the Giuseppe Tucci Collection (Rome / IsIAO), written at or originating from Vikramaśīla (commissioned by the scholar-monk Jinaśrīmitra), folios starting f. 59b immediately following the Rahaḥpradīpa."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:ritual",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,51 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D1348",
+    "titles": {
+      "original": "Paramārthasevā (fragment: verses 282cd–293ab)",
+      "aka": [
+        "Don dam pa bsnyen pa"
+      ]
+    },
+    "people": [
+      {
+        "name": "Puṇḍarīka",
+        "role": "author",
+        "id": "bdrc:P4CZ15082"
+      }
+    ],
+    "date": {
+      "not_before": 978,
+      "not_after": 1056,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "1010 CE",
+        "interval_95": "978 CE – 1056 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T01",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic transcript with editorial emendations and collation against the Tibetan translation, based on National Archives Kathmandu MS A 933/1, exp. 172 (lower) – 173 (upper), fol. 31."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sastra",
+      "school:kalacakra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana",
+      "vehicle:vajrayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

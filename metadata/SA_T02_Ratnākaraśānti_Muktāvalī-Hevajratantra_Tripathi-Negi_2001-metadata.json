@@ -16,5 +16,52 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "toh": "D1189"
+    },
+    "titles": {
+      "original": "Muktāvalī Hevajrapañjikā",
+      "aka": [
+        "Hevajrapañjikā Muktāvalī",
+        "Hevajratantram with Muktāvalī Pañjikā",
+        "Kye'i rdo rje'i dka' 'grel mu tig phreng ba"
+      ]
+    },
+    "people": [
+      {
+        "name": "Ratnākaraśānti",
+        "role": "author",
+        "id": "bdrc:P00EGS1016642"
+      }
+    ],
+    "date": {
+      "not_before": 952,
+      "not_after": 1049,
+      "confidence": "high",
+      "kind": "record",
+      "estimate": {
+        "median": "999 CE",
+        "interval_95": "952 CE – 1049 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02 (Tantra)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra / DharmaNexus (OCR from CIHTS 2001 publication)",
+      "edition_used": "Hevajratantram with Muktāvalī Pañjikā of Mahāpaṇḍitācārya Ratnākaraśānti, critically edited by Ram Shankar Tripathi and Thakur Sain Negi, Bibliotheca Indo-Tibetica Series 48, Sarnath, Varanasi: Central Institute of Higher Tibetan Studies (CIHTS), 2001."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

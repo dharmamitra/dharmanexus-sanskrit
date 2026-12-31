@@ -16,5 +16,51 @@
       "role": "commentary",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D2533",
+    "titles": {
+      "original": "Nāmamantrārthāvalokinī",
+      "aka": [
+        "Nāmasaṃgītiṭīkā Nāmamantrārthāvalokinī",
+        "Āryanāmasaṅgītiṭīkā",
+        "Nāmamantrārthāvalokinīṭīkā"
+      ]
+    },
+    "people": [
+      {
+        "name": "Vilāsavajra",
+        "role": "author",
+        "id": "bdrc:P8248"
+      }
+    ],
+    "date": {
+      "not_before": 703,
+      "not_after": 934,
+      "confidence": "low",
+      "kind": "record",
+      "estimate": {
+        "median": "818 CE",
+        "interval_95": "703 CE – 934 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Unpublished working transcription and critical collation, based primarily on manuscript Cambridge University Library Add. 115 (copied by Sarvamitra, dated NS 115 / 995 CE) with collations and Tibetan references."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

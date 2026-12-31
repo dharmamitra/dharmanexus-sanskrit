@@ -17,5 +17,43 @@
       "attribution": "secure"
     }
   ],
-  "source": "mitra ocr copyright"
+  "source": "mitra ocr copyright",
+  "attributes": {
+    "schema": 1,
+    "work_id": "taisho:T1555",
+    "titles": {
+      "original": "Pañcavastukavibhāṣā (fragment)"
+    },
+    "people": [
+      {
+        "name": "Dharmatrāta",
+        "role": "author",
+        "id": "bdrc:P0SA0659"
+      }
+    ],
+    "date": {
+      "not_before": 250,
+      "not_after": 400,
+      "confidence": "low",
+      "kind": "record"
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T07 (Abhidharma)",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra, November 2026. The printed edition was OCR'd from a scan (Gemini 3.8 Flash); the edited Sanskrit was then extracted page by page without translation, notes or parallels, and every word was checked against the OCR. Sigla are resolved as follows: text preserved in the manuscript and the editor's restorations of lost akṣaras are given without brackets; lost or illegible stretches are given as '...'; string holes, line and folio markers and the editors' word-boundary signs ('=') and compound hyphens are omitted. The folio field gives the manuscript leaf or fragment. Readings, restorations and the apparatus are only in the printed edition.",
+      "edition_used": "Junkichi Imanishi, *Das Pañcavastukam und die Pañcavastukavibhāṣā* (Abhidharmatexte in Sanskrit aus den Turfanfunden I), Nachrichten der Akademie der Wissenschaften in Göttingen, I. Phil.-hist. Klasse 1969, Nr. 1, Göttingen 1969, pp. 9–11 (Sanskrit text)."
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:abhidharma",
+      "school:vaibhasika",
+      "tradition:sarvastivada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

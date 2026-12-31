@@ -16,5 +16,49 @@
       "role": "author",
       "attribution": "secure"
     }
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "work_id": "toh:D3144",
+    "titles": {
+      "original": "Trisamayarājasādhana",
+      "aka": [
+        "Trisamayarājasādhanam",
+        "Dam tshig gsum gyi rgyal po'i sgrub pa'i thabs"
+      ]
+    },
+    "people": [
+      {
+        "name": "Kumudākaramati",
+        "role": "author",
+        "id": "bdrc:P4CZ15527"
+      }
+    ],
+    "date": {
+      "not_before": 479,
+      "not_after": 1116,
+      "confidence": "inferred",
+      "kind": "record",
+      "estimate": {
+        "median": "903 CE",
+        "interval_95": "479 CE – 1116 CE"
+      }
+    },
+    "edition": {
+      "collection": "Buddhist_Non-Scriptures / T02",
+      "source": "OCR / Dharmamitra",
+      "e_text": "Dharmamitra (OCR)",
+      "edition_used": "Diplomatic working edition/transcription based on NGMPP manuscript reel B 24/11, collated with the Tibetan Derge Tanjur translation (Tōh. 3144 / D 3400, rGyud, vol. phu, fols. 163r1–169v2)."
+    },
+    "text_status": "ocr",
+    "tags": [
+      "genre:ritual",
+      "tradition:indian-buddhist",
+      "vehicle:mahayana"
+    ],
+    "provenance": {
+      "edition.edition_used": "LLM-generated summary of the e-text headers, not checked",
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }
